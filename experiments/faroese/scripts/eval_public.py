@@ -196,7 +196,8 @@ def main():
     parser.add_argument('--model', required=True)
     parser.add_argument('--task', required=True, choices=['multiblimp', 'piqa_nonparallel', 'piqa_parallel', 'sib200_cf'])
     parser.add_argument('--output', required=True)
-    parser.add_argument('--data-dir', default='${DATA_DIR}')
+    parser.add_argument('--data-dir', required=True,
+                        help='Directory containing dataset JSON files')
     parser.add_argument('--device', default='cuda' if torch.cuda.is_available() else 'cpu')
     parser.add_argument('--normalize-bytes', action='store_true')
     parser.add_argument('--max-items', type=int, default=None)

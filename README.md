@@ -40,7 +40,7 @@ benchmark-reliability/
 │       ├── pyproject.toml
 │       ├── README.md
 │       ├── src/benchmark_validation/
-│       ├── tests/                  # 32 unit tests
+│       ├── tests/                  # 58 unit tests
 │       └── examples/               # Reproducible example
 ├── experiments/
 │   └── faroese/                    # Faroese-specific experiments
@@ -50,7 +50,7 @@ benchmark-reliability/
 │       ├── analysis/               # Analysis scripts (Phase 1)
 │       └── results/                # Item-level predictions (sanitized)
 └── scripts/
-    └── verify_stats.py             # Statistical verification (85 checks vs scipy/statsmodels)
+    └── verify_stats.py             # Statistical verification (142 checks vs scipy/statsmodels)
 ```
 
 ## Quick Start

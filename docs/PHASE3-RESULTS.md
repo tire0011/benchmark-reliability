@@ -6,6 +6,24 @@
 
 ---
 
+> **Pre-merge review update (2026-12-29):** This document reflects the state at
+> the time of writing. A subsequent pre-merge review made the following changes
+> to the codebase (not retroactively applied to this document's narrative):
+> - Test count increased from 32 to 58 unit tests; verification checks from 85 to 142
+> - FineTasks Eq. 15 (ranking consistency) rewritten to implement token-budget-aligned
+>   windows as described in the paper text (previously used a simplified adjacent-checkpoint
+>   approach without windowing)
+> - Kendall tau-b (tie-corrected) added and made default; tau-a retained for comparison
+> - Input validation added (duplicate item IDs, unpaired observations, dataset mismatch)
+> - FoSent item-level data removed from the repository due to CC-BY-NC-4.0 license
+>   on source data; aggregate statistics retained in `fosent_aggregate.json`
+> - `${RESULTS_DIR}` / `${DATA_DIR}` placeholder defaults replaced with proper paths
+>   or required arguments
+> - Hardcoded conclusions removed from example output; summary now computed from data
+> - GitHub Actions CI added (`.github/workflows/ci.yml`)
+
+---
+
 ## 1. Executive Summary
 
 Phase 3 prepared the Phase 2 results and validation toolkit for upstream contribution. Key outcomes:
@@ -329,7 +347,7 @@ Add FineTasks meta-measure computation and item-level paired statistical analysi
 | `PHASE2-CONCLUSION-CORRECTIONS.md` | `PHASE2-CONCLUSION-CORRECTIONS.md` | ✓ |
 | Validation toolkit | `benchmark-validation-toolkit/` | ✓ Packaged |
 | Reproducible experiments | `scripts/` | ✓ 6 scripts |
-| Item-level results | `${RESULTS_DIR}/` | ✓ 24+ JSON files |
+| Item-level results | `experiments/faroese/results/` | ✓ JSON files (FoSent aggregate only) |
 | Statistical verification | `scripts/verify_stats.py` | ✓ 85/85 pass |
 | Unit tests | `benchmark-validation-toolkit/tests/` | ✓ 32/32 pass |
 | Reproducible example | `benchmark-validation-toolkit/examples/` | ✓ Working |

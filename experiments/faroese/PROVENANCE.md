@@ -179,10 +179,24 @@ Source data: `hafsteinn/faroese_sentiment_analysis` (substitute for inaccessible
 
 ### Data Included in This Repository
 
-Item-level prediction files in `results/` contain only:
-- Anonymized item IDs (e.g., `fosent_0`, `item_42`)
+**Item-level prediction files** (MultiBLiMP, PIQA, SIB-200) contain only:
+- Anonymized item IDs (e.g., `item_0`, `item_42`)
 - Integer reference labels
 - Model prediction scores (log-likelihoods, margins)
 - Correctness flags (boolean)
 
-**No raw copyrighted text from any dataset is included.**
+These derive from CC-BY-4.0 and CC-BY-SA-4.0 datasets and are included.
+
+**FoSent item-level data is NOT included.** The source data
+(`hafsteinn/faroese_sentiment_analysis`) is CC-BY-NC-4.0 (non-commercial).
+While the model predictions themselves are new data, the reference labels are
+derived from the original dataset annotations. To avoid any ambiguity about
+redistribution rights, only aggregate statistics (MCC, accuracy, confusion
+matrix counts, prediction distributions) are provided in
+`results/fosent_aggregate.json`.
+
+Researchers needing item-level FoSent predictions should:
+1. Obtain the original dataset from
+   https://huggingface.co/datasets/hafsteinn/faroese_sentiment_analysis
+2. Run `scripts/eval_fosent.py` locally
+3. Comply with the CC-BY-NC-4.0 license terms for any redistribution

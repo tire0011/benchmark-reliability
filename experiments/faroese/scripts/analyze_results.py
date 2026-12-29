@@ -203,9 +203,18 @@ def generate_report(all_results: dict, output_path: str):
 def main():
     import argparse
     parser = argparse.ArgumentParser()
-    parser.add_argument('--results-dir', default='${RESULTS_DIR}')
-    parser.add_argument('--output', default='${RESULTS_DIR}/reliability_report.json')
+    parser.add_argument('--results-dir', default=os.path.join(os.path.dirname(__file__), '..', 'results'),
+                        help='Directory containing result JSON files')
+    parser.add_argument('--output', default=None,
+                        help='Output path for reliability report (default: <results-dir>/reliability_report.json)')
     args = parser.parse_args()
+
+    if args.output is None:
+        args.output = os.path.join(args.results_dir, 'reliability_report.json')
+
+    if not os.path.isdir(args.results_dir):
+        print(f'ERROR: Results directory not found: {args.results_dir}')
+        sys.exit(1)
 
     # Find all result files
     result_files = []

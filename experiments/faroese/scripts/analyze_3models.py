@@ -2,8 +2,14 @@
 
 Compares baseline (EN), ISL (Icelandic), FAF (Faroese) across all tasks.
 Computes paired statistical tests with item-level data.
+
+Usage:
+    python analyze_3models.py [--results-dir PATH]
+
+Default results directory: ../results/ (relative to this script).
 """
 
+import argparse
 import json
 import os
 import sys
@@ -19,12 +25,14 @@ from benchmark_validation import (
     kendall_tau,
 )
 
-RESULTS_DIR = '${RESULTS_DIR}'
+# Default: results directory relative to this script
+_DEFAULT_RESULTS_DIR = os.path.join(os.path.dirname(__file__), '..', 'results')
+
 MODELS = ['baseline', 'isl', 'faf']
 MODEL_LABELS = {'baseline': 'EN-baseline', 'isl': 'ISL-control', 'faf': 'FAF-10%'}
 
 
-def load_task_results(task_suffix):
+def load_task_results(task_suffix, results_dir):
     """Load results for a task across all models."""
     results = {}
     for model in MODELS:
@@ -34,7 +42,7 @@ def load_task_results(task_suffix):
             f'{model}_{task_suffix}_full.json',
         ]
         for pattern in patterns:
-            path = os.path.join(RESULTS_DIR, pattern)
+            path = os.path.join(results_dir, pattern)
             if os.path.exists(path):
                 with open(path, encoding='utf-8') as f:
                     data = json.load(f)
@@ -64,13 +72,13 @@ def accuracy_fn(results):
     return sum(1 for r in results if r.correct) / len(results) * 100.0
 
 
-def analyze_task(task_name, task_suffix, chance_level=50.0):
+def analyze_task(task_name, task_suffix, results_dir, chance_level=50.0):
     """Full analysis for one task."""
     print(f'\n{"="*80}')
     print(f'TASK: {task_name}')
     print('='*80)
 
-    data = load_task_results(task_suffix)
+    data = load_task_results(task_suffix, results_dir)
     if len(data) < 2:
         print(f'  Skipping (insufficient data: {list(data.keys())})')
         return None
@@ -134,15 +142,55 @@ def analyze_task(task_name, task_suffix, chance_level=50.0):
     }
 
 
-def analyze_fosent():
-    """Special analysis for FoSent (has both generative and CLL)."""
+def analyze_fosent(results_dir):
+    """Special analysis for FoSent (has both generative and CLL).
+
+    Note: Item-level FoSent data is not included in this repository due to
+    CC-BY-NC-4.0 license restrictions on the source data. This function
+    loads aggregate statistics from fosent_aggregate.json instead.
+    For item-level analysis, obtain the original dataset and run
+    eval_fosent.py locally.
+    """
     print(f'\n{"="*80}')
     print('TASK: FoSent (generative vs CLL protocol comparison)')
     print('='*80)
 
-    data = load_task_results('fosent_full')
+    # Try aggregate file first (included in repo)
+    aggregate_path = os.path.join(results_dir, 'fosent_aggregate.json')
+    if os.path.exists(aggregate_path):
+        with open(aggregate_path, encoding='utf-8') as f:
+            agg = json.load(f)
+        print('\nNote: Using aggregate statistics (item-level data not included')
+        print('      due to CC-BY-NC-4.0 license on source data).')
+        print(f'      Source: {agg.get("_source_url", "unknown")}')
+        print(f'      License: {agg.get("_source_license", "unknown")}')
+
+        models_data = agg.get('models', {})
+        print('\nProtocol Comparison (MCC x100):')
+        print(f'{"Model":15s} {"Gen MCC":>10s} {"CLL MCC":>10s} {"Gen Acc":>10s} {"CLL Acc":>10s}')
+        print('-' * 60)
+        for model in MODELS:
+            if model in models_data:
+                d = models_data[model]
+                gen = d.get('generative', {})
+                cll = d.get('cll', {})
+                print(f'{MODEL_LABELS[model]:15s} {gen.get("mcc", 0):>10.2f} {cll.get("mcc", 0):>10.2f} '
+                      f'{gen.get("accuracy", 0):>10.2f} {cll.get("accuracy", 0):>10.2f}')
+
+        print('\nCLL Prediction Distribution:')
+        for model in MODELS:
+            if model in models_data:
+                dist = models_data[model].get('cll_prediction_distribution', {})
+                print(f'  {MODEL_LABELS[model]:15s} CLL preds: {dist}')
+
+        return {'task': 'fosent', 'aggregate': models_data}
+
+    # Fall back to item-level files (if user has them locally)
+    data = load_task_results('fosent_full', results_dir)
     if len(data) < 2:
-        print('  Skipping (insufficient data)')
+        print('  Skipping (no FoSent data available)')
+        print('  Aggregate statistics: see fosent_aggregate.json')
+        print('  Item-level analysis: run eval_fosent.py with the original dataset')
         return None
 
     print('\nProtocol Comparison (MCC x100):')
@@ -173,38 +221,51 @@ def analyze_fosent():
 
 
 def main():
+    parser = argparse.ArgumentParser(description='3-model statistical analysis')
+    parser.add_argument('--results-dir', default=_DEFAULT_RESULTS_DIR,
+                        help=f'Directory containing result JSON files (default: {_DEFAULT_RESULTS_DIR})')
+    args = parser.parse_args()
+    results_dir = os.path.normpath(args.results_dir)
+
+    if not os.path.isdir(results_dir):
+        print(f'ERROR: Results directory not found: {results_dir}')
+        sys.exit(1)
+
+    print(f'Results directory: {results_dir}')
+
     all_results = {}
 
     # MultiBLiMP (chance = 50%)
-    r = analyze_task('MultiBLiMP', 'multiblimp', chance_level=50.0)
+    r = analyze_task('MultiBLiMP', 'multiblimp', results_dir, chance_level=50.0)
     if r:
         all_results['multiblimp'] = r
 
     # PIQA nonparallel (chance = 50%)
-    r = analyze_task('PIQA nonparallel', 'piqa_nonparallel', chance_level=50.0)
+    r = analyze_task('PIQA nonparallel', 'piqa_nonparallel', results_dir, chance_level=50.0)
     if r:
         all_results['piqa_nonparallel'] = r
 
     # PIQA parallel (chance = 50%)
-    r = analyze_task('PIQA parallel', 'piqa_parallel', chance_level=50.0)
+    r = analyze_task('PIQA parallel', 'piqa_parallel', results_dir, chance_level=50.0)
     if r:
         all_results['piqa_parallel'] = r
 
     # SIB-200 (chance = 1/7 = 14.3%)
-    r = analyze_task('SIB-200 CF', 'sib200_cf', chance_level=14.3)
+    r = analyze_task('SIB-200 CF', 'sib200_cf', results_dir, chance_level=14.3)
     if r:
         all_results['sib200_cf'] = r
 
     # FoSent special analysis
-    r = analyze_fosent()
+    r = analyze_fosent(results_dir)
     if r:
         all_results['fosent'] = r
 
-    # Save results
-    output_path = os.path.join(RESULTS_DIR, 'statistical_analysis.json')
+    # Save results (use distinct filename to avoid overwriting curated analysis)
+    output_path = os.path.join(results_dir, 'statistical_analysis_regenerated.json')
     with open(output_path, 'w', encoding='utf-8') as f:
         json.dump(all_results, f, ensure_ascii=False, indent=2, default=str)
     print(f'\n\nResults saved to {output_path}')
+    print('Note: The curated statistical_analysis.json is not overwritten.')
 
     # Print summary ranking
     print(f'\n{"="*80}')

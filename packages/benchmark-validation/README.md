@@ -93,20 +93,20 @@ print(f"McNemar p-value: {mcnemar['p_value']:.4f}")
 ## Verification
 
 All statistical implementations are verified against reference implementations:
-- Spearman ρ vs `scipy.stats.spearmanr` (85/85 checks pass)
-- Kendall τ vs `scipy.stats.kendalltau` (untied data)
-- McNemar vs `statsmodels.stats.contingency_tables.mcnemar`
-- MCC vs manual calculation and known values
-- FineTasks equations verified against the paper (arXiv:2610.19185)
+- Spearman ρ vs `scipy.stats.spearmanr` (20 randomized trials)
+- Kendall τ-a vs manual calculation (20 trials); τ-b vs `scipy.stats.kendalltau` (30 trials with ties)
+- McNemar vs `statsmodels.stats.contingency_tables.mcnemar` and manual binomial
+- MCC vs `sklearn.metrics.matthews_corrcoef` and known values
+- FineTasks equations verified against the paper (arXiv:2610.19185, Eq. 12-15)
+- Input validation (duplicate IDs, unpaired observations, dataset mismatch)
 
-Run verification: `python scripts/verify_stats.py` (requires `[verify]` dependencies).
+Total: 142 verification checks pass. Run: `python scripts/verify_stats.py`
 
 ## Running Tests
 
 ```bash
-python tests/test_benchmark_validation.py
-# Or with pytest:
-pytest tests/
+python -m pytest tests/ -v
+# 58 unit tests
 ```
 
 ## License

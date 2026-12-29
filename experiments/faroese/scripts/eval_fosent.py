@@ -182,7 +182,8 @@ def main():
     parser = argparse.ArgumentParser()
     parser.add_argument('--model', required=True)
     parser.add_argument('--output', required=True)
-    parser.add_argument('--data', default='${DATA_DIR}/fosent_source.json')
+    parser.add_argument('--data', required=True,
+                        help='Path to FoSent source data JSON file')
     parser.add_argument('--device', default='cuda' if torch.cuda.is_available() else 'cpu')
     parser.add_argument('--dtype', default='bfloat16')
     parser.add_argument('--max-items', type=int, default=None)

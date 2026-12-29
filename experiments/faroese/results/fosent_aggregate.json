@@ -1,0 +1,103 @@
+{
+  "_license_notice": "Aggregate statistics derived from hafsteinn/faroese_sentiment_analysis (CC-BY-NC-4.0). Item-level data removed for license compliance. Non-commercial use only. For item-level data, obtain the original dataset from https://huggingface.co/datasets/hafsteinn/faroese_sentiment_analysis and run experiments/faroese/scripts/eval_fosent.py",
+  "_source_license": "CC-BY-NC-4.0",
+  "_source_url": "https://huggingface.co/datasets/hafsteinn/faroese_sentiment_analysis",
+  "models": {
+    "baseline": {
+      "model": "openeurollm/lli-0.4b-baseline-30bt",
+      "dataset": "hafsteinn/faroese_sentiment_analysis",
+      "dataset_note": "NOT EuroEval/fosent (404). Raw source data with annotator agreement filter.",
+      "n_items": 166,
+      "generative": {
+        "mcc": -13.472332659075075,
+        "accuracy": 29.82456140350877,
+        "parseable_rate": 68.67469879518072
+      },
+      "cll": {
+        "mcc": 0.0,
+        "accuracy": 45.18072289156627
+      },
+      "cll_prediction_distribution": {
+        "0": 166
+      },
+      "reference_distribution": {
+        "1": 55,
+        "-1": 36,
+        "0": 75
+      },
+      "gen_parseable_count": 114,
+      "gen_parseable_rate": 0.6867469879518072,
+      "cll_confusion_counts": {
+        "ref_-1_pred_0": 36,
+        "ref_0_pred_0": 75,
+        "ref_1_pred_0": 55
+      }
+    },
+    "faf": {
+      "model": "openeurollm/lli-0.4b-10p-hplt3-fao-30bt",
+      "dataset": "hafsteinn/faroese_sentiment_analysis",
+      "dataset_note": "NOT EuroEval/fosent (404). Raw source data with annotator agreement filter.",
+      "n_items": 166,
+      "generative": {
+        "mcc": 40.4223898423333,
+        "accuracy": 60.0,
+        "parseable_rate": 12.048192771084338
+      },
+      "cll": {
+        "mcc": 8.917067774750596,
+        "accuracy": 45.78313253012048
+      },
+      "cll_prediction_distribution": {
+        "1": 56,
+        "0": 109,
+        "-1": 1
+      },
+      "reference_distribution": {
+        "1": 55,
+        "-1": 36,
+        "0": 75
+      },
+      "gen_parseable_count": 20,
+      "gen_parseable_rate": 0.12048192771084337,
+      "cll_confusion_counts": {
+        "ref_-1_pred_0": 24,
+        "ref_-1_pred_1": 12,
+        "ref_0_pred_-1": 1,
+        "ref_0_pred_0": 53,
+        "ref_0_pred_1": 21,
+        "ref_1_pred_0": 32,
+        "ref_1_pred_1": 23
+      }
+    },
+    "isl": {
+      "model": "openeurollm/lli-0.4b-10p-hplt3-isl-30bt",
+      "dataset": "hafsteinn/faroese_sentiment_analysis",
+      "dataset_note": "NOT EuroEval/fosent (404). Raw source data with annotator agreement filter.",
+      "n_items": 166,
+      "generative": {
+        "mcc": 2.952229716404909,
+        "accuracy": 38.88888888888889,
+        "parseable_rate": 10.843373493975903
+      },
+      "cll": {
+        "mcc": 0.0,
+        "accuracy": 45.18072289156627
+      },
+      "cll_prediction_distribution": {
+        "0": 166
+      },
+      "reference_distribution": {
+        "1": 55,
+        "-1": 36,
+        "0": 75
+      },
+      "gen_parseable_count": 18,
+      "gen_parseable_rate": 0.10843373493975904,
+      "cll_confusion_counts": {
+        "ref_-1_pred_0": 36,
+        "ref_0_pred_0": 75,
+        "ref_1_pred_0": 55
+      }
+    }
+  }
+}
