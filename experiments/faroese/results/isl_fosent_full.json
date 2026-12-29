@@ -1,0 +1,2176 @@
+{
+  "model": "openeurollm/lli-0.4b-10p-hplt3-isl-30bt",
+  "dataset": "hafsteinn/faroese_sentiment_analysis",
+  "dataset_note": "NOT EuroEval/fosent (404). Raw source data with annotator agreement filter.",
+  "n_items": 166,
+  "generative": {
+    "mcc": 2.952229716404909,
+    "accuracy": 38.88888888888889,
+    "parseable_rate": 10.843373493975903
+  },
+  "cll": {
+    "mcc": 0.0,
+    "accuracy": 45.18072289156627
+  },
+  "elapsed_seconds": 146.7016544342041,
+  "predictions": [
+    {
+      "item_id": "fosent_0",
+      "reference_label": 1,
+      "gen_prediction": null,
+      "gen_parseable": false,
+      "cll_prediction": 0,
+      "cll_scores": {
+        "-1": -13.531578540802002,
+        "0": -8.184804916381836,
+        "1": -14.384368896484375
+      },
+      "cll_margin": 5.346773624420166
+    },
+    {
+      "item_id": "fosent_1",
+      "reference_label": 1,
+      "gen_prediction": null,
+      "gen_parseable": false,
+      "cll_prediction": 0,
+      "cll_scores": {
+        "-1": -11.806478500366211,
+        "0": -6.8941826820373535,
+        "1": -13.974940299987793
+      },
+      "cll_margin": 4.912295818328857
+    },
+    {
+      "item_id": "fosent_2",
+      "reference_label": 1,
+      "gen_prediction": null,
+      "gen_parseable": false,
+      "cll_prediction": 0,
+      "cll_scores": {
+        "-1": -15.554480075836182,
+        "0": -9.121227264404297,
+        "1": -18.048870086669922
+      },
+      "cll_margin": 6.433252811431885
+    },
+    {
+      "item_id": "fosent_3",
+      "reference_label": -1,
+      "gen_prediction": null,
+      "gen_parseable": false,
+      "cll_prediction": 0,
+      "cll_scores": {
+        "-1": -20.75830841064453,
+        "0": -11.801390171051025,
+        "1": -20.93662452697754
+      },
+      "cll_margin": 8.956918239593506
+    },
+    {
+      "item_id": "fosent_4",
+      "reference_label": 1,
+      "gen_prediction": null,
+      "gen_parseable": false,
+      "cll_prediction": 0,
+      "cll_scores": {
+        "-1": -14.351056098937988,
+        "0": -9.496409893035889,
+        "1": -14.809157371520996
+      },
+      "cll_margin": 4.8546462059021
+    },
+    {
+      "item_id": "fosent_5",
+      "reference_label": 0,
+      "gen_prediction": null,
+      "gen_parseable": false,
+      "cll_prediction": 0,
+      "cll_scores": {
+        "-1": -15.47048044204712,
+        "0": -8.59609603881836,
+        "1": -16.835325717926025
+      },
+      "cll_margin": 6.87438440322876
+    },
+    {
+      "item_id": "fosent_6",
+      "reference_label": 1,
+      "gen_prediction": null,
+      "gen_parseable": false,
+      "cll_prediction": 0,
+      "cll_scores": {
+        "-1": -14.761068344116211,
+        "0": -6.676273345947266,
+        "1": -16.45116901397705
+      },
+      "cll_margin": 8.084794998168945
+    },
+    {
+      "item_id": "fosent_7",
+      "reference_label": 0,
+      "gen_prediction": null,
+      "gen_parseable": false,
+      "cll_prediction": 0,
+      "cll_scores": {
+        "-1": -17.143930435180664,
+        "0": -8.61661958694458,
+        "1": -16.829867362976074
+      },
+      "cll_margin": 8.213247776031494
+    },
+    {
+      "item_id": "fosent_8",
+      "reference_label": -1,
+      "gen_prediction": null,
+      "gen_parseable": false,
+      "cll_prediction": 0,
+      "cll_scores": {
+        "-1": -11.627374649047852,
+        "0": -9.006268978118896,
+        "1": -14.695049285888672
+      },
+      "cll_margin": 2.621105670928955
+    },
+    {
+      "item_id": "fosent_9",
+      "reference_label": 0,
+      "gen_prediction": null,
+      "gen_parseable": false,
+      "cll_prediction": 0,
+      "cll_scores": {
+        "-1": -14.498579025268555,
+        "0": -7.65834379196167,
+        "1": -17.193358421325684
+      },
+      "cll_margin": 6.840235233306885
+    },
+    {
+      "item_id": "fosent_10",
+      "reference_label": -1,
+      "gen_prediction": null,
+      "gen_parseable": false,
+      "cll_prediction": 0,
+      "cll_scores": {
+        "-1": -16.43953037261963,
+        "0": -8.88726282119751,
+        "1": -17.458481788635254
+      },
+      "cll_margin": 7.552267551422119
+    },
+    {
+      "item_id": "fosent_11",
+      "reference_label": 1,
+      "gen_prediction": null,
+      "gen_parseable": false,
+      "cll_prediction": 0,
+      "cll_scores": {
+        "-1": -17.182093620300293,
+        "0": -8.299559593200684,
+        "1": -16.913740158081055
+      },
+      "cll_margin": 8.614180564880371
+    },
+    {
+      "item_id": "fosent_12",
+      "reference_label": 0,
+      "gen_prediction": null,
+      "gen_parseable": false,
+      "cll_prediction": 0,
+      "cll_scores": {
+        "-1": -12.948052406311035,
+        "0": -9.161690711975098,
+        "1": -16.173083305358887
+      },
+      "cll_margin": 3.7863616943359375
+    },
+    {
+      "item_id": "fosent_13",
+      "reference_label": 1,
+      "gen_prediction": null,
+      "gen_parseable": false,
+      "cll_prediction": 0,
+      "cll_scores": {
+        "-1": -15.379708766937256,
+        "0": -8.482766151428223,
+        "1": -16.67923927307129
+      },
+      "cll_margin": 6.896942615509033
+    },
+    {
+      "item_id": "fosent_14",
+      "reference_label": 0,
+      "gen_prediction": null,
+      "gen_parseable": false,
+      "cll_prediction": 0,
+      "cll_scores": {
+        "-1": -15.701719284057617,
+        "0": -9.864438533782959,
+        "1": -17.32900619506836
+      },
+      "cll_margin": 5.837280750274658
+    },
+    {
+      "item_id": "fosent_15",
+      "reference_label": 0,
+      "gen_prediction": null,
+      "gen_parseable": false,
+      "cll_prediction": 0,
+      "cll_scores": {
+        "-1": -17.033573627471924,
+        "0": -9.345580101013184,
+        "1": -19.667232990264893
+      },
+      "cll_margin": 7.68799352645874
+    },
+    {
+      "item_id": "fosent_16",
+      "reference_label": 0,
+      "gen_prediction": null,
+      "gen_parseable": false,
+      "cll_prediction": 0,
+      "cll_scores": {
+        "-1": -16.29991054534912,
+        "0": -7.178677082061768,
+        "1": -17.058076858520508
+      },
+      "cll_margin": 9.121233463287354
+    },
+    {
+      "item_id": "fosent_17",
+      "reference_label": -1,
+      "gen_prediction": null,
+      "gen_parseable": false,
+      "cll_prediction": 0,
+      "cll_scores": {
+        "-1": -14.966428756713867,
+        "0": -8.937384128570557,
+        "1": -17.233842372894287
+      },
+      "cll_margin": 6.0290446281433105
+    },
+    {
+      "item_id": "fosent_18",
+      "reference_label": 1,
+      "gen_prediction": null,
+      "gen_parseable": false,
+      "cll_prediction": 0,
+      "cll_scores": {
+        "-1": -15.105739116668701,
+        "0": -7.1418938636779785,
+        "1": -17.449164867401123
+      },
+      "cll_margin": 7.963845252990723
+    },
+    {
+      "item_id": "fosent_19",
+      "reference_label": 1,
+      "gen_prediction": null,
+      "gen_parseable": false,
+      "cll_prediction": 0,
+      "cll_scores": {
+        "-1": -14.716771125793457,
+        "0": -11.48300313949585,
+        "1": -15.982705116271973
+      },
+      "cll_margin": 3.2337679862976074
+    },
+    {
+      "item_id": "fosent_20",
+      "reference_label": 1,
+      "gen_prediction": null,
+      "gen_parseable": false,
+      "cll_prediction": 0,
+      "cll_scores": {
+        "-1": -17.281899452209473,
+        "0": -8.108799934387207,
+        "1": -16.896090507507324
+      },
+      "cll_margin": 8.787290573120117
+    },
+    {
+      "item_id": "fosent_21",
+      "reference_label": 0,
+      "gen_prediction": null,
+      "gen_parseable": false,
+      "cll_prediction": 0,
+      "cll_scores": {
+        "-1": -18.270227432250977,
+        "0": -11.236848831176758,
+        "1": -20.29537868499756
+      },
+      "cll_margin": 7.033378601074219
+    },
+    {
+      "item_id": "fosent_22",
+      "reference_label": 0,
+      "gen_prediction": null,
+      "gen_parseable": false,
+      "cll_prediction": 0,
+      "cll_scores": {
+        "-1": -16.23915672302246,
+        "0": -9.18416690826416,
+        "1": -16.91462516784668
+      },
+      "cll_margin": 7.054989814758301
+    },
+    {
+      "item_id": "fosent_23",
+      "reference_label": 0,
+      "gen_prediction": null,
+      "gen_parseable": false,
+      "cll_prediction": 0,
+      "cll_scores": {
+        "-1": -13.589165687561035,
+        "0": -7.199526786804199,
+        "1": -16.044519424438477
+      },
+      "cll_margin": 6.389638900756836
+    },
+    {
+      "item_id": "fosent_24",
+      "reference_label": 0,
+      "gen_prediction": null,
+      "gen_parseable": false,
+      "cll_prediction": 0,
+      "cll_scores": {
+        "-1": -14.562119960784912,
+        "0": -8.080947875976562,
+        "1": -15.965890407562256
+      },
+      "cll_margin": 6.48117208480835
+    },
+    {
+      "item_id": "fosent_25",
+      "reference_label": -1,
+      "gen_prediction": null,
+      "gen_parseable": false,
+      "cll_prediction": 0,
+      "cll_scores": {
+        "-1": -14.89075231552124,
+        "0": -8.334473133087158,
+        "1": -15.935434818267822
+      },
+      "cll_margin": 6.556279182434082
+    },
+    {
+      "item_id": "fosent_26",
+      "reference_label": 1,
+      "gen_prediction": null,
+      "gen_parseable": false,
+      "cll_prediction": 0,
+      "cll_scores": {
+        "-1": -16.64818525314331,
+        "0": -7.509268760681152,
+        "1": -17.389404773712158
+      },
+      "cll_margin": 9.138916492462158
+    },
+    {
+      "item_id": "fosent_27",
+      "reference_label": 0,
+      "gen_prediction": null,
+      "gen_parseable": false,
+      "cll_prediction": 0,
+      "cll_scores": {
+        "-1": -13.666760444641113,
+        "0": -7.7426581382751465,
+        "1": -15.530226707458496
+      },
+      "cll_margin": 5.924102306365967
+    },
+    {
+      "item_id": "fosent_28",
+      "reference_label": 1,
+      "gen_prediction": null,
+      "gen_parseable": false,
+      "cll_prediction": 0,
+      "cll_scores": {
+        "-1": -15.226042747497559,
+        "0": -8.01313829421997,
+        "1": -16.414393424987793
+      },
+      "cll_margin": 7.212904453277588
+    },
+    {
+      "item_id": "fosent_29",
+      "reference_label": -1,
+      "gen_prediction": null,
+      "gen_parseable": false,
+      "cll_prediction": 0,
+      "cll_scores": {
+        "-1": -15.15204381942749,
+        "0": -7.590306758880615,
+        "1": -16.389309883117676
+      },
+      "cll_margin": 7.561737060546875
+    },
+    {
+      "item_id": "fosent_30",
+      "reference_label": -1,
+      "gen_prediction": null,
+      "gen_parseable": false,
+      "cll_prediction": 0,
+      "cll_scores": {
+        "-1": -15.85495376586914,
+        "0": -9.734347820281982,
+        "1": -16.994754791259766
+      },
+      "cll_margin": 6.120605945587158
+    },
+    {
+      "item_id": "fosent_31",
+      "reference_label": 0,
+      "gen_prediction": null,
+      "gen_parseable": false,
+      "cll_prediction": 0,
+      "cll_scores": {
+        "-1": -14.417520523071289,
+        "0": -6.800553798675537,
+        "1": -15.371854782104492
+      },
+      "cll_margin": 7.616966724395752
+    },
+    {
+      "item_id": "fosent_32",
+      "reference_label": 1,
+      "gen_prediction": null,
+      "gen_parseable": false,
+      "cll_prediction": 0,
+      "cll_scores": {
+        "-1": -13.937453269958496,
+        "0": -8.139954566955566,
+        "1": -15.127324104309082
+      },
+      "cll_margin": 5.79749870300293
+    },
+    {
+      "item_id": "fosent_33",
+      "reference_label": 0,
+      "gen_prediction": null,
+      "gen_parseable": false,
+      "cll_prediction": 0,
+      "cll_scores": {
+        "-1": -15.804729461669922,
+        "0": -9.597103595733643,
+        "1": -17.528871536254883
+      },
+      "cll_margin": 6.207625865936279
+    },
+    {
+      "item_id": "fosent_34",
+      "reference_label": 1,
+      "gen_prediction": null,
+      "gen_parseable": false,
+      "cll_prediction": 0,
+      "cll_scores": {
+        "-1": -17.740238189697266,
+        "0": -8.77675199508667,
+        "1": -18.679789066314697
+      },
+      "cll_margin": 8.963486194610596
+    },
+    {
+      "item_id": "fosent_35",
+      "reference_label": 1,
+      "gen_prediction": null,
+      "gen_parseable": false,
+      "cll_prediction": 0,
+      "cll_scores": {
+        "-1": -15.709147453308105,
+        "0": -9.766109466552734,
+        "1": -16.331186771392822
+      },
+      "cll_margin": 5.943037986755371
+    },
+    {
+      "item_id": "fosent_36",
+      "reference_label": -1,
+      "gen_prediction": -1,
+      "gen_parseable": true,
+      "cll_prediction": 0,
+      "cll_scores": {
+        "-1": -16.097627639770508,
+        "0": -9.077177047729492,
+        "1": -18.506306171417236
+      },
+      "cll_margin": 7.020450592041016
+    },
+    {
+      "item_id": "fosent_37",
+      "reference_label": 0,
+      "gen_prediction": null,
+      "gen_parseable": false,
+      "cll_prediction": 0,
+      "cll_scores": {
+        "-1": -18.974801063537598,
+        "0": -11.64311695098877,
+        "1": -19.56213092803955
+      },
+      "cll_margin": 7.331684112548828
+    },
+    {
+      "item_id": "fosent_38",
+      "reference_label": 0,
+      "gen_prediction": null,
+      "gen_parseable": false,
+      "cll_prediction": 0,
+      "cll_scores": {
+        "-1": -14.139189720153809,
+        "0": -10.70466947555542,
+        "1": -17.722392082214355
+      },
+      "cll_margin": 3.4345202445983887
+    },
+    {
+      "item_id": "fosent_39",
+      "reference_label": -1,
+      "gen_prediction": null,
+      "gen_parseable": false,
+      "cll_prediction": 0,
+      "cll_scores": {
+        "-1": -18.720595359802246,
+        "0": -11.545694828033447,
+        "1": -19.35412883758545
+      },
+      "cll_margin": 7.174900531768799
+    },
+    {
+      "item_id": "fosent_40",
+      "reference_label": 0,
+      "gen_prediction": null,
+      "gen_parseable": false,
+      "cll_prediction": 0,
+      "cll_scores": {
+        "-1": -12.240200996398926,
+        "0": -7.3332648277282715,
+        "1": -15.24167537689209
+      },
+      "cll_margin": 4.906936168670654
+    },
+    {
+      "item_id": "fosent_41",
+      "reference_label": -1,
+      "gen_prediction": null,
+      "gen_parseable": false,
+      "cll_prediction": 0,
+      "cll_scores": {
+        "-1": -16.158145427703857,
+        "0": -9.367749691009521,
+        "1": -17.97031259536743
+      },
+      "cll_margin": 6.790395736694336
+    },
+    {
+      "item_id": "fosent_42",
+      "reference_label": 1,
+      "gen_prediction": null,
+      "gen_parseable": false,
+      "cll_prediction": 0,
+      "cll_scores": {
+        "-1": -14.69584846496582,
+        "0": -7.118009567260742,
+        "1": -17.748250007629395
+      },
+      "cll_margin": 7.577838897705078
+    },
+    {
+      "item_id": "fosent_43",
+      "reference_label": 1,
+      "gen_prediction": 0,
+      "gen_parseable": true,
+      "cll_prediction": 0,
+      "cll_scores": {
+        "-1": -14.88776683807373,
+        "0": -7.40169620513916,
+        "1": -15.57373046875
+      },
+      "cll_margin": 7.48607063293457
+    },
+    {
+      "item_id": "fosent_44",
+      "reference_label": 1,
+      "gen_prediction": null,
+      "gen_parseable": false,
+      "cll_prediction": 0,
+      "cll_scores": {
+        "-1": -14.511134147644043,
+        "0": -8.673900604248047,
+        "1": -15.679040908813477
+      },
+      "cll_margin": 5.837233543395996
+    },
+    {
+      "item_id": "fosent_45",
+      "reference_label": -1,
+      "gen_prediction": null,
+      "gen_parseable": false,
+      "cll_prediction": 0,
+      "cll_scores": {
+        "-1": -14.863458633422852,
+        "0": -5.91781759262085,
+        "1": -18.963679313659668
+      },
+      "cll_margin": 8.945641040802002
+    },
+    {
+      "item_id": "fosent_46",
+      "reference_label": 1,
+      "gen_prediction": null,
+      "gen_parseable": false,
+      "cll_prediction": 0,
+      "cll_scores": {
+        "-1": -13.644274711608887,
+        "0": -5.822841167449951,
+        "1": -15.78018045425415
+      },
+      "cll_margin": 7.8214335441589355
+    },
+    {
+      "item_id": "fosent_47",
+      "reference_label": 1,
+      "gen_prediction": null,
+      "gen_parseable": false,
+      "cll_prediction": 0,
+      "cll_scores": {
+        "-1": -14.526989459991455,
+        "0": -8.383002281188965,
+        "1": -15.373945236206055
+      },
+      "cll_margin": 6.14398717880249
+    },
+    {
+      "item_id": "fosent_48",
+      "reference_label": 0,
+      "gen_prediction": null,
+      "gen_parseable": false,
+      "cll_prediction": 0,
+      "cll_scores": {
+        "-1": -15.999574661254883,
+        "0": -9.374457836151123,
+        "1": -16.56681251525879
+      },
+      "cll_margin": 6.62511682510376
+    },
+    {
+      "item_id": "fosent_49",
+      "reference_label": 0,
+      "gen_prediction": 1,
+      "gen_parseable": true,
+      "cll_prediction": 0,
+      "cll_scores": {
+        "-1": -12.237829685211182,
+        "0": -8.167067527770996,
+        "1": -14.316563129425049
+      },
+      "cll_margin": 4.0707621574401855
+    },
+    {
+      "item_id": "fosent_50",
+      "reference_label": 1,
+      "gen_prediction": null,
+      "gen_parseable": false,
+      "cll_prediction": 0,
+      "cll_scores": {
+        "-1": -20.48772954940796,
+        "0": -14.056678295135498,
+        "1": -21.690223693847656
+      },
+      "cll_margin": 6.431051254272461
+    },
+    {
+      "item_id": "fosent_51",
+      "reference_label": 0,
+      "gen_prediction": null,
+      "gen_parseable": false,
+      "cll_prediction": 0,
+      "cll_scores": {
+        "-1": -11.331459045410156,
+        "0": -4.252572059631348,
+        "1": -14.233657836914062
+      },
+      "cll_margin": 7.078886985778809
+    },
+    {
+      "item_id": "fosent_52",
+      "reference_label": -1,
+      "gen_prediction": null,
+      "gen_parseable": false,
+      "cll_prediction": 0,
+      "cll_scores": {
+        "-1": -17.200053691864014,
+        "0": -12.168405532836914,
+        "1": -17.317083835601807
+      },
+      "cll_margin": 5.0316481590271
+    },
+    {
+      "item_id": "fosent_53",
+      "reference_label": -1,
+      "gen_prediction": null,
+      "gen_parseable": false,
+      "cll_prediction": 0,
+      "cll_scores": {
+        "-1": -13.662301540374756,
+        "0": -7.0767316818237305,
+        "1": -15.80074167251587
+      },
+      "cll_margin": 6.585569858551025
+    },
+    {
+      "item_id": "fosent_54",
+      "reference_label": 1,
+      "gen_prediction": null,
+      "gen_parseable": false,
+      "cll_prediction": 0,
+      "cll_scores": {
+        "-1": -15.78314208984375,
+        "0": -7.323446750640869,
+        "1": -16.944766998291016
+      },
+      "cll_margin": 8.45969533920288
+    },
+    {
+      "item_id": "fosent_55",
+      "reference_label": 0,
+      "gen_prediction": null,
+      "gen_parseable": false,
+      "cll_prediction": 0,
+      "cll_scores": {
+        "-1": -14.729952812194824,
+        "0": -8.024226665496826,
+        "1": -19.14581298828125
+      },
+      "cll_margin": 6.705726146697998
+    },
+    {
+      "item_id": "fosent_56",
+      "reference_label": 0,
+      "gen_prediction": 1,
+      "gen_parseable": true,
+      "cll_prediction": 0,
+      "cll_scores": {
+        "-1": -15.847540855407715,
+        "0": -5.460520267486572,
+        "1": -18.548987865447998
+      },
+      "cll_margin": 10.387020587921143
+    },
+    {
+      "item_id": "fosent_57",
+      "reference_label": -1,
+      "gen_prediction": null,
+      "gen_parseable": false,
+      "cll_prediction": 0,
+      "cll_scores": {
+        "-1": -20.29277992248535,
+        "0": -12.073488235473633,
+        "1": -21.8657169342041
+      },
+      "cll_margin": 8.219291687011719
+    },
+    {
+      "item_id": "fosent_58",
+      "reference_label": 0,
+      "gen_prediction": null,
+      "gen_parseable": false,
+      "cll_prediction": 0,
+      "cll_scores": {
+        "-1": -14.449488639831543,
+        "0": -8.522341251373291,
+        "1": -16.407142162322998
+      },
+      "cll_margin": 5.927147388458252
+    },
+    {
+      "item_id": "fosent_59",
+      "reference_label": 0,
+      "gen_prediction": 0,
+      "gen_parseable": true,
+      "cll_prediction": 0,
+      "cll_scores": {
+        "-1": -14.147350788116455,
+        "0": -5.7484025955200195,
+        "1": -16.30519437789917
+      },
+      "cll_margin": 8.398948192596436
+    },
+    {
+      "item_id": "fosent_60",
+      "reference_label": 0,
+      "gen_prediction": null,
+      "gen_parseable": false,
+      "cll_prediction": 0,
+      "cll_scores": {
+        "-1": -13.801935195922852,
+        "0": -7.9382004737854,
+        "1": -16.454605102539062
+      },
+      "cll_margin": 5.863734722137451
+    },
+    {
+      "item_id": "fosent_61",
+      "reference_label": -1,
+      "gen_prediction": null,
+      "gen_parseable": false,
+      "cll_prediction": 0,
+      "cll_scores": {
+        "-1": -15.639784812927246,
+        "0": -9.32541561126709,
+        "1": -18.255202293395996
+      },
+      "cll_margin": 6.314369201660156
+    },
+    {
+      "item_id": "fosent_62",
+      "reference_label": 0,
+      "gen_prediction": null,
+      "gen_parseable": false,
+      "cll_prediction": 0,
+      "cll_scores": {
+        "-1": -16.402387619018555,
+        "0": -10.441760063171387,
+        "1": -18.823124885559082
+      },
+      "cll_margin": 5.960627555847168
+    },
+    {
+      "item_id": "fosent_63",
+      "reference_label": 0,
+      "gen_prediction": null,
+      "gen_parseable": false,
+      "cll_prediction": 0,
+      "cll_scores": {
+        "-1": -16.801960945129395,
+        "0": -9.835514068603516,
+        "1": -17.202206134796143
+      },
+      "cll_margin": 6.966446876525879
+    },
+    {
+      "item_id": "fosent_64",
+      "reference_label": -1,
+      "gen_prediction": null,
+      "gen_parseable": false,
+      "cll_prediction": 0,
+      "cll_scores": {
+        "-1": -14.115386009216309,
+        "0": -8.687548160552979,
+        "1": -15.307622909545898
+      },
+      "cll_margin": 5.42783784866333
+    },
+    {
+      "item_id": "fosent_65",
+      "reference_label": 1,
+      "gen_prediction": null,
+      "gen_parseable": false,
+      "cll_prediction": 0,
+      "cll_scores": {
+        "-1": -18.72575283050537,
+        "0": -10.41426420211792,
+        "1": -19.467873573303223
+      },
+      "cll_margin": 8.311488628387451
+    },
+    {
+      "item_id": "fosent_66",
+      "reference_label": 1,
+      "gen_prediction": null,
+      "gen_parseable": false,
+      "cll_prediction": 0,
+      "cll_scores": {
+        "-1": -17.16736078262329,
+        "0": -9.694841384887695,
+        "1": -19.30611753463745
+      },
+      "cll_margin": 7.472519397735596
+    },
+    {
+      "item_id": "fosent_67",
+      "reference_label": 1,
+      "gen_prediction": null,
+      "gen_parseable": false,
+      "cll_prediction": 0,
+      "cll_scores": {
+        "-1": -14.193271160125732,
+        "0": -7.566596984863281,
+        "1": -16.508427619934082
+      },
+      "cll_margin": 6.626674175262451
+    },
+    {
+      "item_id": "fosent_68",
+      "reference_label": 0,
+      "gen_prediction": 0,
+      "gen_parseable": true,
+      "cll_prediction": 0,
+      "cll_scores": {
+        "-1": -11.427261352539062,
+        "0": -4.772161483764648,
+        "1": -13.81474494934082
+      },
+      "cll_margin": 6.655099868774414
+    },
+    {
+      "item_id": "fosent_69",
+      "reference_label": -1,
+      "gen_prediction": null,
+      "gen_parseable": false,
+      "cll_prediction": 0,
+      "cll_scores": {
+        "-1": -16.165159225463867,
+        "0": -12.362095832824707,
+        "1": -18.04241943359375
+      },
+      "cll_margin": 3.80306339263916
+    },
+    {
+      "item_id": "fosent_70",
+      "reference_label": 1,
+      "gen_prediction": null,
+      "gen_parseable": false,
+      "cll_prediction": 0,
+      "cll_scores": {
+        "-1": -15.942645072937012,
+        "0": -9.581797122955322,
+        "1": -17.918701171875
+      },
+      "cll_margin": 6.3608479499816895
+    },
+    {
+      "item_id": "fosent_71",
+      "reference_label": 0,
+      "gen_prediction": null,
+      "gen_parseable": false,
+      "cll_prediction": 0,
+      "cll_scores": {
+        "-1": -14.538891315460205,
+        "0": -8.570675373077393,
+        "1": -16.66653871536255
+      },
+      "cll_margin": 5.9682159423828125
+    },
+    {
+      "item_id": "fosent_72",
+      "reference_label": -1,
+      "gen_prediction": null,
+      "gen_parseable": false,
+      "cll_prediction": 0,
+      "cll_scores": {
+        "-1": -15.143607139587402,
+        "0": -8.902026653289795,
+        "1": -17.649285316467285
+      },
+      "cll_margin": 6.241580486297607
+    },
+    {
+      "item_id": "fosent_73",
+      "reference_label": 0,
+      "gen_prediction": null,
+      "gen_parseable": false,
+      "cll_prediction": 0,
+      "cll_scores": {
+        "-1": -15.295226573944092,
+        "0": -7.830504417419434,
+        "1": -17.207873344421387
+      },
+      "cll_margin": 7.464722156524658
+    },
+    {
+      "item_id": "fosent_74",
+      "reference_label": -1,
+      "gen_prediction": null,
+      "gen_parseable": false,
+      "cll_prediction": 0,
+      "cll_scores": {
+        "-1": -11.858831405639648,
+        "0": -8.865089416503906,
+        "1": -11.827767848968506
+      },
+      "cll_margin": 2.9626784324645996
+    },
+    {
+      "item_id": "fosent_75",
+      "reference_label": 0,
+      "gen_prediction": 1,
+      "gen_parseable": true,
+      "cll_prediction": 0,
+      "cll_scores": {
+        "-1": -14.971902847290039,
+        "0": -7.843952178955078,
+        "1": -16.53391742706299
+      },
+      "cll_margin": 7.127950668334961
+    },
+    {
+      "item_id": "fosent_76",
+      "reference_label": 0,
+      "gen_prediction": null,
+      "gen_parseable": false,
+      "cll_prediction": 0,
+      "cll_scores": {
+        "-1": -14.59197998046875,
+        "0": -6.834534168243408,
+        "1": -16.828609943389893
+      },
+      "cll_margin": 7.757445812225342
+    },
+    {
+      "item_id": "fosent_77",
+      "reference_label": -1,
+      "gen_prediction": null,
+      "gen_parseable": false,
+      "cll_prediction": 0,
+      "cll_scores": {
+        "-1": -15.668062686920166,
+        "0": -9.837159633636475,
+        "1": -19.454975128173828
+      },
+      "cll_margin": 5.830903053283691
+    },
+    {
+      "item_id": "fosent_78",
+      "reference_label": 0,
+      "gen_prediction": null,
+      "gen_parseable": false,
+      "cll_prediction": 0,
+      "cll_scores": {
+        "-1": -13.571645736694336,
+        "0": -8.028612613677979,
+        "1": -16.538636207580566
+      },
+      "cll_margin": 5.543033123016357
+    },
+    {
+      "item_id": "fosent_79",
+      "reference_label": -1,
+      "gen_prediction": null,
+      "gen_parseable": false,
+      "cll_prediction": 0,
+      "cll_scores": {
+        "-1": -15.539987564086914,
+        "0": -9.327316284179688,
+        "1": -16.594160079956055
+      },
+      "cll_margin": 6.212671279907227
+    },
+    {
+      "item_id": "fosent_80",
+      "reference_label": 1,
+      "gen_prediction": null,
+      "gen_parseable": false,
+      "cll_prediction": 0,
+      "cll_scores": {
+        "-1": -13.633499145507812,
+        "0": -9.034163475036621,
+        "1": -15.572607040405273
+      },
+      "cll_margin": 4.599335670471191
+    },
+    {
+      "item_id": "fosent_81",
+      "reference_label": 0,
+      "gen_prediction": null,
+      "gen_parseable": false,
+      "cll_prediction": 0,
+      "cll_scores": {
+        "-1": -14.676931381225586,
+        "0": -9.048757553100586,
+        "1": -16.44260597229004
+      },
+      "cll_margin": 5.628173828125
+    },
+    {
+      "item_id": "fosent_82",
+      "reference_label": 0,
+      "gen_prediction": null,
+      "gen_parseable": false,
+      "cll_prediction": 0,
+      "cll_scores": {
+        "-1": -13.570987701416016,
+        "0": -8.489850997924805,
+        "1": -15.79248046875
+      },
+      "cll_margin": 5.081136703491211
+    },
+    {
+      "item_id": "fosent_83",
+      "reference_label": -1,
+      "gen_prediction": null,
+      "gen_parseable": false,
+      "cll_prediction": 0,
+      "cll_scores": {
+        "-1": -14.318151950836182,
+        "0": -8.60092830657959,
+        "1": -15.562995433807373
+      },
+      "cll_margin": 5.717223644256592
+    },
+    {
+      "item_id": "fosent_84",
+      "reference_label": 1,
+      "gen_prediction": null,
+      "gen_parseable": false,
+      "cll_prediction": 0,
+      "cll_scores": {
+        "-1": -15.697845458984375,
+        "0": -7.869348526000977,
+        "1": -16.278438568115234
+      },
+      "cll_margin": 7.828496932983398
+    },
+    {
+      "item_id": "fosent_85",
+      "reference_label": 0,
+      "gen_prediction": null,
+      "gen_parseable": false,
+      "cll_prediction": 0,
+      "cll_scores": {
+        "-1": -13.048192024230957,
+        "0": -6.0146894454956055,
+        "1": -15.902836799621582
+      },
+      "cll_margin": 7.033502578735352
+    },
+    {
+      "item_id": "fosent_86",
+      "reference_label": 1,
+      "gen_prediction": null,
+      "gen_parseable": false,
+      "cll_prediction": 0,
+      "cll_scores": {
+        "-1": -14.042478561401367,
+        "0": -7.550852298736572,
+        "1": -18.57227897644043
+      },
+      "cll_margin": 6.491626262664795
+    },
+    {
+      "item_id": "fosent_87",
+      "reference_label": 1,
+      "gen_prediction": null,
+      "gen_parseable": false,
+      "cll_prediction": 0,
+      "cll_scores": {
+        "-1": -15.131779670715332,
+        "0": -7.655817031860352,
+        "1": -16.85374927520752
+      },
+      "cll_margin": 7.4759626388549805
+    },
+    {
+      "item_id": "fosent_88",
+      "reference_label": -1,
+      "gen_prediction": null,
+      "gen_parseable": false,
+      "cll_prediction": 0,
+      "cll_scores": {
+        "-1": -16.10293960571289,
+        "0": -8.93227767944336,
+        "1": -17.311935424804688
+      },
+      "cll_margin": 7.170661926269531
+    },
+    {
+      "item_id": "fosent_89",
+      "reference_label": 1,
+      "gen_prediction": null,
+      "gen_parseable": false,
+      "cll_prediction": 0,
+      "cll_scores": {
+        "-1": -16.64818525314331,
+        "0": -7.509268760681152,
+        "1": -17.389404773712158
+      },
+      "cll_margin": 9.138916492462158
+    },
+    {
+      "item_id": "fosent_90",
+      "reference_label": 1,
+      "gen_prediction": null,
+      "gen_parseable": false,
+      "cll_prediction": 0,
+      "cll_scores": {
+        "-1": -14.367375373840332,
+        "0": -7.5234527587890625,
+        "1": -17.021428108215332
+      },
+      "cll_margin": 6.8439226150512695
+    },
+    {
+      "item_id": "fosent_91",
+      "reference_label": 0,
+      "gen_prediction": null,
+      "gen_parseable": false,
+      "cll_prediction": 0,
+      "cll_scores": {
+        "-1": -15.890615940093994,
+        "0": -9.633110046386719,
+        "1": -17.86486005783081
+      },
+      "cll_margin": 6.257505893707275
+    },
+    {
+      "item_id": "fosent_92",
+      "reference_label": -1,
+      "gen_prediction": null,
+      "gen_parseable": false,
+      "cll_prediction": 0,
+      "cll_scores": {
+        "-1": -15.16163969039917,
+        "0": -12.15728759765625,
+        "1": -17.343348503112793
+      },
+      "cll_margin": 3.00435209274292
+    },
+    {
+      "item_id": "fosent_93",
+      "reference_label": -1,
+      "gen_prediction": null,
+      "gen_parseable": false,
+      "cll_prediction": 0,
+      "cll_scores": {
+        "-1": -17.179163932800293,
+        "0": -8.138672351837158,
+        "1": -16.184675216674805
+      },
+      "cll_margin": 8.046002864837646
+    },
+    {
+      "item_id": "fosent_94",
+      "reference_label": 1,
+      "gen_prediction": null,
+      "gen_parseable": false,
+      "cll_prediction": 0,
+      "cll_scores": {
+        "-1": -16.104334831237793,
+        "0": -10.36673641204834,
+        "1": -18.163970947265625
+      },
+      "cll_margin": 5.737598419189453
+    },
+    {
+      "item_id": "fosent_95",
+      "reference_label": 0,
+      "gen_prediction": null,
+      "gen_parseable": false,
+      "cll_prediction": 0,
+      "cll_scores": {
+        "-1": -14.914398193359375,
+        "0": -7.816331386566162,
+        "1": -17.340375900268555
+      },
+      "cll_margin": 7.098066806793213
+    },
+    {
+      "item_id": "fosent_96",
+      "reference_label": 0,
+      "gen_prediction": null,
+      "gen_parseable": false,
+      "cll_prediction": 0,
+      "cll_scores": {
+        "-1": -16.011286735534668,
+        "0": -9.180670738220215,
+        "1": -17.94895029067993
+      },
+      "cll_margin": 6.830615997314453
+    },
+    {
+      "item_id": "fosent_97",
+      "reference_label": 1,
+      "gen_prediction": null,
+      "gen_parseable": false,
+      "cll_prediction": 0,
+      "cll_scores": {
+        "-1": -14.94424057006836,
+        "0": -7.440028667449951,
+        "1": -16.966793060302734
+      },
+      "cll_margin": 7.504211902618408
+    },
+    {
+      "item_id": "fosent_98",
+      "reference_label": 0,
+      "gen_prediction": null,
+      "gen_parseable": false,
+      "cll_prediction": 0,
+      "cll_scores": {
+        "-1": -17.133967399597168,
+        "0": -10.553009510040283,
+        "1": -16.97099781036377
+      },
+      "cll_margin": 6.417988300323486
+    },
+    {
+      "item_id": "fosent_99",
+      "reference_label": 0,
+      "gen_prediction": null,
+      "gen_parseable": false,
+      "cll_prediction": 0,
+      "cll_scores": {
+        "-1": -12.156068325042725,
+        "0": -7.778742790222168,
+        "1": -14.423606395721436
+      },
+      "cll_margin": 4.377325534820557
+    },
+    {
+      "item_id": "fosent_100",
+      "reference_label": 0,
+      "gen_prediction": null,
+      "gen_parseable": false,
+      "cll_prediction": 0,
+      "cll_scores": {
+        "-1": -18.10832118988037,
+        "0": -12.340904712677002,
+        "1": -19.84854793548584
+      },
+      "cll_margin": 5.767416477203369
+    },
+    {
+      "item_id": "fosent_101",
+      "reference_label": 0,
+      "gen_prediction": null,
+      "gen_parseable": false,
+      "cll_prediction": 0,
+      "cll_scores": {
+        "-1": -14.808055877685547,
+        "0": -12.696423053741455,
+        "1": -18.733078956604004
+      },
+      "cll_margin": 2.111632823944092
+    },
+    {
+      "item_id": "fosent_102",
+      "reference_label": 1,
+      "gen_prediction": null,
+      "gen_parseable": false,
+      "cll_prediction": 0,
+      "cll_scores": {
+        "-1": -15.65924596786499,
+        "0": -7.293262004852295,
+        "1": -16.441287994384766
+      },
+      "cll_margin": 8.365983963012695
+    },
+    {
+      "item_id": "fosent_103",
+      "reference_label": -1,
+      "gen_prediction": null,
+      "gen_parseable": false,
+      "cll_prediction": 0,
+      "cll_scores": {
+        "-1": -13.634298324584961,
+        "0": -8.36288595199585,
+        "1": -15.008404731750488
+      },
+      "cll_margin": 5.271412372589111
+    },
+    {
+      "item_id": "fosent_104",
+      "reference_label": -1,
+      "gen_prediction": null,
+      "gen_parseable": false,
+      "cll_prediction": 0,
+      "cll_scores": {
+        "-1": -16.65205669403076,
+        "0": -9.891778945922852,
+        "1": -16.74743938446045
+      },
+      "cll_margin": 6.76027774810791
+    },
+    {
+      "item_id": "fosent_105",
+      "reference_label": 0,
+      "gen_prediction": 0,
+      "gen_parseable": true,
+      "cll_prediction": 0,
+      "cll_scores": {
+        "-1": -10.330834865570068,
+        "0": -8.437238693237305,
+        "1": -15.469280242919922
+      },
+      "cll_margin": 1.8935961723327637
+    },
+    {
+      "item_id": "fosent_106",
+      "reference_label": 0,
+      "gen_prediction": null,
+      "gen_parseable": false,
+      "cll_prediction": 0,
+      "cll_scores": {
+        "-1": -18.447153568267822,
+        "0": -10.700172424316406,
+        "1": -19.81778335571289
+      },
+      "cll_margin": 7.746981143951416
+    },
+    {
+      "item_id": "fosent_107",
+      "reference_label": -1,
+      "gen_prediction": null,
+      "gen_parseable": false,
+      "cll_prediction": 0,
+      "cll_scores": {
+        "-1": -13.701988220214844,
+        "0": -6.897200107574463,
+        "1": -18.073589324951172
+      },
+      "cll_margin": 6.804788112640381
+    },
+    {
+      "item_id": "fosent_108",
+      "reference_label": 1,
+      "gen_prediction": null,
+      "gen_parseable": false,
+      "cll_prediction": 0,
+      "cll_scores": {
+        "-1": -14.422340869903564,
+        "0": -7.7914958000183105,
+        "1": -18.951046466827393
+      },
+      "cll_margin": 6.630845069885254
+    },
+    {
+      "item_id": "fosent_109",
+      "reference_label": -1,
+      "gen_prediction": null,
+      "gen_parseable": false,
+      "cll_prediction": 0,
+      "cll_scores": {
+        "-1": -16.47489356994629,
+        "0": -10.283393859863281,
+        "1": -16.28264617919922
+      },
+      "cll_margin": 5.9992523193359375
+    },
+    {
+      "item_id": "fosent_110",
+      "reference_label": 0,
+      "gen_prediction": null,
+      "gen_parseable": false,
+      "cll_prediction": 0,
+      "cll_scores": {
+        "-1": -13.745383262634277,
+        "0": -7.0395002365112305,
+        "1": -16.123428344726562
+      },
+      "cll_margin": 6.705883026123047
+    },
+    {
+      "item_id": "fosent_111",
+      "reference_label": 1,
+      "gen_prediction": null,
+      "gen_parseable": false,
+      "cll_prediction": 0,
+      "cll_scores": {
+        "-1": -14.606026649475098,
+        "0": -9.679388999938965,
+        "1": -18.344536781311035
+      },
+      "cll_margin": 4.926637649536133
+    },
+    {
+      "item_id": "fosent_112",
+      "reference_label": 0,
+      "gen_prediction": 0,
+      "gen_parseable": true,
+      "cll_prediction": 0,
+      "cll_scores": {
+        "-1": -14.248598098754883,
+        "0": -8.097472190856934,
+        "1": -15.506536960601807
+      },
+      "cll_margin": 6.151125907897949
+    },
+    {
+      "item_id": "fosent_113",
+      "reference_label": 0,
+      "gen_prediction": null,
+      "gen_parseable": false,
+      "cll_prediction": 0,
+      "cll_scores": {
+        "-1": -15.792521476745605,
+        "0": -9.443718910217285,
+        "1": -16.29612445831299
+      },
+      "cll_margin": 6.34880256652832
+    },
+    {
+      "item_id": "fosent_114",
+      "reference_label": 0,
+      "gen_prediction": null,
+      "gen_parseable": false,
+      "cll_prediction": 0,
+      "cll_scores": {
+        "-1": -15.666980266571045,
+        "0": -7.674869537353516,
+        "1": -15.975098609924316
+      },
+      "cll_margin": 7.992110729217529
+    },
+    {
+      "item_id": "fosent_115",
+      "reference_label": 1,
+      "gen_prediction": null,
+      "gen_parseable": false,
+      "cll_prediction": 0,
+      "cll_scores": {
+        "-1": -13.904821872711182,
+        "0": -8.02827501296997,
+        "1": -15.225918292999268
+      },
+      "cll_margin": 5.876546859741211
+    },
+    {
+      "item_id": "fosent_116",
+      "reference_label": 1,
+      "gen_prediction": null,
+      "gen_parseable": false,
+      "cll_prediction": 0,
+      "cll_scores": {
+        "-1": -16.93794822692871,
+        "0": -9.73345422744751,
+        "1": -17.855459213256836
+      },
+      "cll_margin": 7.204493999481201
+    },
+    {
+      "item_id": "fosent_117",
+      "reference_label": 0,
+      "gen_prediction": 1,
+      "gen_parseable": true,
+      "cll_prediction": 0,
+      "cll_scores": {
+        "-1": -15.560352802276611,
+        "0": -8.178805828094482,
+        "1": -17.50352907180786
+      },
+      "cll_margin": 7.381546974182129
+    },
+    {
+      "item_id": "fosent_118",
+      "reference_label": 1,
+      "gen_prediction": null,
+      "gen_parseable": false,
+      "cll_prediction": 0,
+      "cll_scores": {
+        "-1": -17.37409543991089,
+        "0": -9.884381294250488,
+        "1": -19.338025093078613
+      },
+      "cll_margin": 7.4897141456604
+    },
+    {
+      "item_id": "fosent_119",
+      "reference_label": 0,
+      "gen_prediction": null,
+      "gen_parseable": false,
+      "cll_prediction": 0,
+      "cll_scores": {
+        "-1": -15.720114707946777,
+        "0": -6.973151206970215,
+        "1": -17.45051145553589
+      },
+      "cll_margin": 8.746963500976562
+    },
+    {
+      "item_id": "fosent_120",
+      "reference_label": 0,
+      "gen_prediction": null,
+      "gen_parseable": false,
+      "cll_prediction": 0,
+      "cll_scores": {
+        "-1": -16.35610580444336,
+        "0": -6.751212120056152,
+        "1": -17.0236759185791
+      },
+      "cll_margin": 9.604893684387207
+    },
+    {
+      "item_id": "fosent_121",
+      "reference_label": -1,
+      "gen_prediction": null,
+      "gen_parseable": false,
+      "cll_prediction": 0,
+      "cll_scores": {
+        "-1": -17.55893898010254,
+        "0": -10.711836338043213,
+        "1": -17.52193260192871
+      },
+      "cll_margin": 6.810096263885498
+    },
+    {
+      "item_id": "fosent_122",
+      "reference_label": 1,
+      "gen_prediction": 0,
+      "gen_parseable": true,
+      "cll_prediction": 0,
+      "cll_scores": {
+        "-1": -14.405355453491211,
+        "0": -7.569039344787598,
+        "1": -16.950953483581543
+      },
+      "cll_margin": 6.836316108703613
+    },
+    {
+      "item_id": "fosent_123",
+      "reference_label": 1,
+      "gen_prediction": null,
+      "gen_parseable": false,
+      "cll_prediction": 0,
+      "cll_scores": {
+        "-1": -13.490608215332031,
+        "0": -7.556900978088379,
+        "1": -16.440322875976562
+      },
+      "cll_margin": 5.933707237243652
+    },
+    {
+      "item_id": "fosent_124",
+      "reference_label": 0,
+      "gen_prediction": -1,
+      "gen_parseable": true,
+      "cll_prediction": 0,
+      "cll_scores": {
+        "-1": -12.864759922027588,
+        "0": -6.62308931350708,
+        "1": -16.13740301132202
+      },
+      "cll_margin": 6.241670608520508
+    },
+    {
+      "item_id": "fosent_125",
+      "reference_label": 0,
+      "gen_prediction": 0,
+      "gen_parseable": true,
+      "cll_prediction": 0,
+      "cll_scores": {
+        "-1": -16.56950044631958,
+        "0": -9.14525556564331,
+        "1": -17.848575115203857
+      },
+      "cll_margin": 7.4242448806762695
+    },
+    {
+      "item_id": "fosent_126",
+      "reference_label": 0,
+      "gen_prediction": null,
+      "gen_parseable": false,
+      "cll_prediction": 0,
+      "cll_scores": {
+        "-1": -17.013266563415527,
+        "0": -11.321374416351318,
+        "1": -17.115540504455566
+      },
+      "cll_margin": 5.691892147064209
+    },
+    {
+      "item_id": "fosent_127",
+      "reference_label": 0,
+      "gen_prediction": null,
+      "gen_parseable": false,
+      "cll_prediction": 0,
+      "cll_scores": {
+        "-1": -15.436190605163574,
+        "0": -9.095649242401123,
+        "1": -16.85531520843506
+      },
+      "cll_margin": 6.340541362762451
+    },
+    {
+      "item_id": "fosent_128",
+      "reference_label": 1,
+      "gen_prediction": null,
+      "gen_parseable": false,
+      "cll_prediction": 0,
+      "cll_scores": {
+        "-1": -15.628625392913818,
+        "0": -9.325039863586426,
+        "1": -16.725816249847412
+      },
+      "cll_margin": 6.303585529327393
+    },
+    {
+      "item_id": "fosent_129",
+      "reference_label": 0,
+      "gen_prediction": null,
+      "gen_parseable": false,
+      "cll_prediction": 0,
+      "cll_scores": {
+        "-1": -16.16789150238037,
+        "0": -10.851638793945312,
+        "1": -19.33696937561035
+      },
+      "cll_margin": 5.316252708435059
+    },
+    {
+      "item_id": "fosent_130",
+      "reference_label": 1,
+      "gen_prediction": null,
+      "gen_parseable": false,
+      "cll_prediction": 0,
+      "cll_scores": {
+        "-1": -16.554590225219727,
+        "0": -8.583772659301758,
+        "1": -18.280969619750977
+      },
+      "cll_margin": 7.970817565917969
+    },
+    {
+      "item_id": "fosent_131",
+      "reference_label": 0,
+      "gen_prediction": -1,
+      "gen_parseable": true,
+      "cll_prediction": 0,
+      "cll_scores": {
+        "-1": -16.31337594985962,
+        "0": -7.008272171020508,
+        "1": -17.80371332168579
+      },
+      "cll_margin": 9.305103778839111
+    },
+    {
+      "item_id": "fosent_132",
+      "reference_label": 1,
+      "gen_prediction": null,
+      "gen_parseable": false,
+      "cll_prediction": 0,
+      "cll_scores": {
+        "-1": -15.268582820892334,
+        "0": -8.642987728118896,
+        "1": -16.214959621429443
+      },
+      "cll_margin": 6.6255950927734375
+    },
+    {
+      "item_id": "fosent_133",
+      "reference_label": 0,
+      "gen_prediction": null,
+      "gen_parseable": false,
+      "cll_prediction": 0,
+      "cll_scores": {
+        "-1": -14.337271690368652,
+        "0": -7.815091133117676,
+        "1": -15.481389045715332
+      },
+      "cll_margin": 6.522180557250977
+    },
+    {
+      "item_id": "fosent_134",
+      "reference_label": 0,
+      "gen_prediction": 1,
+      "gen_parseable": true,
+      "cll_prediction": 0,
+      "cll_scores": {
+        "-1": -14.627100944519043,
+        "0": -6.334835052490234,
+        "1": -16.81859016418457
+      },
+      "cll_margin": 8.292265892028809
+    },
+    {
+      "item_id": "fosent_135",
+      "reference_label": -1,
+      "gen_prediction": null,
+      "gen_parseable": false,
+      "cll_prediction": 0,
+      "cll_scores": {
+        "-1": -13.374008178710938,
+        "0": -8.255872249603271,
+        "1": -16.34158992767334
+      },
+      "cll_margin": 5.118135929107666
+    },
+    {
+      "item_id": "fosent_136",
+      "reference_label": 0,
+      "gen_prediction": null,
+      "gen_parseable": false,
+      "cll_prediction": 0,
+      "cll_scores": {
+        "-1": -14.67214584350586,
+        "0": -8.591194152832031,
+        "1": -16.303778648376465
+      },
+      "cll_margin": 6.080951690673828
+    },
+    {
+      "item_id": "fosent_137",
+      "reference_label": 0,
+      "gen_prediction": null,
+      "gen_parseable": false,
+      "cll_prediction": 0,
+      "cll_scores": {
+        "-1": -15.31440258026123,
+        "0": -7.0565924644470215,
+        "1": -18.177505493164062
+      },
+      "cll_margin": 8.257810115814209
+    },
+    {
+      "item_id": "fosent_138",
+      "reference_label": 1,
+      "gen_prediction": null,
+      "gen_parseable": false,
+      "cll_prediction": 0,
+      "cll_scores": {
+        "-1": -14.785726547241211,
+        "0": -6.191226482391357,
+        "1": -17.61781883239746
+      },
+      "cll_margin": 8.594500064849854
+    },
+    {
+      "item_id": "fosent_139",
+      "reference_label": 0,
+      "gen_prediction": null,
+      "gen_parseable": false,
+      "cll_prediction": 0,
+      "cll_scores": {
+        "-1": -15.002641677856445,
+        "0": -7.440995693206787,
+        "1": -16.787428855895996
+      },
+      "cll_margin": 7.561645984649658
+    },
+    {
+      "item_id": "fosent_140",
+      "reference_label": 0,
+      "gen_prediction": 1,
+      "gen_parseable": true,
+      "cll_prediction": 0,
+      "cll_scores": {
+        "-1": -15.007994651794434,
+        "0": -10.802417278289795,
+        "1": -17.646541595458984
+      },
+      "cll_margin": 4.205577373504639
+    },
+    {
+      "item_id": "fosent_141",
+      "reference_label": 1,
+      "gen_prediction": null,
+      "gen_parseable": false,
+      "cll_prediction": 0,
+      "cll_scores": {
+        "-1": -14.3934965133667,
+        "0": -6.840503215789795,
+        "1": -15.700621128082275
+      },
+      "cll_margin": 7.552993297576904
+    },
+    {
+      "item_id": "fosent_142",
+      "reference_label": -1,
+      "gen_prediction": null,
+      "gen_parseable": false,
+      "cll_prediction": 0,
+      "cll_scores": {
+        "-1": -13.490449905395508,
+        "0": -8.92794942855835,
+        "1": -14.150163173675537
+      },
+      "cll_margin": 4.562500476837158
+    },
+    {
+      "item_id": "fosent_143",
+      "reference_label": 0,
+      "gen_prediction": null,
+      "gen_parseable": false,
+      "cll_prediction": 0,
+      "cll_scores": {
+        "-1": -14.581387042999268,
+        "0": -8.327033519744873,
+        "1": -18.00474977493286
+      },
+      "cll_margin": 6.2543535232543945
+    },
+    {
+      "item_id": "fosent_144",
+      "reference_label": -1,
+      "gen_prediction": null,
+      "gen_parseable": false,
+      "cll_prediction": 0,
+      "cll_scores": {
+        "-1": -15.895410537719727,
+        "0": -10.06135368347168,
+        "1": -16.959528923034668
+      },
+      "cll_margin": 5.834056854248047
+    },
+    {
+      "item_id": "fosent_145",
+      "reference_label": 0,
+      "gen_prediction": null,
+      "gen_parseable": false,
+      "cll_prediction": 0,
+      "cll_scores": {
+        "-1": -15.564597606658936,
+        "0": -9.723572731018066,
+        "1": -16.966987133026123
+      },
+      "cll_margin": 5.841024875640869
+    },
+    {
+      "item_id": "fosent_146",
+      "reference_label": 1,
+      "gen_prediction": null,
+      "gen_parseable": false,
+      "cll_prediction": 0,
+      "cll_scores": {
+        "-1": -15.430712699890137,
+        "0": -9.736719131469727,
+        "1": -18.678248405456543
+      },
+      "cll_margin": 5.69399356842041
+    },
+    {
+      "item_id": "fosent_147",
+      "reference_label": 1,
+      "gen_prediction": 1,
+      "gen_parseable": true,
+      "cll_prediction": 0,
+      "cll_scores": {
+        "-1": -14.542595863342285,
+        "0": -8.818754196166992,
+        "1": -16.972920417785645
+      },
+      "cll_margin": 5.723841667175293
+    },
+    {
+      "item_id": "fosent_148",
+      "reference_label": 0,
+      "gen_prediction": null,
+      "gen_parseable": false,
+      "cll_prediction": 0,
+      "cll_scores": {
+        "-1": -18.064321994781494,
+        "0": -10.440556526184082,
+        "1": -20.153865814208984
+      },
+      "cll_margin": 7.623765468597412
+    },
+    {
+      "item_id": "fosent_149",
+      "reference_label": 0,
+      "gen_prediction": null,
+      "gen_parseable": false,
+      "cll_prediction": 0,
+      "cll_scores": {
+        "-1": -17.264445304870605,
+        "0": -10.714972019195557,
+        "1": -18.07115077972412
+      },
+      "cll_margin": 6.549473285675049
+    },
+    {
+      "item_id": "fosent_150",
+      "reference_label": -1,
+      "gen_prediction": null,
+      "gen_parseable": false,
+      "cll_prediction": 0,
+      "cll_scores": {
+        "-1": -13.596174716949463,
+        "0": -8.777340412139893,
+        "1": -14.430294513702393
+      },
+      "cll_margin": 4.81883430480957
+    },
+    {
+      "item_id": "fosent_151",
+      "reference_label": 1,
+      "gen_prediction": null,
+      "gen_parseable": false,
+      "cll_prediction": 0,
+      "cll_scores": {
+        "-1": -16.396223068237305,
+        "0": -9.706741333007812,
+        "1": -16.888360500335693
+      },
+      "cll_margin": 6.689481735229492
+    },
+    {
+      "item_id": "fosent_152",
+      "reference_label": 0,
+      "gen_prediction": null,
+      "gen_parseable": false,
+      "cll_prediction": 0,
+      "cll_scores": {
+        "-1": -14.268445014953613,
+        "0": -10.279139995574951,
+        "1": -16.01063632965088
+      },
+      "cll_margin": 3.989305019378662
+    },
+    {
+      "item_id": "fosent_153",
+      "reference_label": 0,
+      "gen_prediction": null,
+      "gen_parseable": false,
+      "cll_prediction": 0,
+      "cll_scores": {
+        "-1": -16.968911170959473,
+        "0": -11.332515239715576,
+        "1": -18.606544494628906
+      },
+      "cll_margin": 5.6363959312438965
+    },
+    {
+      "item_id": "fosent_154",
+      "reference_label": 0,
+      "gen_prediction": null,
+      "gen_parseable": false,
+      "cll_prediction": 0,
+      "cll_scores": {
+        "-1": -13.703837394714355,
+        "0": -5.491283893585205,
+        "1": -15.527491569519043
+      },
+      "cll_margin": 8.21255350112915
+    },
+    {
+      "item_id": "fosent_155",
+      "reference_label": 0,
+      "gen_prediction": null,
+      "gen_parseable": false,
+      "cll_prediction": 0,
+      "cll_scores": {
+        "-1": -14.611392974853516,
+        "0": -8.226171970367432,
+        "1": -17.95288896560669
+      },
+      "cll_margin": 6.385221004486084
+    },
+    {
+      "item_id": "fosent_156",
+      "reference_label": 0,
+      "gen_prediction": null,
+      "gen_parseable": false,
+      "cll_prediction": 0,
+      "cll_scores": {
+        "-1": -16.067605018615723,
+        "0": -9.151566505432129,
+        "1": -18.324837684631348
+      },
+      "cll_margin": 6.916038513183594
+    },
+    {
+      "item_id": "fosent_157",
+      "reference_label": 1,
+      "gen_prediction": null,
+      "gen_parseable": false,
+      "cll_prediction": 0,
+      "cll_scores": {
+        "-1": -16.297170639038086,
+        "0": -9.652091026306152,
+        "1": -15.969727039337158
+      },
+      "cll_margin": 6.317636013031006
+    },
+    {
+      "item_id": "fosent_158",
+      "reference_label": 1,
+      "gen_prediction": null,
+      "gen_parseable": false,
+      "cll_prediction": 0,
+      "cll_scores": {
+        "-1": -15.09246826171875,
+        "0": -9.001579284667969,
+        "1": -16.61773681640625
+      },
+      "cll_margin": 6.090888977050781
+    },
+    {
+      "item_id": "fosent_159",
+      "reference_label": 1,
+      "gen_prediction": null,
+      "gen_parseable": false,
+      "cll_prediction": 0,
+      "cll_scores": {
+        "-1": -16.59953212738037,
+        "0": -9.550933361053467,
+        "1": -17.455657958984375
+      },
+      "cll_margin": 7.048598766326904
+    },
+    {
+      "item_id": "fosent_160",
+      "reference_label": -1,
+      "gen_prediction": null,
+      "gen_parseable": false,
+      "cll_prediction": 0,
+      "cll_scores": {
+        "-1": -18.332801818847656,
+        "0": -11.149713039398193,
+        "1": -18.78588056564331
+      },
+      "cll_margin": 7.183088779449463
+    },
+    {
+      "item_id": "fosent_161",
+      "reference_label": 1,
+      "gen_prediction": null,
+      "gen_parseable": false,
+      "cll_prediction": 0,
+      "cll_scores": {
+        "-1": -13.97973918914795,
+        "0": -9.02048397064209,
+        "1": -16.294845581054688
+      },
+      "cll_margin": 4.959255218505859
+    },
+    {
+      "item_id": "fosent_162",
+      "reference_label": 0,
+      "gen_prediction": null,
+      "gen_parseable": false,
+      "cll_prediction": 0,
+      "cll_scores": {
+        "-1": -13.180126190185547,
+        "0": -3.9410510063171387,
+        "1": -14.621641159057617
+      },
+      "cll_margin": 9.239075183868408
+    },
+    {
+      "item_id": "fosent_163",
+      "reference_label": 1,
+      "gen_prediction": null,
+      "gen_parseable": false,
+      "cll_prediction": 0,
+      "cll_scores": {
+        "-1": -17.795998573303223,
+        "0": -11.797964572906494,
+        "1": -18.788880825042725
+      },
+      "cll_margin": 5.9980340003967285
+    },
+    {
+      "item_id": "fosent_164",
+      "reference_label": -1,
+      "gen_prediction": 1,
+      "gen_parseable": true,
+      "cll_prediction": 0,
+      "cll_scores": {
+        "-1": -13.777470588684082,
+        "0": -8.57342529296875,
+        "1": -16.27206563949585
+      },
+      "cll_margin": 5.204045295715332
+    },
+    {
+      "item_id": "fosent_165",
+      "reference_label": 0,
+      "gen_prediction": null,
+      "gen_parseable": false,
+      "cll_prediction": 0,
+      "cll_scores": {
+        "-1": -17.03755760192871,
+        "0": -9.740294456481934,
+        "1": -18.88760232925415
+      },
+      "cll_margin": 7.297263145446777
+    }
+  ]
+}

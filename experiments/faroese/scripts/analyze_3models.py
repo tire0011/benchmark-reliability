@@ -1,0 +1,223 @@
+"""Comprehensive 3-model statistical analysis.
+
+Compares baseline (EN), ISL (Icelandic), FAF (Faroese) across all tasks.
+Computes paired statistical tests with item-level data.
+"""
+
+import json
+import os
+import sys
+
+sys.path.insert(0, os.path.join(os.path.dirname(__file__), '..', '..', '..', 'packages', 'benchmark-validation', 'src'))
+from benchmark_validation import (
+    ItemResult,
+    mcnemar_test,
+    paired_bootstrap_ci,
+    paired_permutation_test,
+    detect_floor_ceiling,
+    spearman_rho,
+    kendall_tau,
+)
+
+RESULTS_DIR = '${RESULTS_DIR}'
+MODELS = ['baseline', 'isl', 'faf']
+MODEL_LABELS = {'baseline': 'EN-baseline', 'isl': 'ISL-control', 'faf': 'FAF-10%'}
+
+
+def load_task_results(task_suffix):
+    """Load results for a task across all models."""
+    results = {}
+    for model in MODELS:
+        # Try different filename patterns
+        patterns = [
+            f'{model}_{task_suffix}.json',
+            f'{model}_{task_suffix}_full.json',
+        ]
+        for pattern in patterns:
+            path = os.path.join(RESULTS_DIR, pattern)
+            if os.path.exists(path):
+                with open(path, encoding='utf-8') as f:
+                    data = json.load(f)
+                results[model] = data
+                break
+    return results
+
+
+def to_item_results(data, model):
+    """Convert to ItemResult list."""
+    results = []
+    for p in data.get('predictions', []):
+        results.append(ItemResult(
+            item_id=p['item_id'],
+            model=model,
+            correct=p['correct'],
+            score=p.get('score', 0.0),
+            prediction=p.get('prediction'),
+            reference=p.get('reference'),
+        ))
+    return results
+
+
+def accuracy_fn(results):
+    if not results:
+        return 0.0
+    return sum(1 for r in results if r.correct) / len(results) * 100.0
+
+
+def analyze_task(task_name, task_suffix, chance_level=50.0):
+    """Full analysis for one task."""
+    print(f'\n{"="*80}')
+    print(f'TASK: {task_name}')
+    print('='*80)
+
+    data = load_task_results(task_suffix)
+    if len(data) < 2:
+        print(f'  Skipping (insufficient data: {list(data.keys())})')
+        return None
+
+    # Convert to ItemResults
+    item_results = {m: to_item_results(d, m) for m, d in data.items()}
+
+    # Accuracies
+    print('\nAccuracies:')
+    accs = {}
+    for model in MODELS:
+        if model in item_results:
+            acc = accuracy_fn(item_results[model])
+            accs[model] = acc
+            n = len(item_results[model])
+            print(f'  {MODEL_LABELS[model]:15s}: {acc:6.2f}% (n={n})')
+
+    # Floor/ceiling
+    fc = detect_floor_ceiling(list(accs.values()), chance_level=chance_level)
+    print(f'\nFloor detected: {fc["floor_detected"]} ({fc["at_floor_fraction"]*100:.0f}% at floor)')
+    print(f'Ceiling detected: {fc["ceiling_detected"]} ({fc["at_ceiling_fraction"]*100:.0f}% at ceiling)')
+
+    # Pairwise comparisons
+    print('\nPairwise Comparisons:')
+    pairwise_results = {}
+    models_present = [m for m in MODELS if m in item_results]
+    for i, ma in enumerate(models_present):
+        for mb in models_present[i + 1:]:
+            ra = item_results[ma]
+            rb = item_results[mb]
+            delta = accs[ma] - accs[mb]
+
+            mcnemar = mcnemar_test(ra, rb)
+            bootstrap = paired_bootstrap_ci(ra, rb, accuracy_fn, n_resamples=2000, seed=42)
+            permutation = paired_permutation_test(ra, rb, accuracy_fn, n_permutations=2000, seed=42)
+
+            pair_key = f'{ma}_vs_{mb}'
+            pairwise_results[pair_key] = {
+                'delta': delta,
+                'mcnemar_p': mcnemar.get('p_value'),
+                'mcnemar_b01': mcnemar.get('b01'),
+                'mcnemar_b10': mcnemar.get('b10'),
+                'bootstrap_ci': [bootstrap.get('ci_lower'), bootstrap.get('ci_upper')],
+                'bootstrap_excludes_zero': bootstrap.get('ci_excludes_zero'),
+                'permutation_p': permutation.get('p_value'),
+            }
+
+            print(f'\n  {MODEL_LABELS[ma]} vs {MODEL_LABELS[mb]}:')
+            print(f'    Delta: {delta:+.2f}pp')
+            print(f'    McNemar: p={mcnemar.get("p_value", 1.0):.4f} (b01={mcnemar.get("b01")}, b10={mcnemar.get("b10")})')
+            ci_lo = bootstrap.get('ci_lower', 0)
+            ci_hi = bootstrap.get('ci_upper', 0)
+            print(f'    Bootstrap 95% CI: [{ci_lo:.2f}, {ci_hi:.2f}] (excludes zero: {bootstrap.get("ci_excludes_zero")})')
+            print(f'    Permutation: p={permutation.get("p_value", 1.0):.4f}')
+
+    return {
+        'task': task_name,
+        'accuracies': accs,
+        'floor_ceiling': fc,
+        'pairwise': pairwise_results,
+    }
+
+
+def analyze_fosent():
+    """Special analysis for FoSent (has both generative and CLL)."""
+    print(f'\n{"="*80}')
+    print('TASK: FoSent (generative vs CLL protocol comparison)')
+    print('='*80)
+
+    data = load_task_results('fosent_full')
+    if len(data) < 2:
+        print('  Skipping (insufficient data)')
+        return None
+
+    print('\nProtocol Comparison (MCC x100):')
+    print(f'{"Model":15s} {"Gen MCC":>10s} {"CLL MCC":>10s} {"Gen Acc":>10s} {"CLL Acc":>10s} {"Parseable":>10s}')
+    print('-' * 70)
+    for model in MODELS:
+        if model in data:
+            d = data[model]
+            gen = d.get('generative', {})
+            cll = d.get('cll', {})
+            print(f'{MODEL_LABELS[model]:15s} {gen.get("mcc", 0):>10.2f} {cll.get("mcc", 0):>10.2f} '
+                  f'{gen.get("accuracy", 0):>10.2f} {cll.get("accuracy", 0):>10.2f} '
+                  f'{gen.get("parseable_rate", 0):>10.1f}%')
+
+    # CLL class distribution analysis
+    print('\nCLL Prediction Distribution:')
+    from collections import Counter
+    for model in MODELS:
+        if model in data:
+            preds = data[model].get('predictions', [])
+            cll_preds = Counter(p['cll_prediction'] for p in preds)
+            refs = Counter(p['reference_label'] for p in preds)
+            print(f'  {MODEL_LABELS[model]:15s} CLL preds: {dict(cll_preds)}')
+            if model == MODELS[0]:
+                print(f'  {"(reference)":15s} refs:    {dict(refs)}')
+
+    return {'task': 'fosent', 'data': {m: data[m] for m in MODELS if m in data}}
+
+
+def main():
+    all_results = {}
+
+    # MultiBLiMP (chance = 50%)
+    r = analyze_task('MultiBLiMP', 'multiblimp', chance_level=50.0)
+    if r:
+        all_results['multiblimp'] = r
+
+    # PIQA nonparallel (chance = 50%)
+    r = analyze_task('PIQA nonparallel', 'piqa_nonparallel', chance_level=50.0)
+    if r:
+        all_results['piqa_nonparallel'] = r
+
+    # PIQA parallel (chance = 50%)
+    r = analyze_task('PIQA parallel', 'piqa_parallel', chance_level=50.0)
+    if r:
+        all_results['piqa_parallel'] = r
+
+    # SIB-200 (chance = 1/7 = 14.3%)
+    r = analyze_task('SIB-200 CF', 'sib200_cf', chance_level=14.3)
+    if r:
+        all_results['sib200_cf'] = r
+
+    # FoSent special analysis
+    r = analyze_fosent()
+    if r:
+        all_results['fosent'] = r
+
+    # Save results
+    output_path = os.path.join(RESULTS_DIR, 'statistical_analysis.json')
+    with open(output_path, 'w', encoding='utf-8') as f:
+        json.dump(all_results, f, ensure_ascii=False, indent=2, default=str)
+    print(f'\n\nResults saved to {output_path}')
+
+    # Print summary ranking
+    print(f'\n{"="*80}')
+    print('SUMMARY: Model Rankings by Task')
+    print('='*80)
+    for task_name, result in all_results.items():
+        if task_name == 'fosent':
+            continue
+        accs = result.get('accuracies', {})
+        ranking = sorted(accs.items(), key=lambda x: x[1], reverse=True)
+        rank_str = ' > '.join(f'{MODEL_LABELS[m]}({a:.1f}%)' for m, a in ranking)
+        print(f'  {task_name:20s}: {rank_str}')
+
+
+if __name__ == '__main__':
+    main()
