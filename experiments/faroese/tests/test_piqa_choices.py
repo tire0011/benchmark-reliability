@@ -64,8 +64,14 @@ class PIQARegression(unittest.TestCase):
         for path in (ROOT / 'results').glob('*_piqa_parallel*.json'):
             with self.subTest(path=path.name):
                 data = json.loads(path.read_text())
-                self.assertFalse(data['evaluation_valid'])
-                self.assertFalse(valid_parallel_result(data))
+                if '_4choice' in path.name:
+                    # Corrected four-choice re-evaluation: valid and accepted.
+                    self.assertTrue(data['evaluation_valid'])
+                    self.assertTrue(valid_parallel_result(data))
+                else:
+                    # Historical two-of-four-choice runs: invalid and rejected.
+                    self.assertFalse(data['evaluation_valid'])
+                    self.assertFalse(valid_parallel_result(data))
         self.assertTrue(valid_parallel_result({
             'num_choices': 4,
             'predictions': [{'choice_logliks': [-4, -3, -2, -1], 'reference': 3, 'prediction': 3}],

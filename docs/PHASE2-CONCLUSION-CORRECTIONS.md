@@ -30,6 +30,8 @@ Uniform guessing over four choices gives 25% in expectation; guessing only from 
 
 **Action:** Before any corrected inference, require four nonempty choices, valid gold labels, scores for every option, and an offline regression in which option 3 wins. Both evaluator paths now validate and score the full split-specific choice set; legacy artifacts are marked invalid and excluded from analysis. No model inference was rerun for this correction. A future valid run should separately check protocol parity (including tokenization and score normalization) against a pinned upstream runner.
 
+**Follow-up (2026-12-31):** The corrected four-choice re-evaluation has since been run on the same three checkpoints (dataset `mrlbenchmarks/global-piqa-parallel@30377478`, n=103). It detected **no statistically significant difference** between models (exact McNemar p>=0.40 on both protocols) or vs the 25% chance baseline (all 95% Wilson CIs include 25%) — absence of evidence, not proof of equivalence or exact chance performance. Historical runs remain invalid and unchanged. Details: [REEVAL-PIQA-PARALLEL-4CHOICE.md](../experiments/faroese/REEVAL-PIQA-PARALLEL-4CHOICE.md), `experiments/faroese/results/piqa_parallel_4choice_statistical_analysis.json`.
+
 ---
 
 ## Correction 3: Item-level uncertainty vs training-seed variance

@@ -15,7 +15,7 @@ included as item-level predictions with anonymized item IDs.
 
 ## PIQA Parallel validity notice (2026-12-31)
 
-The six historical `*_piqa_parallel*.json` files and the Parallel section of `statistical_analysis.json` are marked `evaluation_valid: false`. They preserve the original predictions and statistics as evidence of an incomplete choice set, not as benchmark results. Analysis consumers reject historical Parallel artifacts without complete four-choice scores. New runs must record `num_choices: 4` and a four-element `choice_logliks` array per item (plus normalized scores/counts for the continuation evaluator). Other tasks, including two-choice Non-Parallel, are unaffected. See [Correction 2](../../../docs/PHASE2-CONCLUSION-CORRECTIONS.md#correction-2-piqa-parallel--invalid-local-evaluation).
+The six historical `*_piqa_parallel.json` / `*_piqa_parallel_lmeval.json` files and the Parallel section of `statistical_analysis.json` are marked `evaluation_valid: false`. They preserve the original predictions and statistics as evidence of an incomplete choice set, not as benchmark results. Analysis consumers reject historical Parallel artifacts without complete four-choice scores. The corrected four-choice re-evaluation (2026-12-31) is stored separately under `*_piqa_parallel_4choice*.json` (marked `evaluation_valid: true`, with `num_choices: 4` and a four-element `choice_logliks` array per item, plus normalized scores/counts for the continuation evaluator) with aggregate statistics in `piqa_parallel_4choice_statistical_analysis.json`; historical files are unchanged and the two protocols are never mixed. Other tasks, including two-choice Non-Parallel, are unaffected. See [Correction 2](../../../docs/PHASE2-CONCLUSION-CORRECTIONS.md#correction-2-piqa-parallel--invalid-local-evaluation) and [REEVAL-PIQA-PARALLEL-4CHOICE.md](../REEVAL-PIQA-PARALLEL-4CHOICE.md).
 
 ## File Naming Convention
 
@@ -33,6 +33,8 @@ The six historical `*_piqa_parallel*.json` files and the Parallel section of `st
 |---|---|---|---|
 | `*_multiblimp.json` | jumelet/multiblimp | CC-BY-4.0 | Item-level predictions |
 | `*_piqa_*.json` | mrlbenchmarks/global-piqa-* | CC-BY-SA-4.0 | Item-level predictions |
+| `*_piqa_parallel_4choice*.json` | mrlbenchmarks/global-piqa-parallel@30377478 | CC-BY-SA-4.0 | Item-level predictions, corrected 4-choice rerun (valid) |
+| `piqa_parallel_4choice_statistical_analysis.json` | mrlbenchmarks/global-piqa-parallel@30377478 | CC-BY-SA-4.0 | Aggregate statistics for the corrected 4-choice rerun |
 | `*_sib200_cf.json` | Davlan/sib200 | CC-BY-SA-4.0 | Item-level predictions |
 | `fosent_aggregate.json` | hafsteinn/faroese_sentiment_analysis | CC-BY-NC-4.0 | **Aggregate only** (no item-level) |
 | `statistical_analysis.json` | All of the above | Mixed | Aggregate statistics |

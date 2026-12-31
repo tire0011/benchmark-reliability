@@ -138,9 +138,19 @@ My Phase 2 implementation differed in three ways:
 
 **FAF acc_bytes = 71.00% matches the published aggregate of 71.0%.** This is consistent with the protocol differences (space separator, scoring scope), but does not establish item-level identity.
 
-### 4.4 PIQA Parallel (lm-eval style; invalid historical results)
+### 4.4 PIQA Parallel (lm-eval style)
 
-The local numbers below are preserved as historical evidence only. They are not valid benchmark results.
+**Corrected four-choice re-evaluation (2026-12-31, valid):**
+
+| Model | acc | acc_norm | acc_bytes | Published acc_bytes |
+|---|---:|---:|---:|---:|
+| baseline | 23.30% | 24.27% | 22.33% | 24.27% |
+| FAF | 21.36% | 24.27% | 22.33% | 18.4% |
+| ISL | 21.36% | 21.36% | 24.27% | — |
+
+No statistically significant difference was detected between models (exact McNemar p>=0.81 on acc) or vs the 25% four-choice chance baseline (all 95% Wilson CIs include 25%) — absence of evidence, not proof of equivalence or exact chance performance. Item-level records: `experiments/faroese/results/*_piqa_parallel_4choice*.json`; statistics: `piqa_parallel_4choice_statistical_analysis.json`; report: `experiments/faroese/REEVAL-PIQA-PARALLEL-4CHOICE.md`.
+
+**Historical (invalid) local numbers, preserved as evidence only — not valid benchmark results:**
 
 | Model | acc | acc_norm | acc_bytes | Published acc_bytes |
 |---|---:|---:|---:|---:|
@@ -148,7 +158,7 @@ The local numbers below are preserved as historical evidence only. They are not 
 | FAF | 25.24% | 24.27% | 24.27% | 18.4% |
 | ISL | 28.16% | 28.16% | 22.33% | — |
 
-**Correction (2026-12-31):** The Parallel split has four choices, but both local evaluators scored only two. 47/103 gold labels were unreachable. The previously asserted 50% chance level and anti-correlation interpretation are withdrawn. Uniform four-way chance is 25%, but the incomplete scores cannot be repaired by changing the baseline. No model comparison is supported. See [Correction 2](PHASE2-CONCLUSION-CORRECTIONS.md#correction-2-piqa-parallel--invalid-local-evaluation).
+**Correction (2026-12-31):** The Parallel split has four choices, but both local evaluators scored only two. 47/103 gold labels were unreachable. The previously asserted 50% chance level and anti-correlation interpretation are withdrawn. Uniform four-way chance is 25%, but the incomplete scores cannot be repaired by changing the baseline; a corrected four-choice re-evaluation has since been run (table above). See [Correction 2](PHASE2-CONCLUSION-CORRECTIONS.md#correction-2-piqa-parallel--invalid-local-evaluation).
 
 ---
 

@@ -1,0 +1,117 @@
+{
+  "evaluation_valid": true,
+  "task": "piqa_parallel",
+  "description": "Corrected four-choice re-evaluation of Global PIQA Parallel (n=103). Historical two-of-four-choice runs remain invalid and are kept separate; see historical_invalid below and the *_piqa_parallel.json files marked evaluation_valid: false.",
+  "dataset": "mrlbenchmarks/global-piqa-parallel",
+  "dataset_revision": "30377478a7bff8ae4a93ddcc3e27ab19dd2a5da9",
+  "n_items": 103,
+  "num_choices": 4,
+  "chance_baseline": 0.25,
+  "chance_note": "Uniform chance over four choices is 25%. Confidence intervals are 95% Wilson score intervals; binomial_p_vs_chance is a two-sided exact binomial test against 25%. Non-significance does not prove equivalence or exact chance performance.",
+  "models": {
+    "baseline": {
+      "model": "openeurollm/lli-0.4b-baseline-30bt",
+      "model_revision": "5d7bed98",
+      "public_acc": 21.35922330097087,
+      "public_bytenorm_acc": 30.097087378640776,
+      "lmeval_acc": 23.300970873786408,
+      "lmeval_acc_norm": 24.271844660194176,
+      "lmeval_acc_bytes": 22.330097087378643,
+      "correct_lmeval": 24,
+      "wilson95_ci": [
+        16.19,
+        32.33
+      ],
+      "binomial_p_vs_chance": 0.7344
+    },
+    "faf": {
+      "model": "openeurollm/lli-0.4b-10p-hplt3-fao-30bt",
+      "model_revision": "0094bf55",
+      "public_acc": 24.271844660194176,
+      "public_bytenorm_acc": 31.06796116504854,
+      "lmeval_acc": 21.35922330097087,
+      "lmeval_acc_norm": 24.271844660194176,
+      "lmeval_acc_bytes": 22.330097087378643,
+      "correct_lmeval": 22,
+      "wilson95_ci": [
+        14.55,
+        30.23
+      ],
+      "binomial_p_vs_chance": 0.4278
+    },
+    "isl": {
+      "model": "openeurollm/lli-0.4b-10p-hplt3-isl-30bt",
+      "model_revision": "5bb176f4",
+      "public_acc": 19.41747572815534,
+      "public_bytenorm_acc": 29.126213592233007,
+      "lmeval_acc": 21.35922330097087,
+      "lmeval_acc_norm": 21.35922330097087,
+      "lmeval_acc_bytes": 24.271844660194176,
+      "correct_lmeval": 22,
+      "wilson95_ci": [
+        14.55,
+        30.23
+      ],
+      "binomial_p_vs_chance": 0.4278
+    }
+  },
+  "paired_mcnemar_lmeval": {
+    "baseline_vs_isl": {
+      "discordant_a_only": 12,
+      "discordant_b_only": 10,
+      "mcnemar_p": 0.8318
+    },
+    "baseline_vs_faf": {
+      "discordant_a_only": 10,
+      "discordant_b_only": 8,
+      "mcnemar_p": 0.8145
+    },
+    "isl_vs_faf": {
+      "discordant_a_only": 8,
+      "discordant_b_only": 8,
+      "mcnemar_p": 1.0
+    }
+  },
+  "paired_mcnemar_public_raw": {
+    "baseline_vs_isl": {
+      "discordant_a_only": 9,
+      "discordant_b_only": 7,
+      "mcnemar_p": 0.8036
+    },
+    "baseline_vs_faf": {
+      "discordant_a_only": 11,
+      "discordant_b_only": 14,
+      "mcnemar_p": 0.69
+    },
+    "isl_vs_faf": {
+      "discordant_a_only": 9,
+      "discordant_b_only": 14,
+      "mcnemar_p": 0.4049
+    }
+  },
+  "paired_note": "Exact two-sided McNemar tests on item-level correctness (discordant pairs only). No pairwise difference is statistically significant; this is absence of evidence, not proof of equivalence. Scope is limited to this task, these three checkpoints, and this dataset revision.",
+  "historical_invalid": {
+    "baseline": {
+      "public_acc": 27.184466019417474,
+      "lmeval_acc": 27.184466019417474,
+      "lmeval_acc_norm": 29.126213592233007,
+      "lmeval_acc_bytes": 22.330097087378643,
+      "evaluation_valid": false
+    },
+    "faf": {
+      "public_acc": 27.184466019417474,
+      "lmeval_acc": 25.24271844660194,
+      "lmeval_acc_norm": 24.271844660194176,
+      "lmeval_acc_bytes": 24.271844660194176,
+      "evaluation_valid": false
+    },
+    "isl": {
+      "public_acc": 26.21359223300971,
+      "lmeval_acc": 28.155339805825243,
+      "lmeval_acc_norm": 28.155339805825243,
+      "lmeval_acc_bytes": 22.330097087378643,
+      "evaluation_valid": false
+    }
+  },
+  "historical_note": "Historical two-of-four-choice runs, retained for audit only and marked evaluation_valid: false. Not comparable to the corrected 4-choice accuracies."
+}

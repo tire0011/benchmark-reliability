@@ -20,7 +20,7 @@ Can small-model benchmarks reliably guide training-data selection for larger lan
 - **PIQA non-parallel** matches the published aggregate (71.0% FAF accuracy) under the local lm-eval approximation
 - **MultiBLiMP** shows large local-vs-published discrepancies (99.14% local vs 96.12% published for FAF) — under investigation
 - **SIB-200** EN vs ISL difference is not statistically significant (McNemar p=1.0) — absence of evidence, not equivalence
-- **PIQA Parallel** local results are invalid: both historical evaluators scored only two of four options. No model comparison or anti-correlation conclusion is supported; see [correction](docs/PHASE2-CONCLUSION-CORRECTIONS.md#correction-2-piqa-parallel--invalid-local-evaluation).
+- **PIQA Parallel** historical local runs are invalid (both evaluators scored only two of four options; see [correction](docs/PHASE2-CONCLUSION-CORRECTIONS.md#correction-2-piqa-parallel--invalid-local-evaluation)). The corrected four-choice re-evaluation (n=103) found no statistically significant difference between the three models or vs the 25% chance baseline — absence of evidence, not proof of equivalence; see [re-evaluation report](experiments/faroese/REEVAL-PIQA-PARALLEL-4CHOICE.md).
 - **FoSent CLL** reveals class collapse for EN/ISL controls (166/166 predict "neutral")
 
 ## Repository Structure

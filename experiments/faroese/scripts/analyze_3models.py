@@ -40,6 +40,7 @@ def load_task_results(task_suffix, results_dir):
     for model in MODELS:
         # Try different filename patterns
         patterns = [
+            f'{model}_{task_suffix}_4choice.json',  # corrected PIQA Parallel rerun (valid) takes precedence
             f'{model}_{task_suffix}.json',
             f'{model}_{task_suffix}_full.json',
         ]
