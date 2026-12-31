@@ -51,17 +51,24 @@ _DEFAULT_RESULTS_DIR = os.path.join(
     'experiments', 'faroese', 'results'
 )
 
+sys.path.insert(0, os.path.join(_DEFAULT_RESULTS_DIR, '..', 'scripts'))
+from piqa_choices import valid_parallel_result
+
 # Tasks to analyze: (task_suffix, chance_level, description)
-# Chance levels: 50% for binary, 14.3% for 7-way classification
+# Chance levels: 50% for binary, 25% for four-way, 14.3% for seven-way
 TASKS = [
     ('multiblimp', 50.0, 'MultiBLiMP (binary minimal pairs)'),
     ('piqa_nonparallel_lmeval', 50.0, 'PIQA non-parallel (binary, lm-eval protocol)'),
-    ('piqa_parallel_lmeval', 50.0, 'PIQA parallel (binary, lm-eval protocol)'),
+    ('piqa_parallel_lmeval', 25.0, 'PIQA parallel (four-way, lm-eval approximation)'),
     ('sib200_cf', 14.3, 'SIB-200 (7-way topic classification)'),
 ]
 
 MODELS = ['baseline', 'isl', 'faf']
 MODEL_LABELS = {'baseline': 'EN', 'isl': 'ISL', 'faf': 'FAF'}
+
+
+class InvalidParallelResult(ValueError):
+    """Archived Parallel evaluator did not score the full choice set."""
 
 
 class ResultsNotFoundError(FileNotFoundError):
@@ -89,6 +96,9 @@ def load_predictions(results_dir: str, model: str, task: str) -> tuple[list[Item
 
     with open(path, encoding='utf-8') as f:
         data = json.load(f)
+
+    if task.startswith('piqa_parallel') and not valid_parallel_result(data):
+        raise InvalidParallelResult('Historical PIQA Parallel result did not score four choices; excluded')
 
     predictions = data.get('predictions', [])
     if not predictions:
@@ -153,6 +163,9 @@ def compare_three_models(
             results, metadata = load_predictions(results_dir, model, task)
             all_results[model] = results
             all_metadata[model] = metadata
+        except InvalidParallelResult as e:
+            print(f'  SKIP: {e}')
+            return None
         except ResultsNotFoundError as e:
             missing.append(str(e))
         except ValueError as e:

@@ -120,6 +120,8 @@
     }
   },
   "piqa_parallel": {
+    "evaluation_valid": false,
+    "invalid_reason": "Derived from historical two-of-four-choice runs; not valid for model comparison.",
     "task": "PIQA parallel",
     "accuracies": {
       "baseline": 27.184466019417474,

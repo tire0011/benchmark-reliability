@@ -2,7 +2,7 @@
 
 Supports:
 - MultiBLiMP: minimal pair log-likelihood comparison
-- PIQA (parallel/nonparallel): two-choice log-likelihood comparison
+- PIQA: four-choice parallel / two-choice nonparallel log-likelihood comparison
 - SIB-200: 7-way topic classification via label log-likelihood
 
 Stores item-level predictions for paired statistical analysis.
@@ -23,8 +23,7 @@ import time
 from dataclasses import dataclass, asdict
 from typing import Optional
 
-import torch
-from transformers import AutoModelForCausalLM, AutoTokenizer
+from piqa_choices import choice_count, validate_choices, winner
 
 # Add validation tool to path
 sys.path.insert(0, os.path.join(os.path.dirname(__file__), '..', '..', '..', 'packages', 'benchmark-validation', 'src'))
@@ -40,10 +39,13 @@ class ItemPrediction:
     loglik_a: float
     loglik_b: float
     metadata: dict
+    choice_logliks: Optional[list[float]] = None  # all PIQA choice scores
 
 
 def log_likelihood(model, tokenizer, text: str, device: str) -> float:
     """Compute sum of log-likelihoods for a text."""
+    import torch
+
     inputs = tokenizer(text, return_tensors='pt', add_special_tokens=True).to(device)
     with torch.no_grad():
         outputs = model(**inputs, labels=inputs['input_ids'])
@@ -90,37 +92,27 @@ def evaluate_multiblimp(model, tokenizer, data: list[dict], device: str,
 
 
 def evaluate_piqa(model, tokenizer, data: list[dict], device: str,
-                  normalize_by_bytes: bool = False) -> list[ItemPrediction]:
-    """Evaluate PIQA: compare log P(prompt+sol0) vs log P(prompt+sol1)."""
+                  normalize_by_bytes: bool = False, *, expected_choices: int) -> list[ItemPrediction]:
+    """Evaluate every choice; preserve the original scoring protocol."""
+    validated = [validate_choices(item, expected_choices) for item in data]
     results = []
-    for i, item in enumerate(data):
-        prompt = item['prompt']
-        sol0 = item['solution0']
-        sol1 = item['solution1']
-        label = item['label']  # 0 or 1
-
-        text0 = prompt + ' ' + sol0
-        text1 = prompt + ' ' + sol1
-
-        ll0 = log_likelihood(model, tokenizer, text0, device)
-        ll1 = log_likelihood(model, tokenizer, text1, device)
-
+    for i, (item, choices) in enumerate(zip(data, validated)):
+        scores = [log_likelihood(model, tokenizer, item['prompt'] + ' ' + sol, device)
+                  for sol in choices]
         if normalize_by_bytes:
-            # Byte-normalize only the solution part (common prompt cancels)
-            ll0 = ll0 / len(sol0.encode('utf-8'))
-            ll1 = ll1 / len(sol1.encode('utf-8'))
-
-        predicted = 0 if ll0 > ll1 else 1
-        correct = predicted == label
+            scores = [ll / len(sol.encode('utf-8')) for ll, sol in zip(scores, choices)]
+        predicted = winner(scores)
+        ranked = sorted(scores, reverse=True)
         results.append(ItemPrediction(
             item_id=item.get('example_id', f'piqa_{i}'),
-            correct=correct,
-            score=abs(ll0 - ll1),
+            correct=predicted == item['label'],
+            score=ranked[0] - ranked[1],
             prediction=predicted,
-            reference=label,
-            loglik_a=ll0,
-            loglik_b=ll1,
+            reference=item['label'],
+            loglik_a=scores[0],
+            loglik_b=scores[1],
             metadata={},
+            choice_logliks=scores,
         ))
     return results
 
@@ -192,6 +184,9 @@ def compute_accuracy(results: list[ItemPrediction]) -> float:
 
 
 def main():
+    import torch
+    from transformers import AutoModelForCausalLM, AutoTokenizer
+
     parser = argparse.ArgumentParser()
     parser.add_argument('--model', required=True)
     parser.add_argument('--task', required=True, choices=['multiblimp', 'piqa_nonparallel', 'piqa_parallel', 'sib200_cf'])
@@ -243,7 +238,8 @@ def main():
     if args.task == 'multiblimp':
         results = evaluate_multiblimp(model, tokenizer, data, args.device, args.normalize_bytes)
     elif args.task in ('piqa_nonparallel', 'piqa_parallel'):
-        results = evaluate_piqa(model, tokenizer, data, args.device, args.normalize_bytes)
+        results = evaluate_piqa(model, tokenizer, data, args.device, args.normalize_bytes,
+                                expected_choices=choice_count(args.task))
     elif args.task == 'sib200_cf':
         results = evaluate_sib200_cf(model, tokenizer, data, labels, args.device)
 
@@ -265,6 +261,8 @@ def main():
         'elapsed_seconds': elapsed,
         'predictions': [asdict(r) for r in results],
     }
+    if args.task.startswith('piqa_'):
+        output['num_choices'] = choice_count(args.task)
     os.makedirs(os.path.dirname(args.output), exist_ok=True)
     with open(args.output, 'w', encoding='utf-8') as f:
         json.dump(output, f, ensure_ascii=False, indent=2)

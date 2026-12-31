@@ -1,4 +1,6 @@
 {
+  "evaluation_valid": false,
+  "invalid_reason": "Historical evaluator scored only solutions 0 and 1 of four; do not use for model comparison.",
   "model": "openeurollm/lli-0.4b-10p-hplt3-isl-30bt",
   "task": "piqa_parallel",
   "protocol": "lumiopen-lm-eval-ae57daf4-approximation",

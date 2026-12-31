@@ -16,7 +16,7 @@ Phase 2 moved from descriptive analysis to experimental validation. We downloade
 
 2. **MultiBLiMP shows the strongest cross-lingual transfer.** Icelandic (84.48%) substantially outperforms English (59.48%) — McNemar p<0.0001, bootstrap CI [−32.33, −16.81] excludes zero. But Faroese (99.14%) is still significantly better than Icelandic (p<0.0001). MultiBLiMP captures general North Germanic morphosyntactic knowledge, not just Faroese-specific knowledge.
 
-3. **PIQA parallel is at floor for all models** (~27%, all pairwise p=1.0). It cannot differentiate any model pair at 0.4B scale.
+3. **PIQA Parallel local runs are invalid**: only two of four choices were scored; no model comparison or floor conclusion can be drawn.
 
 4. **FoSent CLL exhibits class collapse** for non-Faroese models: both English and Icelandic models predict "neutral" for 166/166 items (MCC=0.00). The Faroese model shows partial differentiation (MCC=8.92) but still strongly biased toward neutral (109/166).
 
@@ -68,7 +68,7 @@ All models: Qwen3ForCausalLM, hidden_size=1024, 28 layers, vocab=200064, max_seq
 |---|---|---|---|---|
 | MultiBLiMP-fo | `jumelet/multiblimp@de923efa` | Public | 232 | Minimal pairs |
 | PIQA nonparallel | `mrlbenchmarks/global-piqa-nonparallel@7394a871` | Public | 100 | Two-choice |
-| PIQA parallel | `mrlbenchmarks/global-piqa-parallel@30377478` | Public | 103 | Two-choice |
+| PIQA parallel | `mrlbenchmarks/global-piqa-parallel@30377478` | Public | 103 | Four-choice |
 | SIB-200 | `Davlan/sib200@38977a66` | Public | 204 test | 7 topics, Faroese labels from repo config |
 | FoQA | `alexandrainst/foqa@77814a0a` | Public | 128 val | Matches repo docs |
 | FoSent (EuroEval) | `EuroEval/fosent@d57f23c5` | **404 Not Found** | — | Dataset unavailable |
@@ -119,7 +119,7 @@ Built at `validation_tool/` — **32/32 unit tests passing**.
 |---|---:|---:|---:|---:|---:|
 | MultiBLiMP | 59.48% | 84.48% | **99.14%** | 50% | 96.12% |
 | PIQA nonparallel | 51.00% | 55.00% | **67.00%** | 50% | 71.0% |
-| PIQA parallel | 27.18% | 26.21% | 27.18% | 50% | 18.4% |
+| PIQA parallel (invalid local run) | 27.18%* | 26.21%* | 27.18%* | 25% | 18.4% |
 | SIB-200 CF (0-shot) | 12.75% | 12.25% | **42.65%** | 14.3% | 32.84% (7-shot) |
 | FoSent CLL MCC | 0.00 | 0.00 | **8.92** | 0 | N/A |
 | FoSent Gen MCC | −13.47 | 2.95 | **40.42** | 0 | N/A |
@@ -148,7 +148,9 @@ Built at `validation_tool/` — **32/32 unit tests passing**.
 
 **Interpretation:** EN vs ISL is **not significant** (p=0.62) — Icelandic provides no reliable benefit on PIQA nonparallel. FAF is significantly better than both EN (p=0.04) and ISL (p=0.017). PIQA nonparallel shows moderate Faroese-specific signal but cannot distinguish Icelandic from English.
 
-### 5.4 PIQA Parallel (103 items)
+### 5.4 PIQA Parallel (103 items; invalid historical results)
+
+*Historical numbers below and in §5.1 are retained only as evidence of the defective two-of-four-choice evaluator. They are not valid benchmark scores or comparable to the published result.*
 
 | Comparison | Delta | McNemar p | Bootstrap 95% CI |
 |---|---:|---:|---|
@@ -156,7 +158,7 @@ Built at `validation_tool/` — **32/32 unit tests passing**.
 | EN vs FAF | +0.00pp | 1.0000 | [−4.85, +3.88] |
 | ISL vs FAF | −0.97pp | 1.0000 | [−5.83, +3.88] |
 
-**Interpretation:** **Floor effect confirmed.** All models score ~27% (well below 50% chance for a two-choice task, suggesting systematic bias rather than random guessing). No pairwise comparison is significant. PIQA parallel cannot differentiate any model pair at 0.4B scale and should not be used for model selection at this scale.
+**Correction (2026-12-31):** Both local evaluators ignored solutions 2 and 3. In each of six saved runs, 47/103 gold labels were 2 or 3 and impossible to predict. Uniform four-choice chance is 25%; neither the floor nor anti-correlation claim follows. Corrected scores require a new four-choice evaluation; the original scores cannot be reconstructed. See [Correction 2](PHASE2-CONCLUSION-CORRECTIONS.md#correction-2-piqa-parallel--invalid-local-evaluation).
 
 ### 5.5 SIB-200 CF (204 items, 0-shot, native Faroese labels)
 
@@ -235,7 +237,7 @@ Based on experimental evidence with proper statistical tests:
 | **SIB-200** | **Yes** (strongest) | Yes | ISL=EN (p=1.0), FAF>>both (p<0.0001) |
 | **MultiBLiMP** | Partial (transfer from ISL) | Yes | Clear gradient, all p<0.0001, but ISL>>EN |
 | **PIQA nonparallel** | Moderate | Marginal | FAF>EN (p=0.04), FAF>ISL (p=0.017), but EN≈ISL |
-| **PIQA parallel** | No | **No** (floor) | All p=1.0, ~27% for all models |
+| **PIQA parallel** | Unknown | Not evaluated validly | Two-of-four-choice evaluator defect |
 | **FoSent CLL** | Weak | Marginal | Class collapse for EN/ISL, weak signal for FAF |
 | **FoSent Gen** | Yes (but protocol-sensitive) | No (0-shot) | Low parseable rates, instruction following fails |
 
@@ -275,7 +277,7 @@ Add item-level prediction storage and paired statistical analysis to the repo's 
 
 4. **FoSent generative parseable rate drops for non-English models** — English-centric parser cannot detect sentiment labels in Faroese/Icelandic generated text.
 
-5. **PIQA parallel at floor** — all models ~27%, no differentiation possible.
+5. **PIQA Parallel local evaluation invalid** — cannot infer floor or model differentiation.
 
 6. **FLORES gated** — requires web-based terms acceptance before programmatic access.
 

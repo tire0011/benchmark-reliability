@@ -12,18 +12,23 @@
 
 ---
 
-## Correction 2: "PIQA parallel at floor" → Low scores with possible systematic bias
+## Correction 2: PIQA Parallel — invalid local evaluation
 
-**Phase 2 claim:** "Floor effect confirmed. All models score ~27% (well below 50% chance for a two-choice task, suggesting systematic bias rather than random guessing)."
+**Historical claims (withdrawn):** The Phase 2 floor-effect claim and the Phase 3 anti-correlation interpretation both treated Parallel as a two-choice task.
 
-**Correction:** Scores below 50% on a two-choice task do not necessarily indicate a "floor effect." A floor effect means scores are at the minimum possible value (0% or chance level). Scores of ~27% are **below chance** (50%), which suggests **systematic anti-correlation** — the models consistently prefer the wrong answer. This could indicate:
-1. A systematic bias in the byte-normalization approach
-2. Label ordering effects (the model always prefers solution0 or solution1)
-3. Genuine inability to distinguish the options (but then scores should be ~50%, not 27%)
+**Correction (2026-12-31):** The [official Parallel dataset](https://huggingface.co/datasets/mrlbenchmarks/global-piqa-parallel) has four choices, not two. Both local evaluators at revision `d3870a1` scored only `solution0` and `solution1`.
 
-**Correct statement:** "All models score ~27% on PIQA parallel, significantly below the 50% chance level. This suggests systematic anti-correlation rather than a floor effect. No pairwise difference between models is significant (all p=1.0). The benchmark cannot differentiate models at 0.4B scale, but the below-chance scores warrant investigation of the scoring protocol."
+All six saved Parallel runs (three models, two protocols) contain 103 items with gold counts 28/28/25/22 for options 0/1/2/3. Neither option 2 nor 3 was predicted, so 47/103 correct answers were unreachable. The raw historical correct counts are retained below solely to document the defect.
 
-**Action item:** Investigate whether the byte-normalization or label ordering causes the below-chance performance.
+| Model | Original | lm-eval approximation (acc_bytes) |
+|---|---:|---:|
+| EN | 28/103 | 23/103 |
+| ISL | 27/103 | 23/103 |
+| FAF | 28/103 | 25/103 |
+
+Uniform guessing over four choices gives 25% in expectation; guessing only from 0/1 gives 28/103 with this label distribution. Merely changing the chance baseline cannot repair missing scores. All local Parallel scores, comparisons, and derived conclusions are invalid. This does not invalidate the separate two-choice Non-Parallel result (71/100 FAF under the local approximation); that matches the published aggregate, not necessarily every item.
+
+**Action:** Before any corrected inference, require four nonempty choices, valid gold labels, scores for every option, and an offline regression in which option 3 wins. Both evaluator paths now validate and score the full split-specific choice set; legacy artifacts are marked invalid and excluded from analysis. No model inference was rerun for this correction. A future valid run should separately check protocol parity (including tokenization and score normalization) against a pinned upstream runner.
 
 ---
 
@@ -76,7 +81,7 @@ The finding is **suggestive but preliminary**. The EN≈ISL result could be due 
 | # | Phase 2 Claim | Issue Type | Correction |
 |---|---|---|---|
 | 1 | "Icelandic provides zero benefit" | Absence of evidence ≠ equivalence | Fail to reject ≠ accept null; underpowered |
-| 2 | "PIQA parallel at floor" | Mislabeled effect | Below-chance ≠ floor; possible systematic bias |
+| 2 | "PIQA parallel at floor" / anti-correlation | Invalid local evaluator | Two of four choices scored; no inference supported |
 | 3 | Single seed caveat | Underemphasized | Training-seed variance confounds all comparisons |
 | 4 | "Most Faroese-specific" | Overstated | Preliminary; needs multi-seed + 7-shot validation |
 | 5 | FoSent substitute | Under-caveated | Different dataset; results may not transfer |

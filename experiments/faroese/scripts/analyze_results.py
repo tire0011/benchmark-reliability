@@ -16,6 +16,7 @@ import os
 import sys
 from dataclasses import dataclass, asdict
 from typing import Optional
+from piqa_choices import valid_parallel_result
 
 sys.path.insert(0, os.path.join(os.path.dirname(__file__), '..', '..', '..', 'packages', 'benchmark-validation', 'src'))
 from benchmark_validation import (
@@ -137,7 +138,9 @@ def analyze_checkpoint_dynamics(results_by_model_ckpt: dict[str, dict[str, list[
                 score=acc,
             ))
 
-    meta = compute_all_meta_measures(scores, task_name, chance_baseline=50.0)
+    meta = compute_all_meta_measures(
+        scores, task_name, chance_baseline=25.0 if task_name == "piqa_parallel" else 50.0
+    )
     return {
         'task': task_name,
         'monotonicity': meta.monotonicity,
@@ -232,6 +235,11 @@ def main():
         model = data.get('model', 'unknown')
         predictions = data.get('predictions', [])
 
+        if task == 'piqa_parallel' and not valid_parallel_result(data):
+            print(f'Skipping invalid/incomplete four-choice PIQA Parallel result: {filepath}')
+            continue
+        if not predictions:
+            continue
         if task not in tasks:
             tasks[task] = {}
         tasks[task][model] = to_item_results(predictions, model)
@@ -240,7 +248,8 @@ def main():
     all_results = {'tasks': {}}
     for task_name, results_by_model in tasks.items():
         print(f'Analyzing {task_name} ({len(results_by_model)} models)...')
-        chance = 50.0 if 'piqa' in task_name.lower() or 'multiblimp' in task_name.lower() else 100.0 / 7
+        chance = (25.0 if task_name == 'piqa_parallel' else
+                  50.0 if 'piqa' in task_name.lower() or 'multiblimp' in task_name.lower() else 100.0 / 7)
         analysis = analyze_task(results_by_model, task_name, chance_level=chance)
         all_results['tasks'][task_name] = analysis
 

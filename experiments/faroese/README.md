@@ -103,7 +103,7 @@ python scripts/analyze_3models.py
 |---|---|---|---|---|
 | MultiBLiMP | 59.48% | 84.48% | 99.14% | 96.12% |
 | PIQA nonpar (lm-eval) | 44.00% | 56.00% | 71.00% | 71.0% (exact) |
-| PIQA parallel (lm-eval) | 22.33% | 22.33% | 24.27% | 18.4% |
+| PIQA parallel (invalid historical local run) | 22.33%* | 22.33%* | 24.27%* | 18.4% |
 | SIB-200 CF (0-shot) | 12.75% | 12.25% | 42.65% | 32.84% (7-shot) |
 | FoSent CLL MCC | 0.00 | 0.00 | 8.92 | N/A |
 | FoSent Gen MCC | -13.47 | 2.95 | 40.42 | N/A |
@@ -113,7 +113,7 @@ python scripts/analyze_3models.py
 - **SIB-200**: EN vs ISL not significant (McNemar p=1.0, bootstrap CI [-0.98, +2.45]) — absence of evidence, not equivalence
 - **MultiBLiMP**: All pairwise differences significant (p<0.0001, bootstrap CIs exclude zero)
 - **PIQA nonparallel**: EN vs ISL p=0.029; EN vs FAF p=0.0001; ISL vs FAF p=0.0275
-- **PIQA parallel**: All pairwise p≈1.0, all models below 50% chance — systematic anti-correlation
+- **PIQA Parallel**: *Historical local scores are invalid.* Only two of four options were scored, so no pairwise comparison or anti-correlation conclusion is supported. Non-Parallel is unaffected. See [Correction 2](../../docs/PHASE2-CONCLUSION-CORRECTIONS.md#correction-2-piqa-parallel--invalid-local-evaluation).
 
 ## Environment
 

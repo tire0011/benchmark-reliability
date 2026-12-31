@@ -13,6 +13,10 @@ run `../scripts/eval_fosent.py` locally.
 All other result files derive from CC-BY-4.0 or CC-BY-SA-4.0 datasets and are
 included as item-level predictions with anonymized item IDs.
 
+## PIQA Parallel validity notice (2026-12-31)
+
+The six historical `*_piqa_parallel*.json` files and the Parallel section of `statistical_analysis.json` are marked `evaluation_valid: false`. They preserve the original predictions and statistics as evidence of an incomplete choice set, not as benchmark results. Analysis consumers reject historical Parallel artifacts without complete four-choice scores. New runs must record `num_choices: 4` and a four-element `choice_logliks` array per item (plus normalized scores/counts for the continuation evaluator). Other tasks, including two-choice Non-Parallel, are unaffected. See [Correction 2](../../../docs/PHASE2-CONCLUSION-CORRECTIONS.md#correction-2-piqa-parallel--invalid-local-evaluation).
+
 ## File Naming Convention
 
 ```

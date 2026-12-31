@@ -14,6 +14,8 @@ import json
 import os
 import sys
 
+from piqa_choices import valid_parallel_result
+
 sys.path.insert(0, os.path.join(os.path.dirname(__file__), '..', '..', '..', 'packages', 'benchmark-validation', 'src'))
 from benchmark_validation import (
     ItemResult,
@@ -81,6 +83,10 @@ def analyze_task(task_name, task_suffix, results_dir, chance_level=50.0):
     data = load_task_results(task_suffix, results_dir)
     if len(data) < 2:
         print(f'  Skipping (insufficient data: {list(data.keys())})')
+        return None
+
+    if task_suffix == "piqa_parallel" and not all(valid_parallel_result(d) for d in data.values()):
+        print("  Skipping invalid/incomplete four-choice PIQA Parallel results.")
         return None
 
     # Convert to ItemResults
@@ -245,8 +251,8 @@ def main():
     if r:
         all_results['piqa_nonparallel'] = r
 
-    # PIQA parallel (chance = 50%)
-    r = analyze_task('PIQA parallel', 'piqa_parallel', results_dir, chance_level=50.0)
+    # PIQA parallel (chance = 25%; skip incomplete historical runs)
+    r = analyze_task('PIQA parallel', 'piqa_parallel', results_dir, chance_level=25.0)
     if r:
         all_results['piqa_parallel'] = r
 

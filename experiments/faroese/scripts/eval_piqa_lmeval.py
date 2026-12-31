@@ -8,6 +8,7 @@ Official protocol (from LumiOpen/lm-evaluation-harness@ae57daf4):
   doc_to_target: label          # target = label field
   doc_to_choice: "{{[solution0, solution1]}}"  # choices = solution fields
   metric_list: [acc, acc_norm, acc_bytes]
+  Parallel has four choices (solution0 through solution3).
 
 Key differences from Phase 2 simplified implementation:
 1. No space added between prompt and solution (lm-eval concatenates token IDs)
@@ -22,8 +23,7 @@ import sys
 import time
 from dataclasses import dataclass, asdict
 
-import torch
-from transformers import AutoModelForCausalLM, AutoTokenizer
+from piqa_choices import choice_count, validate_choices, winner
 
 sys.path.insert(0, os.path.join(os.path.dirname(__file__), '..', '..', '..', 'packages', 'benchmark-validation', 'src'))
 
@@ -44,6 +44,11 @@ class PIQAPrediction:
     n_tokens_sol1: int
     n_bytes_sol0: int
     n_bytes_sol1: int
+    choice_logliks: list[float]
+    choice_logliks_norm: list[float]
+    choice_logliks_bytes: list[float]
+    choice_n_tokens: list[int]
+    choice_n_bytes: list[int]
 
 
 def loglikelihood_continuation(model, tokenizer, context: str, continuation: str, device: str) -> tuple[float, int]:
@@ -51,6 +56,8 @@ def loglikelihood_continuation(model, tokenizer, context: str, continuation: str
 
     Returns (sum_log_likelihood_of_continuation_tokens, n_continuation_tokens).
     """
+    import torch
+
     # Tokenize context and continuation separately (lm-eval approach)
     context_enc = tokenizer(context, add_special_tokens=True).input_ids
     continuation_enc = tokenizer(continuation, add_special_tokens=False).input_ids
@@ -85,55 +92,56 @@ def loglikelihood_continuation(model, tokenizer, context: str, continuation: str
     return total_ll, n_continuation
 
 
-def evaluate_piqa_lmeval_style(model, tokenizer, data: list[dict], device: str) -> list[PIQAPrediction]:
-    """Evaluate PIQA following lm-eval harness protocol."""
+def evaluate_piqa_lmeval_style(model, tokenizer, data: list[dict], device: str,
+                               *, expected_choices: int) -> list[PIQAPrediction]:
+    """Score all choices using the existing continuation-only approximation."""
+    validated = [validate_choices(item, expected_choices) for item in data]
     results = []
-    for i, item in enumerate(data):
-        prompt = item['prompt']
-        sol0 = item['solution0']
-        sol1 = item['solution1']
-        label = item['label']
-
-        # Compute log-likelihood of each solution given the prompt
-        ll0, n_tok0 = loglikelihood_continuation(model, tokenizer, prompt, sol0, device)
-        ll1, n_tok1 = loglikelihood_continuation(model, tokenizer, prompt, sol1, device)
-
-        # Byte counts
-        n_bytes0 = len(sol0.encode('utf-8'))
-        n_bytes1 = len(sol1.encode('utf-8'))
-
-        # Normalized scores
-        ll0_norm = ll0 / n_tok0 if n_tok0 > 0 else 0.0
-        ll1_norm = ll1 / n_tok1 if n_tok1 > 0 else 0.0
-        ll0_bytes = ll0 / n_bytes0 if n_bytes0 > 0 else 0.0
-        ll1_bytes = ll1 / n_bytes1 if n_bytes1 > 0 else 0.0
-
-        # Predictions under each metric
-        pred_raw = 0 if ll0 > ll1 else 1
-        pred_norm = 0 if ll0_norm > ll1_norm else 1
-        pred_bytes = 0 if ll0_bytes > ll1_bytes else 1
+    for i, (item, choices) in enumerate(zip(data, validated)):
+        scored = [loglikelihood_continuation(model, tokenizer, item['prompt'], sol, device)
+                  for sol in choices]
+        lls, tokens = map(list, zip(*scored))
+        byte_counts = [len(sol.encode('utf-8')) for sol in choices]
+        norms = [ll / n if n > 0 else 0.0 for ll, n in zip(lls, tokens)]
+        by_bytes = [ll / n for ll, n in zip(lls, byte_counts)]
+        predicted = winner(by_bytes)
 
         results.append(PIQAPrediction(
             item_id=item.get('example_id', f'piqa_{i}'),
-            correct=pred_bytes == label,  # Primary metric: acc_bytes
-            prediction=pred_bytes,
-            reference=label,
-            loglik_sol0=ll0,
-            loglik_sol1=ll1,
-            loglik_sol0_norm=ll0_norm,
-            loglik_sol1_norm=ll1_norm,
-            loglik_sol0_bytes=ll0_bytes,
-            loglik_sol1_bytes=ll1_bytes,
-            n_tokens_sol0=n_tok0,
-            n_tokens_sol1=n_tok1,
-            n_bytes_sol0=n_bytes0,
-            n_bytes_sol1=n_bytes1,
+            correct=predicted == item['label'],
+            prediction=predicted,
+            reference=item['label'],
+            loglik_sol0=lls[0],
+            loglik_sol1=lls[1],
+            loglik_sol0_norm=norms[0],
+            loglik_sol1_norm=norms[1],
+            loglik_sol0_bytes=by_bytes[0],
+            loglik_sol1_bytes=by_bytes[1],
+            n_tokens_sol0=tokens[0],
+            n_tokens_sol1=tokens[1],
+            n_bytes_sol0=byte_counts[0],
+            n_bytes_sol1=byte_counts[1],
+            choice_logliks=lls,
+            choice_logliks_norm=norms,
+            choice_logliks_bytes=by_bytes,
+            choice_n_tokens=tokens,
+            choice_n_bytes=byte_counts,
         ))
-
     return results
 
 
+def compute_accuracies(results: list[PIQAPrediction]) -> tuple[float, float, float]:
+    """All metrics select among every scored choice, not just 0 and 1."""
+    return tuple(
+        sum(winner(getattr(r, field)) == r.reference for r in results) / len(results) * 100
+        for field in ('choice_logliks', 'choice_logliks_norm', 'choice_logliks_bytes')
+    )
+
+
 def main():
+    import torch
+    from transformers import AutoModelForCausalLM, AutoTokenizer
+
     parser = argparse.ArgumentParser()
     parser.add_argument('--model', required=True)
     parser.add_argument('--task', default='piqa_nonparallel', choices=['piqa_nonparallel', 'piqa_parallel'])
@@ -166,13 +174,12 @@ def main():
 
     print(f'Evaluating {len(data)} items on {args.task} (lm-eval style)...')
     start = time.time()
-    results = evaluate_piqa_lmeval_style(model, tokenizer, data, args.device)
+    results = evaluate_piqa_lmeval_style(model, tokenizer, data, args.device,
+                                       expected_choices=choice_count(args.task))
     elapsed = time.time() - start
 
     # Compute all three metrics
-    acc_raw = sum(1 for r in results if (0 if r.loglik_sol0 > r.loglik_sol1 else 1) == r.reference) / len(results) * 100
-    acc_norm = sum(1 for r in results if (0 if r.loglik_sol0_norm > r.loglik_sol1_norm else 1) == r.reference) / len(results) * 100
-    acc_bytes = sum(1 for r in results if r.correct) / len(results) * 100
+    acc_raw, acc_norm, acc_bytes = compute_accuracies(results)
 
     print(f'acc:       {acc_raw:.2f}%')
     print(f'acc_norm:  {acc_norm:.2f}%')
@@ -185,6 +192,7 @@ def main():
         'protocol': 'lumiopen-lm-eval-ae57daf4-approximation',
         'dtype': args.dtype,
         'n_items': len(data),
+        'num_choices': choice_count(args.task),
         'acc': acc_raw,
         'acc_norm': acc_norm,
         'acc_bytes': acc_bytes,

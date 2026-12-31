@@ -136,9 +136,11 @@ My Phase 2 implementation differed in three ways:
 | FAF | 71.00% | 69.00% | **71.00%** | 71.0% | **0.0pp (EXACT)** |
 | ISL | 52.00% | 55.00% | **56.00%** | — | — |
 
-**FAF acc_bytes = 71.00% is an EXACT match with the published 71.0%.** This confirms the protocol differences (space separator, scoring scope) were the main source of discrepancy.
+**FAF acc_bytes = 71.00% matches the published aggregate of 71.0%.** This is consistent with the protocol differences (space separator, scoring scope), but does not establish item-level identity.
 
-### 4.4 PIQA Parallel (lm-eval style)
+### 4.4 PIQA Parallel (lm-eval style; invalid historical results)
+
+The local numbers below are preserved as historical evidence only. They are not valid benchmark results.
 
 | Model | acc | acc_norm | acc_bytes | Published acc_bytes |
 |---|---:|---:|---:|---:|
@@ -146,7 +148,7 @@ My Phase 2 implementation differed in three ways:
 | FAF | 25.24% | 24.27% | 24.27% | 18.4% |
 | ISL | 28.16% | 28.16% | 22.33% | — |
 
-PIQA parallel remains below chance (50%) for all models under all metrics. The below-chance performance suggests systematic anti-correlation rather than a simple floor effect (see `PHASE2-CONCLUSION-CORRECTIONS.md` Correction 2).
+**Correction (2026-12-31):** The Parallel split has four choices, but both local evaluators scored only two. 47/103 gold labels were unreachable. The previously asserted 50% chance level and anti-correlation interpretation are withdrawn. Uniform four-way chance is 25%, but the incomplete scores cannot be repaired by changing the baseline. No model comparison is supported. See [Correction 2](PHASE2-CONCLUSION-CORRECTIONS.md#correction-2-piqa-parallel--invalid-local-evaluation).
 
 ---
 
@@ -240,7 +242,7 @@ See `PHASE2-CONCLUSION-CORRECTIONS.md` for full details. Summary:
 | # | Phase 2 Claim | Issue | Correction |
 |---|---|---|---|
 | 1 | "Icelandic provides zero benefit on SIB-200" | Absence of evidence ≠ equivalence | Fail to reject ≠ accept null; underpowered (CI [−0.98, +2.45]) |
-| 2 | "PIQA parallel at floor" | Mislabeled effect | Below-chance (27% < 50%) ≠ floor; possible systematic anti-correlation |
+| 2 | "PIQA parallel at floor" / anti-correlation | Invalid local evaluator | Two of four choices scored; no inference supported |
 | 3 | Single seed caveat | Underemphasized | Training-seed variance confounds ALL comparisons; FineTasks SNR not computable |
 | 4 | "SIB-200 is most Faroese-specific" | Overstated | Preliminary; needs multi-seed + 7-shot validation |
 | 5 | FoSent substitute dataset | Under-caveated | Different dataset (166 vs 40 items); results may not transfer |
