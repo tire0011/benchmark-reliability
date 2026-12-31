@@ -1,0 +1,1012 @@
+{
+  "model": "openeurollm/lli-0.4b-baseline-30bt",
+  "task": "piqa_nonparallel",
+  "dtype": "bfloat16",
+  "device": "cuda",
+  "normalize_bytes": false,
+  "n_items": 100,
+  "accuracy": 50.0,
+  "elapsed_seconds": 17.030357360839844,
+  "predictions": [
+    {
+      "item_id": "group0028_ex000059_fao_latn_0_v1",
+      "correct": false,
+      "score": 19.187440872192383,
+      "prediction": 0,
+      "reference": 1,
+      "loglik_a": -417.66886711120605,
+      "loglik_b": -436.85630798339844,
+      "metadata": {}
+    },
+    {
+      "item_id": "group0028_ex000063_fao_latn_0_v1",
+      "correct": false,
+      "score": 7.784162521362305,
+      "prediction": 1,
+      "reference": 0,
+      "loglik_a": -248.8201961517334,
+      "loglik_b": -241.0360336303711,
+      "metadata": {}
+    },
+    {
+      "item_id": "group0028_ex000096_fao_latn_0_v1",
+      "correct": false,
+      "score": 17.5354061126709,
+      "prediction": 0,
+      "reference": 1,
+      "loglik_a": -1120.7878589630127,
+      "loglik_b": -1138.3232650756836,
+      "metadata": {}
+    },
+    {
+      "item_id": "group0028_ex000062_fao_latn_0_v1",
+      "correct": false,
+      "score": 14.44373893737793,
+      "prediction": 1,
+      "reference": 0,
+      "loglik_a": -281.3830261230469,
+      "loglik_b": -266.93928718566895,
+      "metadata": {}
+    },
+    {
+      "item_id": "group0028_ex000065_fao_latn_0_v1",
+      "correct": true,
+      "score": 7.838256359100342,
+      "prediction": 0,
+      "reference": 0,
+      "loglik_a": -582.9200472831726,
+      "loglik_b": -590.758303642273,
+      "metadata": {}
+    },
+    {
+      "item_id": "group0028_ex000074_fao_latn_0_v1",
+      "correct": true,
+      "score": 4.944368839263916,
+      "prediction": 0,
+      "reference": 0,
+      "loglik_a": -465.83532667160034,
+      "loglik_b": -470.77969551086426,
+      "metadata": {}
+    },
+    {
+      "item_id": "group0028_ex000006_fao_latn_0_v1",
+      "correct": true,
+      "score": 16.151695728302002,
+      "prediction": 1,
+      "reference": 1,
+      "loglik_a": -336.05846786499023,
+      "loglik_b": -319.90677213668823,
+      "metadata": {}
+    },
+    {
+      "item_id": "group0028_ex000004_fao_latn_0_v1",
+      "correct": false,
+      "score": 3.302938461303711,
+      "prediction": 0,
+      "reference": 1,
+      "loglik_a": -569.6123313903809,
+      "loglik_b": -572.9152698516846,
+      "metadata": {}
+    },
+    {
+      "item_id": "group0028_ex000077_fao_latn_0_v1",
+      "correct": true,
+      "score": 4.465818405151367,
+      "prediction": 0,
+      "reference": 0,
+      "loglik_a": -222.0165491104126,
+      "loglik_b": -226.48236751556396,
+      "metadata": {}
+    },
+    {
+      "item_id": "group0028_ex000097_fao_latn_0_v1",
+      "correct": true,
+      "score": 1.6717033386230469,
+      "prediction": 1,
+      "reference": 1,
+      "loglik_a": -628.6216621398926,
+      "loglik_b": -626.9499588012695,
+      "metadata": {}
+    },
+    {
+      "item_id": "group0028_ex000073_fao_latn_0_v1",
+      "correct": false,
+      "score": 5.555583953857422,
+      "prediction": 1,
+      "reference": 0,
+      "loglik_a": -331.6222171783447,
+      "loglik_b": -326.0666332244873,
+      "metadata": {}
+    },
+    {
+      "item_id": "group0028_ex000067_fao_latn_0_v1",
+      "correct": false,
+      "score": 16.31255054473877,
+      "prediction": 0,
+      "reference": 1,
+      "loglik_a": -1124.729235649109,
+      "loglik_b": -1141.0417861938477,
+      "metadata": {}
+    },
+    {
+      "item_id": "group0028_ex000095_fao_latn_0_v1",
+      "correct": true,
+      "score": 6.542157173156738,
+      "prediction": 0,
+      "reference": 0,
+      "loglik_a": -550.4440932273865,
+      "loglik_b": -556.9862504005432,
+      "metadata": {}
+    },
+    {
+      "item_id": "group0028_ex000026_fao_latn_0_v1",
+      "correct": false,
+      "score": 0.8112144470214844,
+      "prediction": 0,
+      "reference": 1,
+      "loglik_a": -301.717586517334,
+      "loglik_b": -302.52880096435547,
+      "metadata": {}
+    },
+    {
+      "item_id": "group0028_ex000015_fao_latn_0_v1",
+      "correct": true,
+      "score": 3.9691390991210938,
+      "prediction": 0,
+      "reference": 0,
+      "loglik_a": -322.7643356323242,
+      "loglik_b": -326.7334747314453,
+      "metadata": {}
+    },
+    {
+      "item_id": "group0028_ex000032_fao_latn_0_v1",
+      "correct": false,
+      "score": 5.049354553222656,
+      "prediction": 1,
+      "reference": 0,
+      "loglik_a": -445.04626083374023,
+      "loglik_b": -439.9969062805176,
+      "metadata": {}
+    },
+    {
+      "item_id": "group0028_ex000061_fao_latn_0_v1",
+      "correct": true,
+      "score": 8.924506187438965,
+      "prediction": 0,
+      "reference": 0,
+      "loglik_a": -406.46424293518066,
+      "loglik_b": -415.38874912261963,
+      "metadata": {}
+    },
+    {
+      "item_id": "group0028_ex000091_fao_latn_0_v1",
+      "correct": true,
+      "score": 3.635509490966797,
+      "prediction": 0,
+      "reference": 0,
+      "loglik_a": -275.27130794525146,
+      "loglik_b": -278.90681743621826,
+      "metadata": {}
+    },
+    {
+      "item_id": "group0028_ex000064_fao_latn_0_v1",
+      "correct": true,
+      "score": 2.8798255920410156,
+      "prediction": 0,
+      "reference": 0,
+      "loglik_a": -399.43531036376953,
+      "loglik_b": -402.31513595581055,
+      "metadata": {}
+    },
+    {
+      "item_id": "group0028_ex000060_fao_latn_0_v1",
+      "correct": false,
+      "score": 5.234976768493652,
+      "prediction": 0,
+      "reference": 1,
+      "loglik_a": -300.2773847579956,
+      "loglik_b": -305.51236152648926,
+      "metadata": {}
+    },
+    {
+      "item_id": "group0028_ex000075_fao_latn_0_v1",
+      "correct": false,
+      "score": 3.5497426986694336,
+      "prediction": 1,
+      "reference": 0,
+      "loglik_a": -373.4341335296631,
+      "loglik_b": -369.88439083099365,
+      "metadata": {}
+    },
+    {
+      "item_id": "group0028_ex000031_fao_latn_0_v1",
+      "correct": true,
+      "score": 7.017984390258789,
+      "prediction": 1,
+      "reference": 1,
+      "loglik_a": -412.81185150146484,
+      "loglik_b": -405.79386711120605,
+      "metadata": {}
+    },
+    {
+      "item_id": "group0028_ex000021_fao_latn_0_v1",
+      "correct": false,
+      "score": 14.905599594116211,
+      "prediction": 1,
+      "reference": 0,
+      "loglik_a": -337.6963424682617,
+      "loglik_b": -322.7907428741455,
+      "metadata": {}
+    },
+    {
+      "item_id": "group0028_ex000001_fao_latn_0_v1",
+      "correct": true,
+      "score": 3.1579513549804688,
+      "prediction": 0,
+      "reference": 0,
+      "loglik_a": -600.0158386230469,
+      "loglik_b": -603.1737899780273,
+      "metadata": {}
+    },
+    {
+      "item_id": "group0028_ex000010_fao_latn_0_v1",
+      "correct": false,
+      "score": 4.982169151306152,
+      "prediction": 1,
+      "reference": 0,
+      "loglik_a": -520.0999631881714,
+      "loglik_b": -515.1177940368652,
+      "metadata": {}
+    },
+    {
+      "item_id": "group0028_ex000014_fao_latn_0_v1",
+      "correct": true,
+      "score": 4.007120132446289,
+      "prediction": 0,
+      "reference": 0,
+      "loglik_a": -251.19114875793457,
+      "loglik_b": -255.19826889038086,
+      "metadata": {}
+    },
+    {
+      "item_id": "group0028_ex000011_fao_latn_0_v1",
+      "correct": true,
+      "score": 18.676555633544922,
+      "prediction": 1,
+      "reference": 1,
+      "loglik_a": -946.0406579971313,
+      "loglik_b": -927.3641023635864,
+      "metadata": {}
+    },
+    {
+      "item_id": "group0028_ex000071_fao_latn_0_v1",
+      "correct": false,
+      "score": 8.714174270629883,
+      "prediction": 1,
+      "reference": 0,
+      "loglik_a": -651.3890495300293,
+      "loglik_b": -642.6748752593994,
+      "metadata": {}
+    },
+    {
+      "item_id": "group0028_ex000098_fao_latn_0_v1",
+      "correct": false,
+      "score": 14.128840446472168,
+      "prediction": 1,
+      "reference": 0,
+      "loglik_a": -737.2488956451416,
+      "loglik_b": -723.1200551986694,
+      "metadata": {}
+    },
+    {
+      "item_id": "group0028_ex000008_fao_latn_0_v1",
+      "correct": true,
+      "score": 19.186086654663086,
+      "prediction": 1,
+      "reference": 1,
+      "loglik_a": -239.33874893188477,
+      "loglik_b": -220.15266227722168,
+      "metadata": {}
+    },
+    {
+      "item_id": "group0028_ex000024_fao_latn_0_v1",
+      "correct": true,
+      "score": 19.492619514465332,
+      "prediction": 1,
+      "reference": 1,
+      "loglik_a": -321.26903533935547,
+      "loglik_b": -301.77641582489014,
+      "metadata": {}
+    },
+    {
+      "item_id": "group0028_ex000069_fao_latn_0_v1",
+      "correct": false,
+      "score": 7.391993522644043,
+      "prediction": 0,
+      "reference": 1,
+      "loglik_a": -244.23094081878662,
+      "loglik_b": -251.62293434143066,
+      "metadata": {}
+    },
+    {
+      "item_id": "group0028_ex000030_fao_latn_0_v1",
+      "correct": false,
+      "score": 42.07234764099121,
+      "prediction": 0,
+      "reference": 1,
+      "loglik_a": -395.3582487106323,
+      "loglik_b": -437.43059635162354,
+      "metadata": {}
+    },
+    {
+      "item_id": "group0028_ex000039_fao_latn_0_v1",
+      "correct": false,
+      "score": 1.6648426055908203,
+      "prediction": 0,
+      "reference": 1,
+      "loglik_a": -508.52710723876953,
+      "loglik_b": -510.19194984436035,
+      "metadata": {}
+    },
+    {
+      "item_id": "group0028_ex000076_fao_latn_0_v1",
+      "correct": true,
+      "score": 8.796088218688965,
+      "prediction": 0,
+      "reference": 0,
+      "loglik_a": -582.1944513320923,
+      "loglik_b": -590.9905395507812,
+      "metadata": {}
+    },
+    {
+      "item_id": "group0028_ex000081_fao_latn_0_v1",
+      "correct": false,
+      "score": 0.09488582611083984,
+      "prediction": 0,
+      "reference": 1,
+      "loglik_a": -421.8744993209839,
+      "loglik_b": -421.9693851470947,
+      "metadata": {}
+    },
+    {
+      "item_id": "group0028_ex000002_fao_latn_0_v1",
+      "correct": false,
+      "score": 10.239747047424316,
+      "prediction": 0,
+      "reference": 1,
+      "loglik_a": -332.7246780395508,
+      "loglik_b": -342.9644250869751,
+      "metadata": {}
+    },
+    {
+      "item_id": "group0028_ex000003_fao_latn_0_v1",
+      "correct": false,
+      "score": 0.16522216796875,
+      "prediction": 1,
+      "reference": 0,
+      "loglik_a": -689.9001312255859,
+      "loglik_b": -689.7349090576172,
+      "metadata": {}
+    },
+    {
+      "item_id": "group0028_ex000025_fao_latn_0_v1",
+      "correct": false,
+      "score": 15.644293785095215,
+      "prediction": 0,
+      "reference": 1,
+      "loglik_a": -2347.235131263733,
+      "loglik_b": -2362.879425048828,
+      "metadata": {}
+    },
+    {
+      "item_id": "group0028_ex000072_fao_latn_0_v1",
+      "correct": true,
+      "score": 11.824909210205078,
+      "prediction": 1,
+      "reference": 1,
+      "loglik_a": -330.4653625488281,
+      "loglik_b": -318.64045333862305,
+      "metadata": {}
+    },
+    {
+      "item_id": "group0028_ex000068_fao_latn_0_v1",
+      "correct": false,
+      "score": 3.138489246368408,
+      "prediction": 1,
+      "reference": 0,
+      "loglik_a": -565.1582050323486,
+      "loglik_b": -562.0197157859802,
+      "metadata": {}
+    },
+    {
+      "item_id": "group0028_ex000034_fao_latn_0_v1",
+      "correct": true,
+      "score": 6.315967559814453,
+      "prediction": 1,
+      "reference": 1,
+      "loglik_a": -319.4435615539551,
+      "loglik_b": -313.1275939941406,
+      "metadata": {}
+    },
+    {
+      "item_id": "group0028_ex000050_fao_latn_0_v1",
+      "correct": true,
+      "score": 5.257720947265625,
+      "prediction": 1,
+      "reference": 1,
+      "loglik_a": -657.9057312011719,
+      "loglik_b": -652.6480102539062,
+      "metadata": {}
+    },
+    {
+      "item_id": "group0028_ex000042_fao_latn_0_v1",
+      "correct": false,
+      "score": 15.795873641967773,
+      "prediction": 1,
+      "reference": 0,
+      "loglik_a": -507.84551525115967,
+      "loglik_b": -492.0496416091919,
+      "metadata": {}
+    },
+    {
+      "item_id": "group0028_ex000043_fao_latn_0_v1",
+      "correct": false,
+      "score": 2.5275421142578125,
+      "prediction": 1,
+      "reference": 0,
+      "loglik_a": -391.2349033355713,
+      "loglik_b": -388.7073612213135,
+      "metadata": {}
+    },
+    {
+      "item_id": "group0028_ex000012_fao_latn_0_v1",
+      "correct": true,
+      "score": 23.65293025970459,
+      "prediction": 0,
+      "reference": 0,
+      "loglik_a": -292.51179027557373,
+      "loglik_b": -316.1647205352783,
+      "metadata": {}
+    },
+    {
+      "item_id": "group0028_ex000027_fao_latn_0_v1",
+      "correct": false,
+      "score": 5.438495635986328,
+      "prediction": 1,
+      "reference": 0,
+      "loglik_a": -368.8601245880127,
+      "loglik_b": -363.42162895202637,
+      "metadata": {}
+    },
+    {
+      "item_id": "group0028_ex000052_fao_latn_0_v1",
+      "correct": false,
+      "score": 2.252047061920166,
+      "prediction": 0,
+      "reference": 1,
+      "loglik_a": -848.517050743103,
+      "loglik_b": -850.7690978050232,
+      "metadata": {}
+    },
+    {
+      "item_id": "group0028_ex000045_fao_latn_0_v1",
+      "correct": true,
+      "score": 36.38819456100464,
+      "prediction": 1,
+      "reference": 1,
+      "loglik_a": -762.1689505577087,
+      "loglik_b": -725.7807559967041,
+      "metadata": {}
+    },
+    {
+      "item_id": "group0028_ex000033_fao_latn_0_v1",
+      "correct": false,
+      "score": 17.14268684387207,
+      "prediction": 0,
+      "reference": 1,
+      "loglik_a": -363.03344345092773,
+      "loglik_b": -380.1761302947998,
+      "metadata": {}
+    },
+    {
+      "item_id": "group0028_ex000055_fao_latn_0_v1",
+      "correct": false,
+      "score": 21.415706634521484,
+      "prediction": 1,
+      "reference": 0,
+      "loglik_a": -594.9575233459473,
+      "loglik_b": -573.5418167114258,
+      "metadata": {}
+    },
+    {
+      "item_id": "group0028_ex000000_fao_latn_0_v1",
+      "correct": true,
+      "score": 1.5275001525878906,
+      "prediction": 1,
+      "reference": 1,
+      "loglik_a": -481.6110677719116,
+      "loglik_b": -480.08356761932373,
+      "metadata": {}
+    },
+    {
+      "item_id": "group0028_ex000088_fao_latn_0_v1",
+      "correct": false,
+      "score": 0.536407470703125,
+      "prediction": 1,
+      "reference": 0,
+      "loglik_a": -282.349609375,
+      "loglik_b": -281.8132019042969,
+      "metadata": {}
+    },
+    {
+      "item_id": "group0028_ex000013_fao_latn_0_v1",
+      "correct": true,
+      "score": 1.4836502075195312,
+      "prediction": 1,
+      "reference": 1,
+      "loglik_a": -310.880126953125,
+      "loglik_b": -309.39647674560547,
+      "metadata": {}
+    },
+    {
+      "item_id": "group0028_ex000036_fao_latn_0_v1",
+      "correct": true,
+      "score": 10.754339218139648,
+      "prediction": 1,
+      "reference": 1,
+      "loglik_a": -303.7938690185547,
+      "loglik_b": -293.03952980041504,
+      "metadata": {}
+    },
+    {
+      "item_id": "group0028_ex000037_fao_latn_0_v1",
+      "correct": false,
+      "score": 23.30560541152954,
+      "prediction": 0,
+      "reference": 1,
+      "loglik_a": -315.15768575668335,
+      "loglik_b": -338.4632911682129,
+      "metadata": {}
+    },
+    {
+      "item_id": "group0028_ex000047_fao_latn_0_v1",
+      "correct": true,
+      "score": 20.757861614227295,
+      "prediction": 0,
+      "reference": 0,
+      "loglik_a": -862.9488415718079,
+      "loglik_b": -883.7067031860352,
+      "metadata": {}
+    },
+    {
+      "item_id": "group0028_ex000078_fao_latn_0_v1",
+      "correct": true,
+      "score": 2.163680076599121,
+      "prediction": 1,
+      "reference": 1,
+      "loglik_a": -266.56335639953613,
+      "loglik_b": -264.399676322937,
+      "metadata": {}
+    },
+    {
+      "item_id": "group0028_ex000080_fao_latn_0_v1",
+      "correct": false,
+      "score": 2.41886043548584,
+      "prediction": 0,
+      "reference": 1,
+      "loglik_a": -248.0284538269043,
+      "loglik_b": -250.44731426239014,
+      "metadata": {}
+    },
+    {
+      "item_id": "group0028_ex000019_fao_latn_0_v1",
+      "correct": true,
+      "score": 4.808069705963135,
+      "prediction": 1,
+      "reference": 1,
+      "loglik_a": -303.52977895736694,
+      "loglik_b": -298.7217092514038,
+      "metadata": {}
+    },
+    {
+      "item_id": "group0028_ex000070_fao_latn_0_v1",
+      "correct": false,
+      "score": 0.8471794128417969,
+      "prediction": 1,
+      "reference": 0,
+      "loglik_a": -430.79164600372314,
+      "loglik_b": -429.94446659088135,
+      "metadata": {}
+    },
+    {
+      "item_id": "group0028_ex000092_fao_latn_0_v1",
+      "correct": false,
+      "score": 8.46335220336914,
+      "prediction": 1,
+      "reference": 0,
+      "loglik_a": -448.7333278656006,
+      "loglik_b": -440.26997566223145,
+      "metadata": {}
+    },
+    {
+      "item_id": "group0028_ex000029_fao_latn_0_v1",
+      "correct": true,
+      "score": 17.801048278808594,
+      "prediction": 1,
+      "reference": 1,
+      "loglik_a": -299.99987030029297,
+      "loglik_b": -282.1988220214844,
+      "metadata": {}
+    },
+    {
+      "item_id": "group0028_ex000038_fao_latn_0_v1",
+      "correct": false,
+      "score": 15.500694751739502,
+      "prediction": 0,
+      "reference": 1,
+      "loglik_a": -433.24316215515137,
+      "loglik_b": -448.74385690689087,
+      "metadata": {}
+    },
+    {
+      "item_id": "group0028_ex000054_fao_latn_0_v1",
+      "correct": true,
+      "score": 16.026676177978516,
+      "prediction": 1,
+      "reference": 1,
+      "loglik_a": -478.517635345459,
+      "loglik_b": -462.49095916748047,
+      "metadata": {}
+    },
+    {
+      "item_id": "group0028_ex000083_fao_latn_0_v1",
+      "correct": true,
+      "score": 8.68116569519043,
+      "prediction": 0,
+      "reference": 0,
+      "loglik_a": -354.57257652282715,
+      "loglik_b": -363.2537422180176,
+      "metadata": {}
+    },
+    {
+      "item_id": "group0028_ex000089_fao_latn_0_v1",
+      "correct": false,
+      "score": 4.986236095428467,
+      "prediction": 1,
+      "reference": 0,
+      "loglik_a": -416.1575541496277,
+      "loglik_b": -411.1713180541992,
+      "metadata": {}
+    },
+    {
+      "item_id": "group0028_ex000028_fao_latn_0_v1",
+      "correct": false,
+      "score": 11.406937599182129,
+      "prediction": 1,
+      "reference": 0,
+      "loglik_a": -326.6347131729126,
+      "loglik_b": -315.22777557373047,
+      "metadata": {}
+    },
+    {
+      "item_id": "group0028_ex000017_fao_latn_0_v1",
+      "correct": true,
+      "score": 6.466282844543457,
+      "prediction": 0,
+      "reference": 0,
+      "loglik_a": -623.6068429946899,
+      "loglik_b": -630.0731258392334,
+      "metadata": {}
+    },
+    {
+      "item_id": "group0028_ex000079_fao_latn_0_v1",
+      "correct": false,
+      "score": 1.6336874961853027,
+      "prediction": 0,
+      "reference": 1,
+      "loglik_a": -313.09039545059204,
+      "loglik_b": -314.72408294677734,
+      "metadata": {}
+    },
+    {
+      "item_id": "group0028_ex000056_fao_latn_0_v1",
+      "correct": true,
+      "score": 4.797091484069824,
+      "prediction": 1,
+      "reference": 1,
+      "loglik_a": -183.5821008682251,
+      "loglik_b": -178.78500938415527,
+      "metadata": {}
+    },
+    {
+      "item_id": "group0028_ex000018_fao_latn_0_v1",
+      "correct": true,
+      "score": 16.909647941589355,
+      "prediction": 0,
+      "reference": 0,
+      "loglik_a": -450.03654956817627,
+      "loglik_b": -466.9461975097656,
+      "metadata": {}
+    },
+    {
+      "item_id": "group0028_ex000035_fao_latn_0_v1",
+      "correct": true,
+      "score": 13.232479095458984,
+      "prediction": 1,
+      "reference": 1,
+      "loglik_a": -355.0408363342285,
+      "loglik_b": -341.80835723876953,
+      "metadata": {}
+    },
+    {
+      "item_id": "group0028_ex000049_fao_latn_0_v1",
+      "correct": true,
+      "score": 1.9467687606811523,
+      "prediction": 0,
+      "reference": 0,
+      "loglik_a": -385.9951114654541,
+      "loglik_b": -387.94188022613525,
+      "metadata": {}
+    },
+    {
+      "item_id": "group0028_ex000058_fao_latn_0_v1",
+      "correct": false,
+      "score": 15.778057098388672,
+      "prediction": 1,
+      "reference": 0,
+      "loglik_a": -1035.3573293685913,
+      "loglik_b": -1019.5792722702026,
+      "metadata": {}
+    },
+    {
+      "item_id": "group0028_ex000009_fao_latn_0_v1",
+      "correct": true,
+      "score": 1.0319766998291016,
+      "prediction": 1,
+      "reference": 1,
+      "loglik_a": -729.9177503585815,
+      "loglik_b": -728.8857736587524,
+      "metadata": {}
+    },
+    {
+      "item_id": "group0028_ex000093_fao_latn_0_v1",
+      "correct": true,
+      "score": 10.532422065734863,
+      "prediction": 1,
+      "reference": 1,
+      "loglik_a": -531.851954460144,
+      "loglik_b": -521.3195323944092,
+      "metadata": {}
+    },
+    {
+      "item_id": "group0028_ex000099_fao_latn_0_v1",
+      "correct": false,
+      "score": 2.7722434997558594,
+      "prediction": 1,
+      "reference": 0,
+      "loglik_a": -876.6147575378418,
+      "loglik_b": -873.8425140380859,
+      "metadata": {}
+    },
+    {
+      "item_id": "group0028_ex000016_fao_latn_0_v1",
+      "correct": true,
+      "score": 0.30608654022216797,
+      "prediction": 0,
+      "reference": 0,
+      "loglik_a": -432.45172023773193,
+      "loglik_b": -432.7578067779541,
+      "metadata": {}
+    },
+    {
+      "item_id": "group0028_ex000044_fao_latn_0_v1",
+      "correct": true,
+      "score": 7.0154876708984375,
+      "prediction": 1,
+      "reference": 1,
+      "loglik_a": -431.1044464111328,
+      "loglik_b": -424.0889587402344,
+      "metadata": {}
+    },
+    {
+      "item_id": "group0028_ex000057_fao_latn_0_v1",
+      "correct": true,
+      "score": 1.1288738250732422,
+      "prediction": 1,
+      "reference": 1,
+      "loglik_a": -247.28588104248047,
+      "loglik_b": -246.15700721740723,
+      "metadata": {}
+    },
+    {
+      "item_id": "group0028_ex000053_fao_latn_0_v1",
+      "correct": false,
+      "score": 5.3267927169799805,
+      "prediction": 0,
+      "reference": 1,
+      "loglik_a": -662.5139665603638,
+      "loglik_b": -667.8407592773438,
+      "metadata": {}
+    },
+    {
+      "item_id": "group0028_ex000066_fao_latn_0_v1",
+      "correct": true,
+      "score": 0.7922658920288086,
+      "prediction": 1,
+      "reference": 1,
+      "loglik_a": -367.7103567123413,
+      "loglik_b": -366.9180908203125,
+      "metadata": {}
+    },
+    {
+      "item_id": "group0028_ex000023_fao_latn_0_v1",
+      "correct": false,
+      "score": 18.9412784576416,
+      "prediction": 1,
+      "reference": 0,
+      "loglik_a": -343.68075370788574,
+      "loglik_b": -324.73947525024414,
+      "metadata": {}
+    },
+    {
+      "item_id": "group0028_ex000051_fao_latn_0_v1",
+      "correct": true,
+      "score": 120.88670539855957,
+      "prediction": 0,
+      "reference": 0,
+      "loglik_a": -704.0007457733154,
+      "loglik_b": -824.887451171875,
+      "metadata": {}
+    },
+    {
+      "item_id": "group0028_ex000040_fao_latn_0_v1",
+      "correct": false,
+      "score": 3.0855674743652344,
+      "prediction": 1,
+      "reference": 0,
+      "loglik_a": -163.51052856445312,
+      "loglik_b": -160.4249610900879,
+      "metadata": {}
+    },
+    {
+      "item_id": "group0028_ex000087_fao_latn_0_v1",
+      "correct": false,
+      "score": 7.959352970123291,
+      "prediction": 1,
+      "reference": 0,
+      "loglik_a": -488.9361004829407,
+      "loglik_b": -480.9767475128174,
+      "metadata": {}
+    },
+    {
+      "item_id": "group0028_ex000020_fao_latn_0_v1",
+      "correct": true,
+      "score": 5.11640739440918,
+      "prediction": 1,
+      "reference": 1,
+      "loglik_a": -244.9871587753296,
+      "loglik_b": -239.8707513809204,
+      "metadata": {}
+    },
+    {
+      "item_id": "group0028_ex000094_fao_latn_0_v1",
+      "correct": true,
+      "score": 4.799175262451172,
+      "prediction": 0,
+      "reference": 0,
+      "loglik_a": -813.2922172546387,
+      "loglik_b": -818.0913925170898,
+      "metadata": {}
+    },
+    {
+      "item_id": "group0028_ex000022_fao_latn_0_v1",
+      "correct": true,
+      "score": 13.680329322814941,
+      "prediction": 1,
+      "reference": 1,
+      "loglik_a": -332.69264221191406,
+      "loglik_b": -319.0123128890991,
+      "metadata": {}
+    },
+    {
+      "item_id": "group0028_ex000085_fao_latn_0_v1",
+      "correct": false,
+      "score": 2.411142349243164,
+      "prediction": 0,
+      "reference": 1,
+      "loglik_a": -242.63779640197754,
+      "loglik_b": -245.0489387512207,
+      "metadata": {}
+    },
+    {
+      "item_id": "group0028_ex000086_fao_latn_0_v1",
+      "correct": false,
+      "score": 14.025592803955078,
+      "prediction": 1,
+      "reference": 0,
+      "loglik_a": -421.95529556274414,
+      "loglik_b": -407.92970275878906,
+      "metadata": {}
+    },
+    {
+      "item_id": "group0028_ex000046_fao_latn_0_v1",
+      "correct": false,
+      "score": 0.9361801147460938,
+      "prediction": 1,
+      "reference": 0,
+      "loglik_a": -253.5482521057129,
+      "loglik_b": -252.6120719909668,
+      "metadata": {}
+    },
+    {
+      "item_id": "group0028_ex000005_fao_latn_0_v1",
+      "correct": true,
+      "score": 10.580317497253418,
+      "prediction": 0,
+      "reference": 0,
+      "loglik_a": -356.801570892334,
+      "loglik_b": -367.3818883895874,
+      "metadata": {}
+    },
+    {
+      "item_id": "group0028_ex000082_fao_latn_0_v1",
+      "correct": false,
+      "score": 2.668097496032715,
+      "prediction": 1,
+      "reference": 0,
+      "loglik_a": -353.1111259460449,
+      "loglik_b": -350.4430284500122,
+      "metadata": {}
+    },
+    {
+      "item_id": "group0028_ex000084_fao_latn_0_v1",
+      "correct": false,
+      "score": 0.6182842254638672,
+      "prediction": 1,
+      "reference": 0,
+      "loglik_a": -527.0639505386353,
+      "loglik_b": -526.4456663131714,
+      "metadata": {}
+    },
+    {
+      "item_id": "group0028_ex000048_fao_latn_0_v1",
+      "correct": true,
+      "score": 11.571998119354248,
+      "prediction": 0,
+      "reference": 0,
+      "loglik_a": -638.500744342804,
+      "loglik_b": -650.0727424621582,
+      "metadata": {}
+    },
+    {
+      "item_id": "group0028_ex000041_fao_latn_0_v1",
+      "correct": true,
+      "score": 3.777585983276367,
+      "prediction": 0,
+      "reference": 0,
+      "loglik_a": -343.8432312011719,
+      "loglik_b": -347.62081718444824,
+      "metadata": {}
+    },
+    {
+      "item_id": "group0028_ex000007_fao_latn_0_v1",
+      "correct": false,
+      "score": 13.501702308654785,
+      "prediction": 0,
+      "reference": 1,
+      "loglik_a": -439.32966327667236,
+      "loglik_b": -452.83136558532715,
+      "metadata": {}
+    },
+    {
+      "item_id": "group0028_ex000090_fao_latn_0_v1",
+      "correct": true,
+      "score": 9.987586975097656,
+      "prediction": 1,
+      "reference": 1,
+      "loglik_a": -760.9433975219727,
+      "loglik_b": -750.955810546875,
+      "metadata": {}
+    }
+  ]
+}

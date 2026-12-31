@@ -221,3 +221,59 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# === ML / Research artifacts ===
+# Model weights
+*.safetensors
+*.bin
+*.pt
+*.pth
+*.ckpt
+*.gguf
+*.onnx
+
+# Model cache directories
+models/
+model_cache/
+.hf_cache/
+huggingface_cache/
+
+# Dataset caches (raw downloaded data)
+datasets/
+data/
+lli-data/
+lli_data/
+*.jsonl
+!results/*.jsonl
+
+# Virtual environments (already covered above, but explicit)
+venv/
+.venv/
+
+# HuggingFace token and credentials
+.env
+*_token
+*.token
+.hf_token
+hf_*.json
+
+# Large binary files
+*.tar
+*.tar.gz
+*.zip
+!docs/*.zip
+
+# IDE and OS
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+
+# Temporary experiment outputs
+tmp/
+temp/
+*_tmp/
+scratch/
+
+# Parsed intermediate files (regenerable)
+parsed_records.json

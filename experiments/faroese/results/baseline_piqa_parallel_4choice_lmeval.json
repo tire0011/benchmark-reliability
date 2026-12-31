@@ -1,0 +1,4756 @@
+{
+  "evaluation_valid": true,
+  "model": "openeurollm/lli-0.4b-baseline-30bt",
+  "model_revision": "5d7bed98",
+  "dataset": "mrlbenchmarks/global-piqa-parallel",
+  "dataset_revision": "30377478a7bff8ae4a93ddcc3e27ab19dd2a5da9",
+  "task": "piqa_parallel",
+  "protocol": "lumiopen-lm-eval-ae57daf4-approximation",
+  "dtype": "bfloat16",
+  "n_items": 103,
+  "num_choices": 4,
+  "acc": 23.300970873786408,
+  "acc_norm": 24.271844660194176,
+  "acc_bytes": 22.330097087378643,
+  "elapsed_seconds": 22.316593647003174,
+  "predictions": [
+    {
+      "item_id": "parallel_ex000000_fao_latn",
+      "correct": true,
+      "prediction": 3,
+      "reference": 3,
+      "loglik_sol0": -98.09375,
+      "loglik_sol1": -80.375,
+      "loglik_sol0_norm": -8.174479166666666,
+      "loglik_sol1_norm": -8.0375,
+      "loglik_sol0_bytes": -2.5814144736842106,
+      "loglik_sol1_bytes": -2.4356060606060606,
+      "n_tokens_sol0": 12,
+      "n_tokens_sol1": 10,
+      "n_bytes_sol0": 38,
+      "n_bytes_sol1": 33,
+      "choice_logliks": [
+        -98.09375,
+        -80.375,
+        -84.75,
+        -93.03125
+      ],
+      "choice_logliks_norm": [
+        -8.174479166666666,
+        -8.0375,
+        -7.704545454545454,
+        -8.457386363636363
+      ],
+      "choice_logliks_bytes": [
+        -2.5814144736842106,
+        -2.4356060606060606,
+        -2.5681818181818183,
+        -2.3854166666666665
+      ],
+      "choice_n_tokens": [
+        12,
+        10,
+        11,
+        11
+      ],
+      "choice_n_bytes": [
+        38,
+        33,
+        33,
+        39
+      ]
+    },
+    {
+      "item_id": "parallel_ex000001_fao_latn",
+      "correct": false,
+      "prediction": 1,
+      "reference": 0,
+      "loglik_sol0": -66.265625,
+      "loglik_sol1": -49.796875,
+      "loglik_sol0_norm": -8.283203125,
+      "loglik_sol1_norm": -8.299479166666666,
+      "loglik_sol0_bytes": -2.5486778846153846,
+      "loglik_sol1_bytes": -2.371279761904762,
+      "n_tokens_sol0": 8,
+      "n_tokens_sol1": 6,
+      "n_bytes_sol0": 26,
+      "n_bytes_sol1": 21,
+      "choice_logliks": [
+        -66.265625,
+        -49.796875,
+        -74.875,
+        -57.390625
+      ],
+      "choice_logliks_norm": [
+        -8.283203125,
+        -8.299479166666666,
+        -8.319444444444445,
+        -8.198660714285714
+      ],
+      "choice_logliks_bytes": [
+        -2.5486778846153846,
+        -2.371279761904762,
+        -2.4153225806451615,
+        -2.608664772727273
+      ],
+      "choice_n_tokens": [
+        8,
+        6,
+        9,
+        7
+      ],
+      "choice_n_bytes": [
+        26,
+        21,
+        31,
+        22
+      ]
+    },
+    {
+      "item_id": "parallel_ex000002_fao_latn",
+      "correct": false,
+      "prediction": 0,
+      "reference": 3,
+      "loglik_sol0": -61.453125,
+      "loglik_sol1": -59.59375,
+      "loglik_sol0_norm": -5.5866477272727275,
+      "loglik_sol1_norm": -5.959375,
+      "loglik_sol0_bytes": -2.2760416666666665,
+      "loglik_sol1_bytes": -2.4830729166666665,
+      "n_tokens_sol0": 11,
+      "n_tokens_sol1": 10,
+      "n_bytes_sol0": 27,
+      "n_bytes_sol1": 24,
+      "choice_logliks": [
+        -61.453125,
+        -59.59375,
+        -94.78125,
+        -74.65625
+      ],
+      "choice_logliks_norm": [
+        -5.5866477272727275,
+        -5.959375,
+        -7.290865384615385,
+        -6.786931818181818
+      ],
+      "choice_logliks_bytes": [
+        -2.2760416666666665,
+        -2.4830729166666665,
+        -2.5616554054054053,
+        -2.488541666666667
+      ],
+      "choice_n_tokens": [
+        11,
+        10,
+        13,
+        11
+      ],
+      "choice_n_bytes": [
+        27,
+        24,
+        37,
+        30
+      ]
+    },
+    {
+      "item_id": "parallel_ex000003_fao_latn",
+      "correct": false,
+      "prediction": 0,
+      "reference": 2,
+      "loglik_sol0": -69.703125,
+      "loglik_sol1": -102.03125,
+      "loglik_sol0_norm": -6.3366477272727275,
+      "loglik_sol1_norm": -7.8485576923076925,
+      "loglik_sol0_bytes": -2.5815972222222223,
+      "loglik_sol1_bytes": -2.7576013513513513,
+      "n_tokens_sol0": 11,
+      "n_tokens_sol1": 13,
+      "n_bytes_sol0": 27,
+      "n_bytes_sol1": 37,
+      "choice_logliks": [
+        -69.703125,
+        -102.03125,
+        -66.25,
+        -80.71875
+      ],
+      "choice_logliks_norm": [
+        -6.3366477272727275,
+        -7.8485576923076925,
+        -6.625,
+        -7.338068181818182
+      ],
+      "choice_logliks_bytes": [
+        -2.5815972222222223,
+        -2.7576013513513513,
+        -2.7604166666666665,
+        -2.690625
+      ],
+      "choice_n_tokens": [
+        11,
+        13,
+        10,
+        11
+      ],
+      "choice_n_bytes": [
+        27,
+        37,
+        24,
+        30
+      ]
+    },
+    {
+      "item_id": "parallel_ex000004_fao_latn",
+      "correct": false,
+      "prediction": 0,
+      "reference": 2,
+      "loglik_sol0": -108.078125,
+      "loglik_sol1": -156.703125,
+      "loglik_sol0_norm": -8.313701923076923,
+      "loglik_sol1_norm": -8.705729166666666,
+      "loglik_sol0_bytes": -2.205676020408163,
+      "loglik_sol1_bytes": -2.9566627358490565,
+      "n_tokens_sol0": 13,
+      "n_tokens_sol1": 18,
+      "n_bytes_sol0": 49,
+      "n_bytes_sol1": 53,
+      "choice_logliks": [
+        -108.078125,
+        -156.703125,
+        -124.109375,
+        -101.5
+      ],
+      "choice_logliks_norm": [
+        -8.313701923076923,
+        -8.705729166666666,
+        -7.3005514705882355,
+        -9.227272727272727
+      ],
+      "choice_logliks_bytes": [
+        -2.205676020408163,
+        -2.9566627358490565,
+        -2.640625,
+        -2.6710526315789473
+      ],
+      "choice_n_tokens": [
+        13,
+        18,
+        17,
+        11
+      ],
+      "choice_n_bytes": [
+        49,
+        53,
+        47,
+        38
+      ]
+    },
+    {
+      "item_id": "parallel_ex000005_fao_latn",
+      "correct": true,
+      "prediction": 0,
+      "reference": 0,
+      "loglik_sol0": -72.669921875,
+      "loglik_sol1": -85.7265625,
+      "loglik_sol0_norm": -5.190708705357143,
+      "loglik_sol1_norm": -5.715104166666666,
+      "loglik_sol0_bytes": -1.816748046875,
+      "loglik_sol1_bytes": -1.9050347222222221,
+      "n_tokens_sol0": 14,
+      "n_tokens_sol1": 15,
+      "n_bytes_sol0": 40,
+      "n_bytes_sol1": 45,
+      "choice_logliks": [
+        -72.669921875,
+        -85.7265625,
+        -106.078125,
+        -104.55859375
+      ],
+      "choice_logliks_norm": [
+        -5.190708705357143,
+        -5.715104166666666,
+        -8.15985576923077,
+        -7.468470982142857
+      ],
+      "choice_logliks_bytes": [
+        -1.816748046875,
+        -1.9050347222222221,
+        -2.306046195652174,
+        -2.224650930851064
+      ],
+      "choice_n_tokens": [
+        14,
+        15,
+        13,
+        14
+      ],
+      "choice_n_bytes": [
+        40,
+        45,
+        46,
+        47
+      ]
+    },
+    {
+      "item_id": "parallel_ex000008_fao_latn",
+      "correct": true,
+      "prediction": 3,
+      "reference": 3,
+      "loglik_sol0": -14.3125,
+      "loglik_sol1": -16.6875,
+      "loglik_sol0_norm": -14.3125,
+      "loglik_sol1_norm": -8.34375,
+      "loglik_sol0_bytes": -2.3854166666666665,
+      "loglik_sol1_bytes": -2.3839285714285716,
+      "n_tokens_sol0": 1,
+      "n_tokens_sol1": 2,
+      "n_bytes_sol0": 6,
+      "n_bytes_sol1": 7,
+      "choice_logliks": [
+        -14.3125,
+        -16.6875,
+        -20.0625,
+        -14.6875
+      ],
+      "choice_logliks_norm": [
+        -14.3125,
+        -8.34375,
+        -6.6875,
+        -14.6875
+      ],
+      "choice_logliks_bytes": [
+        -2.3854166666666665,
+        -2.3839285714285716,
+        -3.34375,
+        -1.6319444444444444
+      ],
+      "choice_n_tokens": [
+        1,
+        2,
+        3,
+        1
+      ],
+      "choice_n_bytes": [
+        6,
+        7,
+        6,
+        9
+      ]
+    },
+    {
+      "item_id": "parallel_ex000009_fao_latn",
+      "correct": false,
+      "prediction": 3,
+      "reference": 0,
+      "loglik_sol0": -35.625,
+      "loglik_sol1": -25.8984375,
+      "loglik_sol0_norm": -11.875,
+      "loglik_sol1_norm": -6.474609375,
+      "loglik_sol0_bytes": -3.9583333333333335,
+      "loglik_sol1_bytes": -3.2373046875,
+      "n_tokens_sol0": 3,
+      "n_tokens_sol1": 4,
+      "n_bytes_sol0": 9,
+      "n_bytes_sol1": 8,
+      "choice_logliks": [
+        -35.625,
+        -25.8984375,
+        -36.84375,
+        -21.4609375
+      ],
+      "choice_logliks_norm": [
+        -11.875,
+        -6.474609375,
+        -7.36875,
+        -7.153645833333333
+      ],
+      "choice_logliks_bytes": [
+        -3.9583333333333335,
+        -3.2373046875,
+        -3.3494318181818183,
+        -3.0658482142857144
+      ],
+      "choice_n_tokens": [
+        3,
+        4,
+        5,
+        3
+      ],
+      "choice_n_bytes": [
+        9,
+        8,
+        11,
+        7
+      ]
+    },
+    {
+      "item_id": "parallel_ex000010_fao_latn",
+      "correct": false,
+      "prediction": 0,
+      "reference": 1,
+      "loglik_sol0": -14.3203125,
+      "loglik_sol1": -15.8125,
+      "loglik_sol0_norm": -7.16015625,
+      "loglik_sol1_norm": -7.90625,
+      "loglik_sol0_bytes": -3.580078125,
+      "loglik_sol1_bytes": -3.953125,
+      "n_tokens_sol0": 2,
+      "n_tokens_sol1": 2,
+      "n_bytes_sol0": 4,
+      "n_bytes_sol1": 4,
+      "choice_logliks": [
+        -14.3203125,
+        -15.8125,
+        -14.8671875,
+        -15.3125
+      ],
+      "choice_logliks_norm": [
+        -7.16015625,
+        -7.90625,
+        -7.43359375,
+        -7.65625
+      ],
+      "choice_logliks_bytes": [
+        -3.580078125,
+        -3.953125,
+        -3.716796875,
+        -3.828125
+      ],
+      "choice_n_tokens": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "choice_n_bytes": [
+        4,
+        4,
+        4,
+        4
+      ]
+    },
+    {
+      "item_id": "parallel_ex000011_fao_latn",
+      "correct": false,
+      "prediction": 2,
+      "reference": 1,
+      "loglik_sol0": -14.734375,
+      "loglik_sol1": -15.109375,
+      "loglik_sol0_norm": -7.3671875,
+      "loglik_sol1_norm": -7.5546875,
+      "loglik_sol0_bytes": -3.68359375,
+      "loglik_sol1_bytes": -3.77734375,
+      "n_tokens_sol0": 2,
+      "n_tokens_sol1": 2,
+      "n_bytes_sol0": 4,
+      "n_bytes_sol1": 4,
+      "choice_logliks": [
+        -14.734375,
+        -15.109375,
+        -14.609375,
+        -15.046875
+      ],
+      "choice_logliks_norm": [
+        -7.3671875,
+        -7.5546875,
+        -7.3046875,
+        -7.5234375
+      ],
+      "choice_logliks_bytes": [
+        -3.68359375,
+        -3.77734375,
+        -3.65234375,
+        -3.76171875
+      ],
+      "choice_n_tokens": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "choice_n_bytes": [
+        4,
+        4,
+        4,
+        4
+      ]
+    },
+    {
+      "item_id": "parallel_ex000013_fao_latn",
+      "correct": false,
+      "prediction": 1,
+      "reference": 0,
+      "loglik_sol0": -44.484375,
+      "loglik_sol1": -43.6875,
+      "loglik_sol0_norm": -6.354910714285714,
+      "loglik_sol1_norm": -6.241071428571429,
+      "loglik_sol0_bytes": -3.70703125,
+      "loglik_sol1_bytes": -3.360576923076923,
+      "n_tokens_sol0": 7,
+      "n_tokens_sol1": 7,
+      "n_bytes_sol0": 12,
+      "n_bytes_sol1": 13,
+      "choice_logliks": [
+        -44.484375,
+        -43.6875,
+        -44.484375,
+        -45.6875
+      ],
+      "choice_logliks_norm": [
+        -6.354910714285714,
+        -6.241071428571429,
+        -6.354910714285714,
+        -6.526785714285714
+      ],
+      "choice_logliks_bytes": [
+        -3.70703125,
+        -3.360576923076923,
+        -3.70703125,
+        -3.514423076923077
+      ],
+      "choice_n_tokens": [
+        7,
+        7,
+        7,
+        7
+      ],
+      "choice_n_bytes": [
+        12,
+        13,
+        12,
+        13
+      ]
+    },
+    {
+      "item_id": "parallel_ex000014_fao_latn",
+      "correct": false,
+      "prediction": 0,
+      "reference": 1,
+      "loglik_sol0": -17.0,
+      "loglik_sol1": -15.15625,
+      "loglik_sol0_norm": -8.5,
+      "loglik_sol1_norm": -7.578125,
+      "loglik_sol0_bytes": -2.4285714285714284,
+      "loglik_sol1_bytes": -2.5260416666666665,
+      "n_tokens_sol0": 2,
+      "n_tokens_sol1": 2,
+      "n_bytes_sol0": 7,
+      "n_bytes_sol1": 6,
+      "choice_logliks": [
+        -17.0,
+        -15.15625,
+        -18.96875,
+        -20.96875
+      ],
+      "choice_logliks_norm": [
+        -8.5,
+        -7.578125,
+        -9.484375,
+        -6.989583333333333
+      ],
+      "choice_logliks_bytes": [
+        -2.4285714285714284,
+        -2.5260416666666665,
+        -3.1614583333333335,
+        -3.4947916666666665
+      ],
+      "choice_n_tokens": [
+        2,
+        2,
+        2,
+        3
+      ],
+      "choice_n_bytes": [
+        7,
+        6,
+        6,
+        6
+      ]
+    },
+    {
+      "item_id": "parallel_ex000015_fao_latn",
+      "correct": false,
+      "prediction": 0,
+      "reference": 2,
+      "loglik_sol0": -40.203125,
+      "loglik_sol1": -36.25,
+      "loglik_sol0_norm": -8.040625,
+      "loglik_sol1_norm": -9.0625,
+      "loglik_sol0_bytes": -2.5126953125,
+      "loglik_sol1_bytes": -3.625,
+      "n_tokens_sol0": 5,
+      "n_tokens_sol1": 4,
+      "n_bytes_sol0": 16,
+      "n_bytes_sol1": 10,
+      "choice_logliks": [
+        -40.203125,
+        -36.25,
+        -50.90625,
+        -44.28125
+      ],
+      "choice_logliks_norm": [
+        -8.040625,
+        -9.0625,
+        -8.484375,
+        -11.0703125
+      ],
+      "choice_logliks_bytes": [
+        -2.5126953125,
+        -3.625,
+        -2.679276315789474,
+        -2.9520833333333334
+      ],
+      "choice_n_tokens": [
+        5,
+        4,
+        6,
+        4
+      ],
+      "choice_n_bytes": [
+        16,
+        10,
+        19,
+        15
+      ]
+    },
+    {
+      "item_id": "parallel_ex000016_fao_latn",
+      "correct": false,
+      "prediction": 0,
+      "reference": 2,
+      "loglik_sol0": -26.955078125,
+      "loglik_sol1": -39.046875,
+      "loglik_sol0_norm": -3.8507254464285716,
+      "loglik_sol1_norm": -6.5078125,
+      "loglik_sol0_bytes": -1.585592830882353,
+      "loglik_sol1_bytes": -2.055098684210526,
+      "n_tokens_sol0": 7,
+      "n_tokens_sol1": 6,
+      "n_bytes_sol0": 17,
+      "n_bytes_sol1": 19,
+      "choice_logliks": [
+        -26.955078125,
+        -39.046875,
+        -36.796875,
+        -42.546875
+      ],
+      "choice_logliks_norm": [
+        -3.8507254464285716,
+        -6.5078125,
+        -7.359375,
+        -7.091145833333333
+      ],
+      "choice_logliks_bytes": [
+        -1.585592830882353,
+        -2.055098684210526,
+        -2.453125,
+        -2.6591796875
+      ],
+      "choice_n_tokens": [
+        7,
+        6,
+        5,
+        6
+      ],
+      "choice_n_bytes": [
+        17,
+        19,
+        15,
+        16
+      ]
+    },
+    {
+      "item_id": "parallel_ex000017_fao_latn",
+      "correct": false,
+      "prediction": 1,
+      "reference": 3,
+      "loglik_sol0": -32.4375,
+      "loglik_sol1": -11.89453125,
+      "loglik_sol0_norm": -10.8125,
+      "loglik_sol1_norm": -3.96484375,
+      "loglik_sol0_bytes": -3.24375,
+      "loglik_sol1_bytes": -1.69921875,
+      "n_tokens_sol0": 3,
+      "n_tokens_sol1": 3,
+      "n_bytes_sol0": 10,
+      "n_bytes_sol1": 7,
+      "choice_logliks": [
+        -32.4375,
+        -11.89453125,
+        -29.28125,
+        -11.8125
+      ],
+      "choice_logliks_norm": [
+        -10.8125,
+        -3.96484375,
+        -7.3203125,
+        -11.8125
+      ],
+      "choice_logliks_bytes": [
+        -3.24375,
+        -1.69921875,
+        -2.6619318181818183,
+        -3.9375
+      ],
+      "choice_n_tokens": [
+        3,
+        3,
+        4,
+        1
+      ],
+      "choice_n_bytes": [
+        10,
+        7,
+        11,
+        3
+      ]
+    },
+    {
+      "item_id": "parallel_ex000018_fao_latn",
+      "correct": true,
+      "prediction": 3,
+      "reference": 3,
+      "loglik_sol0": -42.171875,
+      "loglik_sol1": -60.5625,
+      "loglik_sol0_norm": -7.028645833333333,
+      "loglik_sol1_norm": -10.09375,
+      "loglik_sol0_bytes": -3.2439903846153846,
+      "loglik_sol1_bytes": -3.78515625,
+      "n_tokens_sol0": 6,
+      "n_tokens_sol1": 6,
+      "n_bytes_sol0": 13,
+      "n_bytes_sol1": 16,
+      "choice_logliks": [
+        -42.171875,
+        -60.5625,
+        -54.5,
+        -70.21875
+      ],
+      "choice_logliks_norm": [
+        -7.028645833333333,
+        -10.09375,
+        -10.9,
+        -11.703125
+      ],
+      "choice_logliks_bytes": [
+        -3.2439903846153846,
+        -3.78515625,
+        -3.2058823529411766,
+        -2.92578125
+      ],
+      "choice_n_tokens": [
+        6,
+        6,
+        5,
+        6
+      ],
+      "choice_n_bytes": [
+        13,
+        16,
+        17,
+        24
+      ]
+    },
+    {
+      "item_id": "parallel_ex000020_fao_latn",
+      "correct": false,
+      "prediction": 2,
+      "reference": 0,
+      "loglik_sol0": -29.5625,
+      "loglik_sol1": -37.875,
+      "loglik_sol0_norm": -7.390625,
+      "loglik_sol1_norm": -12.625,
+      "loglik_sol0_bytes": -2.95625,
+      "loglik_sol1_bytes": -2.9134615384615383,
+      "n_tokens_sol0": 4,
+      "n_tokens_sol1": 3,
+      "n_bytes_sol0": 10,
+      "n_bytes_sol1": 13,
+      "choice_logliks": [
+        -29.5625,
+        -37.875,
+        -42.6875,
+        -45.8125
+      ],
+      "choice_logliks_norm": [
+        -7.390625,
+        -12.625,
+        -8.5375,
+        -9.1625
+      ],
+      "choice_logliks_bytes": [
+        -2.95625,
+        -2.9134615384615383,
+        -2.66796875,
+        -3.0541666666666667
+      ],
+      "choice_n_tokens": [
+        4,
+        3,
+        5,
+        5
+      ],
+      "choice_n_bytes": [
+        10,
+        13,
+        16,
+        15
+      ]
+    },
+    {
+      "item_id": "parallel_ex000021_fao_latn",
+      "correct": false,
+      "prediction": 2,
+      "reference": 3,
+      "loglik_sol0": -33.9375,
+      "loglik_sol1": -33.53125,
+      "loglik_sol0_norm": -8.484375,
+      "loglik_sol1_norm": -8.3828125,
+      "loglik_sol0_bytes": -3.7708333333333335,
+      "loglik_sol1_bytes": -4.19140625,
+      "n_tokens_sol0": 4,
+      "n_tokens_sol1": 4,
+      "n_bytes_sol0": 9,
+      "n_bytes_sol1": 8,
+      "choice_logliks": [
+        -33.9375,
+        -33.53125,
+        -30.0625,
+        -40.90625
+      ],
+      "choice_logliks_norm": [
+        -8.484375,
+        -8.3828125,
+        -6.0125,
+        -10.2265625
+      ],
+      "choice_logliks_bytes": [
+        -3.7708333333333335,
+        -4.19140625,
+        -3.3402777777777777,
+        -3.71875
+      ],
+      "choice_n_tokens": [
+        4,
+        4,
+        5,
+        4
+      ],
+      "choice_n_bytes": [
+        9,
+        8,
+        9,
+        11
+      ]
+    },
+    {
+      "item_id": "parallel_ex000022_fao_latn",
+      "correct": false,
+      "prediction": 2,
+      "reference": 0,
+      "loglik_sol0": -15.59375,
+      "loglik_sol1": -25.03125,
+      "loglik_sol0_norm": -7.796875,
+      "loglik_sol1_norm": -8.34375,
+      "loglik_sol0_bytes": -3.8984375,
+      "loglik_sol1_bytes": -4.171875,
+      "n_tokens_sol0": 2,
+      "n_tokens_sol1": 3,
+      "n_bytes_sol0": 4,
+      "n_bytes_sol1": 6,
+      "choice_logliks": [
+        -15.59375,
+        -25.03125,
+        -26.5,
+        -23.71875
+      ],
+      "choice_logliks_norm": [
+        -7.796875,
+        -8.34375,
+        -8.833333333333334,
+        -7.90625
+      ],
+      "choice_logliks_bytes": [
+        -3.8984375,
+        -4.171875,
+        -3.7857142857142856,
+        -3.953125
+      ],
+      "choice_n_tokens": [
+        2,
+        3,
+        3,
+        3
+      ],
+      "choice_n_bytes": [
+        4,
+        6,
+        7,
+        6
+      ]
+    },
+    {
+      "item_id": "parallel_ex000023_fao_latn",
+      "correct": true,
+      "prediction": 2,
+      "reference": 2,
+      "loglik_sol0": -52.0625,
+      "loglik_sol1": -41.3125,
+      "loglik_sol0_norm": -8.677083333333334,
+      "loglik_sol1_norm": -10.328125,
+      "loglik_sol0_bytes": -3.0625,
+      "loglik_sol1_bytes": -3.1778846153846154,
+      "n_tokens_sol0": 6,
+      "n_tokens_sol1": 4,
+      "n_bytes_sol0": 17,
+      "n_bytes_sol1": 13,
+      "choice_logliks": [
+        -52.0625,
+        -41.3125,
+        -50.5,
+        -36.65625
+      ],
+      "choice_logliks_norm": [
+        -8.677083333333334,
+        -10.328125,
+        -8.416666666666666,
+        -9.1640625
+      ],
+      "choice_logliks_bytes": [
+        -3.0625,
+        -3.1778846153846154,
+        -2.8055555555555554,
+        -3.0546875
+      ],
+      "choice_n_tokens": [
+        6,
+        4,
+        6,
+        4
+      ],
+      "choice_n_bytes": [
+        17,
+        13,
+        18,
+        12
+      ]
+    },
+    {
+      "item_id": "parallel_ex000024_fao_latn",
+      "correct": false,
+      "prediction": 3,
+      "reference": 1,
+      "loglik_sol0": -29.03125,
+      "loglik_sol1": -49.21875,
+      "loglik_sol0_norm": -9.677083333333334,
+      "loglik_sol1_norm": -8.203125,
+      "loglik_sol0_bytes": -3.62890625,
+      "loglik_sol1_bytes": -2.734375,
+      "n_tokens_sol0": 3,
+      "n_tokens_sol1": 6,
+      "n_bytes_sol0": 8,
+      "n_bytes_sol1": 18,
+      "choice_logliks": [
+        -29.03125,
+        -49.21875,
+        -45.234375,
+        -47.65625
+      ],
+      "choice_logliks_norm": [
+        -9.677083333333334,
+        -8.203125,
+        -6.462053571428571,
+        -7.942708333333333
+      ],
+      "choice_logliks_bytes": [
+        -3.62890625,
+        -2.734375,
+        -2.8271484375,
+        -2.6475694444444446
+      ],
+      "choice_n_tokens": [
+        3,
+        6,
+        7,
+        6
+      ],
+      "choice_n_bytes": [
+        8,
+        18,
+        16,
+        18
+      ]
+    },
+    {
+      "item_id": "parallel_ex000025_fao_latn",
+      "correct": false,
+      "prediction": 2,
+      "reference": 1,
+      "loglik_sol0": -41.15625,
+      "loglik_sol1": -59.65625,
+      "loglik_sol0_norm": -10.2890625,
+      "loglik_sol1_norm": -8.522321428571429,
+      "loglik_sol0_bytes": -3.1658653846153846,
+      "loglik_sol1_bytes": -3.1398026315789473,
+      "n_tokens_sol0": 4,
+      "n_tokens_sol1": 7,
+      "n_bytes_sol0": 13,
+      "n_bytes_sol1": 19,
+      "choice_logliks": [
+        -41.15625,
+        -59.65625,
+        -49.59375,
+        -31.34375
+      ],
+      "choice_logliks_norm": [
+        -10.2890625,
+        -8.522321428571429,
+        -9.91875,
+        -10.447916666666666
+      ],
+      "choice_logliks_bytes": [
+        -3.1658653846153846,
+        -3.1398026315789473,
+        -3.099609375,
+        -3.134375
+      ],
+      "choice_n_tokens": [
+        4,
+        7,
+        5,
+        3
+      ],
+      "choice_n_bytes": [
+        13,
+        19,
+        16,
+        10
+      ]
+    },
+    {
+      "item_id": "parallel_ex000026_fao_latn",
+      "correct": false,
+      "prediction": 0,
+      "reference": 1,
+      "loglik_sol0": -80.109375,
+      "loglik_sol1": -89.84375,
+      "loglik_sol0_norm": -8.901041666666666,
+      "loglik_sol1_norm": -8.984375,
+      "loglik_sol0_bytes": -2.584173387096774,
+      "loglik_sol1_bytes": -2.722537878787879,
+      "n_tokens_sol0": 9,
+      "n_tokens_sol1": 10,
+      "n_bytes_sol0": 31,
+      "n_bytes_sol1": 33,
+      "choice_logliks": [
+        -80.109375,
+        -89.84375,
+        -90.8125,
+        -41.3125
+      ],
+      "choice_logliks_norm": [
+        -8.901041666666666,
+        -8.984375,
+        -9.08125,
+        -8.2625
+      ],
+      "choice_logliks_bytes": [
+        -2.584173387096774,
+        -2.722537878787879,
+        -2.837890625,
+        -2.754166666666667
+      ],
+      "choice_n_tokens": [
+        9,
+        10,
+        10,
+        5
+      ],
+      "choice_n_bytes": [
+        31,
+        33,
+        32,
+        15
+      ]
+    },
+    {
+      "item_id": "parallel_ex000027_fao_latn",
+      "correct": false,
+      "prediction": 0,
+      "reference": 1,
+      "loglik_sol0": -61.9375,
+      "loglik_sol1": -67.671875,
+      "loglik_sol0_norm": -10.322916666666666,
+      "loglik_sol1_norm": -8.458984375,
+      "loglik_sol0_bytes": -2.815340909090909,
+      "loglik_sol1_bytes": -2.8196614583333335,
+      "n_tokens_sol0": 6,
+      "n_tokens_sol1": 8,
+      "n_bytes_sol0": 22,
+      "n_bytes_sol1": 24,
+      "choice_logliks": [
+        -61.9375,
+        -67.671875,
+        -66.28125,
+        -64.9375
+      ],
+      "choice_logliks_norm": [
+        -10.322916666666666,
+        -8.458984375,
+        -8.28515625,
+        -8.1171875
+      ],
+      "choice_logliks_bytes": [
+        -2.815340909090909,
+        -2.8196614583333335,
+        -3.3140625,
+        -3.0922619047619047
+      ],
+      "choice_n_tokens": [
+        6,
+        8,
+        8,
+        8
+      ],
+      "choice_n_bytes": [
+        22,
+        24,
+        20,
+        21
+      ]
+    },
+    {
+      "item_id": "parallel_ex000028_fao_latn",
+      "correct": false,
+      "prediction": 2,
+      "reference": 1,
+      "loglik_sol0": -35.09375,
+      "loglik_sol1": -82.65625,
+      "loglik_sol0_norm": -7.01875,
+      "loglik_sol1_norm": -9.184027777777779,
+      "loglik_sol0_bytes": -3.190340909090909,
+      "loglik_sol1_bytes": -2.9520089285714284,
+      "n_tokens_sol0": 5,
+      "n_tokens_sol1": 9,
+      "n_bytes_sol0": 11,
+      "n_bytes_sol1": 28,
+      "choice_logliks": [
+        -35.09375,
+        -82.65625,
+        -36.96875,
+        -54.90625
+      ],
+      "choice_logliks_norm": [
+        -7.01875,
+        -9.184027777777779,
+        -7.39375,
+        -9.151041666666666
+      ],
+      "choice_logliks_bytes": [
+        -3.190340909090909,
+        -2.9520089285714284,
+        -2.640625,
+        -3.431640625
+      ],
+      "choice_n_tokens": [
+        5,
+        9,
+        5,
+        6
+      ],
+      "choice_n_bytes": [
+        11,
+        28,
+        14,
+        16
+      ]
+    },
+    {
+      "item_id": "parallel_ex000029_fao_latn",
+      "correct": false,
+      "prediction": 0,
+      "reference": 2,
+      "loglik_sol0": -70.625,
+      "loglik_sol1": -44.71875,
+      "loglik_sol0_norm": -7.847222222222222,
+      "loglik_sol1_norm": -7.453125,
+      "loglik_sol0_bytes": -3.0706521739130435,
+      "loglik_sol1_bytes": -3.1941964285714284,
+      "n_tokens_sol0": 9,
+      "n_tokens_sol1": 6,
+      "n_bytes_sol0": 23,
+      "n_bytes_sol1": 14,
+      "choice_logliks": [
+        -70.625,
+        -44.71875,
+        -52.25,
+        -60.375
+      ],
+      "choice_logliks_norm": [
+        -7.847222222222222,
+        -7.453125,
+        -8.708333333333334,
+        -7.546875
+      ],
+      "choice_logliks_bytes": [
+        -3.0706521739130435,
+        -3.1941964285714284,
+        -3.732142857142857,
+        -3.1776315789473686
+      ],
+      "choice_n_tokens": [
+        9,
+        6,
+        6,
+        8
+      ],
+      "choice_n_bytes": [
+        23,
+        14,
+        14,
+        19
+      ]
+    },
+    {
+      "item_id": "parallel_ex000030_fao_latn",
+      "correct": false,
+      "prediction": 3,
+      "reference": 0,
+      "loglik_sol0": -31.39892578125,
+      "loglik_sol1": -120.775390625,
+      "loglik_sol0_norm": -4.485560825892857,
+      "loglik_sol1_norm": -8.051692708333333,
+      "loglik_sol0_bytes": -1.3651706861413044,
+      "loglik_sol1_bytes": -2.744895241477273,
+      "n_tokens_sol0": 7,
+      "n_tokens_sol1": 15,
+      "n_bytes_sol0": 23,
+      "n_bytes_sol1": 44,
+      "choice_logliks": [
+        -31.39892578125,
+        -120.775390625,
+        -67.3046875,
+        -33.829345703125
+      ],
+      "choice_logliks_norm": [
+        -4.485560825892857,
+        -8.051692708333333,
+        -8.4130859375,
+        -4.832763671875
+      ],
+      "choice_logliks_bytes": [
+        -1.3651706861413044,
+        -2.744895241477273,
+        -2.6921875,
+        -1.353173828125
+      ],
+      "choice_n_tokens": [
+        7,
+        15,
+        8,
+        7
+      ],
+      "choice_n_bytes": [
+        23,
+        44,
+        25,
+        25
+      ]
+    },
+    {
+      "item_id": "parallel_ex000031_fao_latn",
+      "correct": true,
+      "prediction": 2,
+      "reference": 2,
+      "loglik_sol0": -64.7109375,
+      "loglik_sol1": -92.5,
+      "loglik_sol0_norm": -8.0888671875,
+      "loglik_sol1_norm": -8.409090909090908,
+      "loglik_sol0_bytes": -2.6962890625,
+      "loglik_sol1_bytes": -2.890625,
+      "n_tokens_sol0": 8,
+      "n_tokens_sol1": 11,
+      "n_bytes_sol0": 24,
+      "n_bytes_sol1": 32,
+      "choice_logliks": [
+        -64.7109375,
+        -92.5,
+        -32.403076171875,
+        -33.882080078125
+      ],
+      "choice_logliks_norm": [
+        -8.0888671875,
+        -8.409090909090908,
+        -3.600341796875,
+        -3.764675564236111
+      ],
+      "choice_logliks_bytes": [
+        -2.6962890625,
+        -2.890625,
+        -1.2462721604567308,
+        -1.3031569260817308
+      ],
+      "choice_n_tokens": [
+        8,
+        11,
+        9,
+        9
+      ],
+      "choice_n_bytes": [
+        24,
+        32,
+        26,
+        26
+      ]
+    },
+    {
+      "item_id": "parallel_ex000032_fao_latn",
+      "correct": false,
+      "prediction": 0,
+      "reference": 2,
+      "loglik_sol0": -76.235107421875,
+      "loglik_sol1": -39.4375,
+      "loglik_sol0_norm": -6.930464311079546,
+      "loglik_sol1_norm": -13.145833333333334,
+      "loglik_sol0_bytes": -2.3823471069335938,
+      "loglik_sol1_bytes": -3.585227272727273,
+      "n_tokens_sol0": 11,
+      "n_tokens_sol1": 3,
+      "n_bytes_sol0": 32,
+      "n_bytes_sol1": 11,
+      "choice_logliks": [
+        -76.235107421875,
+        -39.4375,
+        -32.84375,
+        -11.1875
+      ],
+      "choice_logliks_norm": [
+        -6.930464311079546,
+        -13.145833333333334,
+        -10.947916666666666,
+        -5.59375
+      ],
+      "choice_logliks_bytes": [
+        -2.3823471069335938,
+        -3.585227272727273,
+        -3.284375,
+        -3.7291666666666665
+      ],
+      "choice_n_tokens": [
+        11,
+        3,
+        3,
+        2
+      ],
+      "choice_n_bytes": [
+        32,
+        11,
+        10,
+        3
+      ]
+    },
+    {
+      "item_id": "parallel_ex000033_fao_latn",
+      "correct": false,
+      "prediction": 2,
+      "reference": 0,
+      "loglik_sol0": -36.1875,
+      "loglik_sol1": -37.4375,
+      "loglik_sol0_norm": -9.046875,
+      "loglik_sol1_norm": -12.479166666666666,
+      "loglik_sol0_bytes": -3.289772727272727,
+      "loglik_sol1_bytes": -3.1197916666666665,
+      "n_tokens_sol0": 4,
+      "n_tokens_sol1": 3,
+      "n_bytes_sol0": 11,
+      "n_bytes_sol1": 12,
+      "choice_logliks": [
+        -36.1875,
+        -37.4375,
+        -50.28125,
+        -33.5625
+      ],
+      "choice_logliks_norm": [
+        -9.046875,
+        -12.479166666666666,
+        -8.380208333333334,
+        -11.1875
+      ],
+      "choice_logliks_bytes": [
+        -3.289772727272727,
+        -3.1197916666666665,
+        -2.6463815789473686,
+        -4.1953125
+      ],
+      "choice_n_tokens": [
+        4,
+        3,
+        6,
+        3
+      ],
+      "choice_n_bytes": [
+        11,
+        12,
+        19,
+        8
+      ]
+    },
+    {
+      "item_id": "parallel_ex000034_fao_latn",
+      "correct": false,
+      "prediction": 0,
+      "reference": 2,
+      "loglik_sol0": -37.5078125,
+      "loglik_sol1": -38.5,
+      "loglik_sol0_norm": -6.251302083333333,
+      "loglik_sol1_norm": -7.7,
+      "loglik_sol0_bytes": -1.974095394736842,
+      "loglik_sol1_bytes": -3.5,
+      "n_tokens_sol0": 6,
+      "n_tokens_sol1": 5,
+      "n_bytes_sol0": 19,
+      "n_bytes_sol1": 11,
+      "choice_logliks": [
+        -37.5078125,
+        -38.5,
+        -44.72265625,
+        -32.25
+      ],
+      "choice_logliks_norm": [
+        -6.251302083333333,
+        -7.7,
+        -7.453776041666667,
+        -8.0625
+      ],
+      "choice_logliks_bytes": [
+        -1.974095394736842,
+        -3.5,
+        -2.2361328125,
+        -3.5833333333333335
+      ],
+      "choice_n_tokens": [
+        6,
+        5,
+        6,
+        4
+      ],
+      "choice_n_bytes": [
+        19,
+        11,
+        20,
+        9
+      ]
+    },
+    {
+      "item_id": "parallel_ex000035_fao_latn",
+      "correct": false,
+      "prediction": 2,
+      "reference": 1,
+      "loglik_sol0": -41.9375,
+      "loglik_sol1": -48.328125,
+      "loglik_sol0_norm": -6.989583333333333,
+      "loglik_sol1_norm": -6.904017857142857,
+      "loglik_sol0_bytes": -2.4669117647058822,
+      "loglik_sol1_bytes": -2.41640625,
+      "n_tokens_sol0": 6,
+      "n_tokens_sol1": 7,
+      "n_bytes_sol0": 17,
+      "n_bytes_sol1": 20,
+      "choice_logliks": [
+        -41.9375,
+        -48.328125,
+        -44.0625,
+        -39.359375
+      ],
+      "choice_logliks_norm": [
+        -6.989583333333333,
+        -6.904017857142857,
+        -8.8125,
+        -6.559895833333333
+      ],
+      "choice_logliks_bytes": [
+        -2.4669117647058822,
+        -2.41640625,
+        -2.3190789473684212,
+        -2.8113839285714284
+      ],
+      "choice_n_tokens": [
+        6,
+        7,
+        5,
+        6
+      ],
+      "choice_n_bytes": [
+        17,
+        20,
+        19,
+        14
+      ]
+    },
+    {
+      "item_id": "parallel_ex000036_fao_latn",
+      "correct": false,
+      "prediction": 1,
+      "reference": 3,
+      "loglik_sol0": -40.453125,
+      "loglik_sol1": -37.625,
+      "loglik_sol0_norm": -8.090625,
+      "loglik_sol1_norm": -9.40625,
+      "loglik_sol0_bytes": -3.37109375,
+      "loglik_sol1_bytes": -3.1354166666666665,
+      "n_tokens_sol0": 5,
+      "n_tokens_sol1": 4,
+      "n_bytes_sol0": 12,
+      "n_bytes_sol1": 12,
+      "choice_logliks": [
+        -40.453125,
+        -37.625,
+        -49.84375,
+        -64.84375
+      ],
+      "choice_logliks_norm": [
+        -8.090625,
+        -9.40625,
+        -8.307291666666666,
+        -9.263392857142858
+      ],
+      "choice_logliks_bytes": [
+        -3.37109375,
+        -3.1354166666666665,
+        -3.8341346153846154,
+        -3.6024305555555554
+      ],
+      "choice_n_tokens": [
+        5,
+        4,
+        6,
+        7
+      ],
+      "choice_n_bytes": [
+        12,
+        12,
+        13,
+        18
+      ]
+    },
+    {
+      "item_id": "parallel_ex000037_fao_latn",
+      "correct": false,
+      "prediction": 2,
+      "reference": 3,
+      "loglik_sol0": -28.46875,
+      "loglik_sol1": -24.59375,
+      "loglik_sol0_norm": -9.489583333333334,
+      "loglik_sol1_norm": -8.197916666666666,
+      "loglik_sol0_bytes": -3.55859375,
+      "loglik_sol1_bytes": -3.513392857142857,
+      "n_tokens_sol0": 3,
+      "n_tokens_sol1": 3,
+      "n_bytes_sol0": 8,
+      "n_bytes_sol1": 7,
+      "choice_logliks": [
+        -28.46875,
+        -24.59375,
+        -21.25,
+        -23.15625
+      ],
+      "choice_logliks_norm": [
+        -9.489583333333334,
+        -8.197916666666666,
+        -7.083333333333333,
+        -7.71875
+      ],
+      "choice_logliks_bytes": [
+        -3.55859375,
+        -3.513392857142857,
+        -3.0357142857142856,
+        -3.3080357142857144
+      ],
+      "choice_n_tokens": [
+        3,
+        3,
+        3,
+        3
+      ],
+      "choice_n_bytes": [
+        8,
+        7,
+        7,
+        7
+      ]
+    },
+    {
+      "item_id": "parallel_ex000038_fao_latn",
+      "correct": true,
+      "prediction": 2,
+      "reference": 2,
+      "loglik_sol0": -30.40625,
+      "loglik_sol1": -24.0625,
+      "loglik_sol0_norm": -6.08125,
+      "loglik_sol1_norm": -6.015625,
+      "loglik_sol0_bytes": -2.3389423076923075,
+      "loglik_sol1_bytes": -2.40625,
+      "n_tokens_sol0": 5,
+      "n_tokens_sol1": 4,
+      "n_bytes_sol0": 13,
+      "n_bytes_sol1": 10,
+      "choice_logliks": [
+        -30.40625,
+        -24.0625,
+        -24.31396484375,
+        -26.7236328125
+      ],
+      "choice_logliks_norm": [
+        -6.08125,
+        -6.015625,
+        -6.0784912109375,
+        -6.680908203125
+      ],
+      "choice_logliks_bytes": [
+        -2.3389423076923075,
+        -2.40625,
+        -2.0261637369791665,
+        -2.429421164772727
+      ],
+      "choice_n_tokens": [
+        5,
+        4,
+        4,
+        4
+      ],
+      "choice_n_bytes": [
+        13,
+        10,
+        12,
+        11
+      ]
+    },
+    {
+      "item_id": "parallel_ex000039_fao_latn",
+      "correct": false,
+      "prediction": 0,
+      "reference": 3,
+      "loglik_sol0": -111.78125,
+      "loglik_sol1": -74.890625,
+      "loglik_sol0_norm": -8.598557692307692,
+      "loglik_sol1_norm": -8.321180555555555,
+      "loglik_sol0_bytes": -2.7263719512195124,
+      "loglik_sol1_bytes": -2.7737268518518516,
+      "n_tokens_sol0": 13,
+      "n_tokens_sol1": 9,
+      "n_bytes_sol0": 41,
+      "n_bytes_sol1": 27,
+      "choice_logliks": [
+        -111.78125,
+        -74.890625,
+        -77.453125,
+        -81.5625
+      ],
+      "choice_logliks_norm": [
+        -8.598557692307692,
+        -8.321180555555555,
+        -7.7453125,
+        -9.0625
+      ],
+      "choice_logliks_bytes": [
+        -2.7263719512195124,
+        -2.7737268518518516,
+        -2.868634259259259,
+        -3.0208333333333335
+      ],
+      "choice_n_tokens": [
+        13,
+        9,
+        10,
+        9
+      ],
+      "choice_n_bytes": [
+        41,
+        27,
+        27,
+        27
+      ]
+    },
+    {
+      "item_id": "parallel_ex000040_fao_latn",
+      "correct": false,
+      "prediction": 2,
+      "reference": 3,
+      "loglik_sol0": -47.875,
+      "loglik_sol1": -48.625,
+      "loglik_sol0_norm": -5.984375,
+      "loglik_sol1_norm": -6.078125,
+      "loglik_sol0_bytes": -2.5197368421052633,
+      "loglik_sol1_bytes": -2.5592105263157894,
+      "n_tokens_sol0": 8,
+      "n_tokens_sol1": 8,
+      "n_bytes_sol0": 19,
+      "n_bytes_sol1": 19,
+      "choice_logliks": [
+        -47.875,
+        -48.625,
+        -42.75,
+        -42.8125
+      ],
+      "choice_logliks_norm": [
+        -5.984375,
+        -6.078125,
+        -7.125,
+        -7.135416666666667
+      ],
+      "choice_logliks_bytes": [
+        -2.5197368421052633,
+        -2.5592105263157894,
+        -2.514705882352941,
+        -2.5183823529411766
+      ],
+      "choice_n_tokens": [
+        8,
+        8,
+        6,
+        6
+      ],
+      "choice_n_bytes": [
+        19,
+        19,
+        17,
+        17
+      ]
+    },
+    {
+      "item_id": "parallel_ex000041_fao_latn",
+      "correct": false,
+      "prediction": 1,
+      "reference": 0,
+      "loglik_sol0": -130.7890625,
+      "loglik_sol1": -55.673828125,
+      "loglik_sol0_norm": -6.883634868421052,
+      "loglik_sol1_norm": -4.639485677083333,
+      "loglik_sol0_bytes": -2.294544956140351,
+      "loglik_sol1_bytes": -1.5906808035714286,
+      "n_tokens_sol0": 19,
+      "n_tokens_sol1": 12,
+      "n_bytes_sol0": 57,
+      "n_bytes_sol1": 35,
+      "choice_logliks": [
+        -130.7890625,
+        -55.673828125,
+        -125.75,
+        -107.015625
+      ],
+      "choice_logliks_norm": [
+        -6.883634868421052,
+        -4.639485677083333,
+        -6.986111111111111,
+        -8.231971153846153
+      ],
+      "choice_logliks_bytes": [
+        -2.294544956140351,
+        -1.5906808035714286,
+        -2.286363636363636,
+        -2.2769281914893615
+      ],
+      "choice_n_tokens": [
+        19,
+        12,
+        18,
+        13
+      ],
+      "choice_n_bytes": [
+        57,
+        35,
+        55,
+        47
+      ]
+    },
+    {
+      "item_id": "parallel_ex000042_fao_latn",
+      "correct": false,
+      "prediction": 3,
+      "reference": 1,
+      "loglik_sol0": -133.185546875,
+      "loglik_sol1": -129.013671875,
+      "loglik_sol0_norm": -6.342168898809524,
+      "loglik_sol1_norm": -6.45068359375,
+      "loglik_sol0_bytes": -2.257382150423729,
+      "loglik_sol1_bytes": -2.2633977521929824,
+      "n_tokens_sol0": 21,
+      "n_tokens_sol1": 20,
+      "n_bytes_sol0": 59,
+      "n_bytes_sol1": 57,
+      "choice_logliks": [
+        -133.185546875,
+        -129.013671875,
+        -101.484375,
+        -46.625732421875
+      ],
+      "choice_logliks_norm": [
+        -6.342168898809524,
+        -6.45068359375,
+        -7.248883928571429,
+        -3.8854777018229165
+      ],
+      "choice_logliks_bytes": [
+        -2.257382150423729,
+        -2.2633977521929824,
+        -2.159242021276596,
+        -1.260154930320946
+      ],
+      "choice_n_tokens": [
+        21,
+        20,
+        14,
+        12
+      ],
+      "choice_n_bytes": [
+        59,
+        57,
+        47,
+        37
+      ]
+    },
+    {
+      "item_id": "parallel_ex000043_fao_latn",
+      "correct": true,
+      "prediction": 1,
+      "reference": 1,
+      "loglik_sol0": -41.607421875,
+      "loglik_sol1": -35.2607421875,
+      "loglik_sol0_norm": -4.623046875,
+      "loglik_sol1_norm": -3.9178602430555554,
+      "loglik_sol0_bytes": -1.541015625,
+      "loglik_sol1_bytes": -1.4691975911458333,
+      "n_tokens_sol0": 9,
+      "n_tokens_sol1": 9,
+      "n_bytes_sol0": 27,
+      "n_bytes_sol1": 24,
+      "choice_logliks": [
+        -41.607421875,
+        -35.2607421875,
+        -70.076171875,
+        -46.53662109375
+      ],
+      "choice_logliks_norm": [
+        -4.623046875,
+        -3.9178602430555554,
+        -5.839680989583333,
+        -4.653662109375
+      ],
+      "choice_logliks_bytes": [
+        -1.541015625,
+        -1.4691975911458333,
+        -1.8441097861842106,
+        -1.6047110721982758
+      ],
+      "choice_n_tokens": [
+        9,
+        9,
+        12,
+        10
+      ],
+      "choice_n_bytes": [
+        27,
+        24,
+        38,
+        29
+      ]
+    },
+    {
+      "item_id": "parallel_ex000044_fao_latn",
+      "correct": false,
+      "prediction": 3,
+      "reference": 0,
+      "loglik_sol0": -85.375,
+      "loglik_sol1": -43.656494140625,
+      "loglik_sol0_norm": -7.761363636363637,
+      "loglik_sol1_norm": -7.276082356770833,
+      "loglik_sol0_bytes": -2.4392857142857145,
+      "loglik_sol1_bytes": -2.0788806733630953,
+      "n_tokens_sol0": 11,
+      "n_tokens_sol1": 6,
+      "n_bytes_sol0": 35,
+      "n_bytes_sol1": 21,
+      "choice_logliks": [
+        -85.375,
+        -43.656494140625,
+        -95.03125,
+        -16.466064453125
+      ],
+      "choice_logliks_norm": [
+        -7.761363636363637,
+        -7.276082356770833,
+        -7.310096153846154,
+        -4.11651611328125
+      ],
+      "choice_logliks_bytes": [
+        -2.4392857142857145,
+        -2.0788806733630953,
+        -2.37578125,
+        -1.2666203425480769
+      ],
+      "choice_n_tokens": [
+        11,
+        6,
+        13,
+        4
+      ],
+      "choice_n_bytes": [
+        35,
+        21,
+        40,
+        13
+      ]
+    },
+    {
+      "item_id": "parallel_ex000045_fao_latn",
+      "correct": false,
+      "prediction": 2,
+      "reference": 1,
+      "loglik_sol0": -96.46875,
+      "loglik_sol1": -101.3203125,
+      "loglik_sol0_norm": -10.71875,
+      "loglik_sol1_norm": -10.13203125,
+      "loglik_sol0_bytes": -2.6796875,
+      "loglik_sol1_bytes": -2.738386824324324,
+      "n_tokens_sol0": 9,
+      "n_tokens_sol1": 10,
+      "n_bytes_sol0": 36,
+      "n_bytes_sol1": 37,
+      "choice_logliks": [
+        -96.46875,
+        -101.3203125,
+        -105.76953125,
+        -62.41015625
+      ],
+      "choice_logliks_norm": [
+        -10.71875,
+        -10.13203125,
+        -9.615411931818182,
+        -7.80126953125
+      ],
+      "choice_logliks_bytes": [
+        -2.6796875,
+        -2.738386824324324,
+        -2.5183221726190474,
+        -2.6004231770833335
+      ],
+      "choice_n_tokens": [
+        9,
+        10,
+        11,
+        8
+      ],
+      "choice_n_bytes": [
+        36,
+        37,
+        42,
+        24
+      ]
+    },
+    {
+      "item_id": "parallel_ex000046_fao_latn",
+      "correct": false,
+      "prediction": 3,
+      "reference": 0,
+      "loglik_sol0": -73.984375,
+      "loglik_sol1": -94.640625,
+      "loglik_sol0_norm": -9.248046875,
+      "loglik_sol1_norm": -8.603693181818182,
+      "loglik_sol0_bytes": -2.740162037037037,
+      "loglik_sol1_bytes": -2.95751953125,
+      "n_tokens_sol0": 8,
+      "n_tokens_sol1": 11,
+      "n_bytes_sol0": 27,
+      "n_bytes_sol1": 32,
+      "choice_logliks": [
+        -73.984375,
+        -94.640625,
+        -71.21875,
+        -50.359375
+      ],
+      "choice_logliks_norm": [
+        -9.248046875,
+        -8.603693181818182,
+        -10.174107142857142,
+        -8.393229166666666
+      ],
+      "choice_logliks_bytes": [
+        -2.740162037037037,
+        -2.95751953125,
+        -2.84875,
+        -2.6504934210526314
+      ],
+      "choice_n_tokens": [
+        8,
+        11,
+        7,
+        6
+      ],
+      "choice_n_bytes": [
+        27,
+        32,
+        25,
+        19
+      ]
+    },
+    {
+      "item_id": "parallel_ex000047_fao_latn",
+      "correct": false,
+      "prediction": 2,
+      "reference": 1,
+      "loglik_sol0": -115.4375,
+      "loglik_sol1": -128.734375,
+      "loglik_sol0_norm": -9.619791666666666,
+      "loglik_sol1_norm": -8.582291666666666,
+      "loglik_sol0_bytes": -2.684593023255814,
+      "loglik_sol1_bytes": -2.7985733695652173,
+      "n_tokens_sol0": 12,
+      "n_tokens_sol1": 15,
+      "n_bytes_sol0": 43,
+      "n_bytes_sol1": 46,
+      "choice_logliks": [
+        -115.4375,
+        -128.734375,
+        -101.40625,
+        -97.375
+      ],
+      "choice_logliks_norm": [
+        -9.619791666666666,
+        -8.582291666666666,
+        -9.21875,
+        -8.852272727272727
+      ],
+      "choice_logliks_bytes": [
+        -2.684593023255814,
+        -2.7985733695652173,
+        -2.6685855263157894,
+        -2.782142857142857
+      ],
+      "choice_n_tokens": [
+        12,
+        15,
+        11,
+        11
+      ],
+      "choice_n_bytes": [
+        43,
+        46,
+        38,
+        35
+      ]
+    },
+    {
+      "item_id": "parallel_ex000048_fao_latn",
+      "correct": false,
+      "prediction": 1,
+      "reference": 2,
+      "loglik_sol0": -65.6875,
+      "loglik_sol1": -61.65625,
+      "loglik_sol0_norm": -9.383928571428571,
+      "loglik_sol1_norm": -8.808035714285714,
+      "loglik_sol0_bytes": -2.8559782608695654,
+      "loglik_sol1_bytes": -2.5690104166666665,
+      "n_tokens_sol0": 7,
+      "n_tokens_sol1": 7,
+      "n_bytes_sol0": 23,
+      "n_bytes_sol1": 24,
+      "choice_logliks": [
+        -65.6875,
+        -61.65625,
+        -69.1875,
+        -64.296875
+      ],
+      "choice_logliks_norm": [
+        -9.383928571428571,
+        -8.808035714285714,
+        -8.6484375,
+        -8.037109375
+      ],
+      "choice_logliks_bytes": [
+        -2.8559782608695654,
+        -2.5690104166666665,
+        -3.1448863636363638,
+        -2.571875
+      ],
+      "choice_n_tokens": [
+        7,
+        7,
+        8,
+        8
+      ],
+      "choice_n_bytes": [
+        23,
+        24,
+        22,
+        25
+      ]
+    },
+    {
+      "item_id": "parallel_ex000049_fao_latn",
+      "correct": true,
+      "prediction": 2,
+      "reference": 2,
+      "loglik_sol0": -98.96875,
+      "loglik_sol1": -85.509765625,
+      "loglik_sol0_norm": -8.247395833333334,
+      "loglik_sol1_norm": -7.125813802083333,
+      "loglik_sol0_bytes": -2.5376602564102564,
+      "loglik_sol1_bytes": -2.2502569901315788,
+      "n_tokens_sol0": 12,
+      "n_tokens_sol1": 12,
+      "n_bytes_sol0": 39,
+      "n_bytes_sol1": 38,
+      "choice_logliks": [
+        -98.96875,
+        -85.509765625,
+        -68.162109375,
+        -72.625
+      ],
+      "choice_logliks_norm": [
+        -8.247395833333334,
+        -7.125813802083333,
+        -6.1965553977272725,
+        -6.6022727272727275
+      ],
+      "choice_logliks_bytes": [
+        -2.5376602564102564,
+        -2.2502569901315788,
+        -2.065518465909091,
+        -2.26953125
+      ],
+      "choice_n_tokens": [
+        12,
+        12,
+        11,
+        11
+      ],
+      "choice_n_bytes": [
+        39,
+        38,
+        33,
+        32
+      ]
+    },
+    {
+      "item_id": "parallel_ex000050_fao_latn",
+      "correct": false,
+      "prediction": 1,
+      "reference": 0,
+      "loglik_sol0": -51.90625,
+      "loglik_sol1": -57.4375,
+      "loglik_sol0_norm": -8.651041666666666,
+      "loglik_sol1_norm": -8.205357142857142,
+      "loglik_sol0_bytes": -2.731907894736842,
+      "loglik_sol1_bytes": -2.6107954545454546,
+      "n_tokens_sol0": 6,
+      "n_tokens_sol1": 7,
+      "n_bytes_sol0": 19,
+      "n_bytes_sol1": 22,
+      "choice_logliks": [
+        -51.90625,
+        -57.4375,
+        -47.59375,
+        -42.25
+      ],
+      "choice_logliks_norm": [
+        -8.651041666666666,
+        -8.205357142857142,
+        -7.932291666666667,
+        -7.041666666666667
+      ],
+      "choice_logliks_bytes": [
+        -2.731907894736842,
+        -2.6107954545454546,
+        -2.7996323529411766,
+        -3.017857142857143
+      ],
+      "choice_n_tokens": [
+        6,
+        7,
+        6,
+        6
+      ],
+      "choice_n_bytes": [
+        19,
+        22,
+        17,
+        14
+      ]
+    },
+    {
+      "item_id": "parallel_ex000051_fao_latn",
+      "correct": false,
+      "prediction": 0,
+      "reference": 1,
+      "loglik_sol0": -43.875,
+      "loglik_sol1": -70.21875,
+      "loglik_sol0_norm": -7.3125,
+      "loglik_sol1_norm": -8.77734375,
+      "loglik_sol0_bytes": -2.4375,
+      "loglik_sol1_bytes": -2.6006944444444446,
+      "n_tokens_sol0": 6,
+      "n_tokens_sol1": 8,
+      "n_bytes_sol0": 18,
+      "n_bytes_sol1": 27,
+      "choice_logliks": [
+        -43.875,
+        -70.21875,
+        -39.4375,
+        -50.96875
+      ],
+      "choice_logliks_norm": [
+        -7.3125,
+        -8.77734375,
+        -6.572916666666667,
+        -8.494791666666666
+      ],
+      "choice_logliks_bytes": [
+        -2.4375,
+        -2.6006944444444446,
+        -2.629166666666667,
+        -2.5484375
+      ],
+      "choice_n_tokens": [
+        6,
+        8,
+        6,
+        6
+      ],
+      "choice_n_bytes": [
+        18,
+        27,
+        15,
+        20
+      ]
+    },
+    {
+      "item_id": "parallel_ex000053_fao_latn",
+      "correct": true,
+      "prediction": 1,
+      "reference": 1,
+      "loglik_sol0": -71.0546875,
+      "loglik_sol1": -59.3642578125,
+      "loglik_sol0_norm": -5.075334821428571,
+      "loglik_sol1_norm": -4.240304129464286,
+      "loglik_sol0_bytes": -1.42109375,
+      "loglik_sol1_bytes": -1.18728515625,
+      "n_tokens_sol0": 14,
+      "n_tokens_sol1": 14,
+      "n_bytes_sol0": 50,
+      "n_bytes_sol1": 50,
+      "choice_logliks": [
+        -71.0546875,
+        -59.3642578125,
+        -66.90625,
+        -87.478515625
+      ],
+      "choice_logliks_norm": [
+        -5.075334821428571,
+        -4.240304129464286,
+        -6.690625,
+        -5.4674072265625
+      ],
+      "choice_logliks_bytes": [
+        -1.42109375,
+        -1.18728515625,
+        -2.158266129032258,
+        -1.590518465909091
+      ],
+      "choice_n_tokens": [
+        14,
+        14,
+        10,
+        16
+      ],
+      "choice_n_bytes": [
+        50,
+        50,
+        31,
+        55
+      ]
+    },
+    {
+      "item_id": "parallel_ex000054_fao_latn",
+      "correct": false,
+      "prediction": 0,
+      "reference": 3,
+      "loglik_sol0": -57.441192626953125,
+      "loglik_sol1": -94.1080322265625,
+      "loglik_sol0_norm": -3.1911773681640625,
+      "loglik_sol1_norm": -4.705401611328125,
+      "loglik_sol0_bytes": -0.9117649623325893,
+      "loglik_sol1_bytes": -1.3444004603794644,
+      "n_tokens_sol0": 18,
+      "n_tokens_sol1": 20,
+      "n_bytes_sol0": 63,
+      "n_bytes_sol1": 70,
+      "choice_logliks": [
+        -57.441192626953125,
+        -94.1080322265625,
+        -50.3665771484375,
+        -64.96490478515625
+      ],
+      "choice_logliks_norm": [
+        -3.1911773681640625,
+        -4.705401611328125,
+        -3.8743520883413463,
+        -3.609161376953125
+      ],
+      "choice_logliks_bytes": [
+        -0.9117649623325893,
+        -1.3444004603794644,
+        -1.1992042178199405,
+        -1.03118896484375
+      ],
+      "choice_n_tokens": [
+        18,
+        20,
+        13,
+        18
+      ],
+      "choice_n_bytes": [
+        63,
+        70,
+        42,
+        63
+      ]
+    },
+    {
+      "item_id": "parallel_ex000055_fao_latn",
+      "correct": false,
+      "prediction": 1,
+      "reference": 2,
+      "loglik_sol0": -111.18603515625,
+      "loglik_sol1": -80.81494140625,
+      "loglik_sol0_norm": -6.177001953125,
+      "loglik_sol1_norm": -5.050933837890625,
+      "loglik_sol0_bytes": -2.0590006510416665,
+      "loglik_sol1_bytes": -1.5846066942401962,
+      "n_tokens_sol0": 18,
+      "n_tokens_sol1": 16,
+      "n_bytes_sol0": 54,
+      "n_bytes_sol1": 51,
+      "choice_logliks": [
+        -111.18603515625,
+        -80.81494140625,
+        -88.01416015625,
+        -77.34228515625
+      ],
+      "choice_logliks_norm": [
+        -6.177001953125,
+        -5.050933837890625,
+        -5.177303538602941,
+        -5.949406550480769
+      ],
+      "choice_logliks_bytes": [
+        -2.0590006510416665,
+        -1.5846066942401962,
+        -1.7257678462009804,
+        -1.886397198932927
+      ],
+      "choice_n_tokens": [
+        18,
+        16,
+        17,
+        13
+      ],
+      "choice_n_bytes": [
+        54,
+        51,
+        51,
+        41
+      ]
+    },
+    {
+      "item_id": "parallel_ex000056_fao_latn",
+      "correct": false,
+      "prediction": 1,
+      "reference": 2,
+      "loglik_sol0": -50.41192626953125,
+      "loglik_sol1": -59.370330810546875,
+      "loglik_sol0_norm": -5.041192626953125,
+      "loglik_sol1_norm": -3.958022054036458,
+      "loglik_sol0_bytes": -1.5753726959228516,
+      "loglik_sol1_bytes": -1.1417371309720552,
+      "n_tokens_sol0": 10,
+      "n_tokens_sol1": 15,
+      "n_bytes_sol0": 32,
+      "n_bytes_sol1": 52,
+      "choice_logliks": [
+        -50.41192626953125,
+        -59.370330810546875,
+        -91.68870544433594,
+        -65.90475463867188
+      ],
+      "choice_logliks_norm": [
+        -5.041192626953125,
+        -3.958022054036458,
+        -5.393453261431525,
+        -4.119047164916992
+      ],
+      "choice_logliks_bytes": [
+        -1.5753726959228516,
+        -1.1417371309720552,
+        -1.5540458549887448,
+        -1.2673991276667669
+      ],
+      "choice_n_tokens": [
+        10,
+        15,
+        17,
+        16
+      ],
+      "choice_n_bytes": [
+        32,
+        52,
+        59,
+        52
+      ]
+    },
+    {
+      "item_id": "parallel_ex000057_fao_latn",
+      "correct": false,
+      "prediction": 3,
+      "reference": 2,
+      "loglik_sol0": -45.57421875,
+      "loglik_sol1": -49.28125,
+      "loglik_sol0_norm": -6.510602678571429,
+      "loglik_sol1_norm": -5.475694444444445,
+      "loglik_sol0_bytes": -2.3986430921052633,
+      "loglik_sol1_bytes": -2.8988970588235294,
+      "n_tokens_sol0": 7,
+      "n_tokens_sol1": 9,
+      "n_bytes_sol0": 19,
+      "n_bytes_sol1": 17,
+      "choice_logliks": [
+        -45.57421875,
+        -49.28125,
+        -47.09375,
+        -41.798828125
+      ],
+      "choice_logliks_norm": [
+        -6.510602678571429,
+        -5.475694444444445,
+        -5.232638888888889,
+        -5.971261160714286
+      ],
+      "choice_logliks_bytes": [
+        -2.3986430921052633,
+        -2.8988970588235294,
+        -2.770220588235294,
+        -2.1999383223684212
+      ],
+      "choice_n_tokens": [
+        7,
+        9,
+        9,
+        7
+      ],
+      "choice_n_bytes": [
+        19,
+        17,
+        17,
+        19
+      ]
+    },
+    {
+      "item_id": "parallel_ex000058_fao_latn",
+      "correct": false,
+      "prediction": 2,
+      "reference": 1,
+      "loglik_sol0": -20.5,
+      "loglik_sol1": -19.75,
+      "loglik_sol0_norm": -10.25,
+      "loglik_sol1_norm": -9.875,
+      "loglik_sol0_bytes": -4.1,
+      "loglik_sol1_bytes": -4.9375,
+      "n_tokens_sol0": 2,
+      "n_tokens_sol1": 2,
+      "n_bytes_sol0": 5,
+      "n_bytes_sol1": 4,
+      "choice_logliks": [
+        -20.5,
+        -19.75,
+        -20.0625,
+        -21.0
+      ],
+      "choice_logliks_norm": [
+        -10.25,
+        -9.875,
+        -10.03125,
+        -10.5
+      ],
+      "choice_logliks_bytes": [
+        -4.1,
+        -4.9375,
+        -4.0125,
+        -5.25
+      ],
+      "choice_n_tokens": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "choice_n_bytes": [
+        5,
+        4,
+        5,
+        4
+      ]
+    },
+    {
+      "item_id": "parallel_ex000059_fao_latn",
+      "correct": false,
+      "prediction": 3,
+      "reference": 0,
+      "loglik_sol0": -51.4375,
+      "loglik_sol1": -40.71875,
+      "loglik_sol0_norm": -10.2875,
+      "loglik_sol1_norm": -8.14375,
+      "loglik_sol0_bytes": -3.21484375,
+      "loglik_sol1_bytes": -3.3932291666666665,
+      "n_tokens_sol0": 5,
+      "n_tokens_sol1": 5,
+      "n_bytes_sol0": 16,
+      "n_bytes_sol1": 12,
+      "choice_logliks": [
+        -51.4375,
+        -40.71875,
+        -31.1875,
+        -34.4375
+      ],
+      "choice_logliks_norm": [
+        -10.2875,
+        -8.14375,
+        -10.395833333333334,
+        -8.609375
+      ],
+      "choice_logliks_bytes": [
+        -3.21484375,
+        -3.3932291666666665,
+        -3.4652777777777777,
+        -3.1306818181818183
+      ],
+      "choice_n_tokens": [
+        5,
+        5,
+        3,
+        4
+      ],
+      "choice_n_bytes": [
+        16,
+        12,
+        9,
+        11
+      ]
+    },
+    {
+      "item_id": "parallel_ex000061_fao_latn",
+      "correct": false,
+      "prediction": 2,
+      "reference": 1,
+      "loglik_sol0": -113.65234375,
+      "loglik_sol1": -93.46484375,
+      "loglik_sol0_norm": -7.576822916666667,
+      "loglik_sol1_norm": -7.788736979166667,
+      "loglik_sol0_bytes": -2.3677571614583335,
+      "loglik_sol1_bytes": -2.4596011513157894,
+      "n_tokens_sol0": 15,
+      "n_tokens_sol1": 12,
+      "n_bytes_sol0": 48,
+      "n_bytes_sol1": 38,
+      "choice_logliks": [
+        -113.65234375,
+        -93.46484375,
+        -59.216796875,
+        -114.63671875
+      ],
+      "choice_logliks_norm": [
+        -7.576822916666667,
+        -7.788736979166667,
+        -5.9216796875,
+        -7.642447916666667
+      ],
+      "choice_logliks_bytes": [
+        -2.3677571614583335,
+        -2.4596011513157894,
+        -1.6919084821428572,
+        -2.3882649739583335
+      ],
+      "choice_n_tokens": [
+        15,
+        12,
+        10,
+        15
+      ],
+      "choice_n_bytes": [
+        48,
+        38,
+        35,
+        48
+      ]
+    },
+    {
+      "item_id": "parallel_ex000062_fao_latn",
+      "correct": false,
+      "prediction": 1,
+      "reference": 0,
+      "loglik_sol0": -60.59375,
+      "loglik_sol1": -55.09375,
+      "loglik_sol0_norm": -8.65625,
+      "loglik_sol1_norm": -6.88671875,
+      "loglik_sol0_bytes": -3.0296875,
+      "loglik_sol1_bytes": -2.6235119047619047,
+      "n_tokens_sol0": 7,
+      "n_tokens_sol1": 8,
+      "n_bytes_sol0": 20,
+      "n_bytes_sol1": 21,
+      "choice_logliks": [
+        -60.59375,
+        -55.09375,
+        -58.0,
+        -62.28125
+      ],
+      "choice_logliks_norm": [
+        -8.65625,
+        -6.88671875,
+        -7.25,
+        -7.78515625
+      ],
+      "choice_logliks_bytes": [
+        -3.0296875,
+        -2.6235119047619047,
+        -3.0526315789473686,
+        -2.9657738095238093
+      ],
+      "choice_n_tokens": [
+        7,
+        8,
+        8,
+        8
+      ],
+      "choice_n_bytes": [
+        20,
+        21,
+        19,
+        21
+      ]
+    },
+    {
+      "item_id": "parallel_ex000063_fao_latn",
+      "correct": false,
+      "prediction": 1,
+      "reference": 3,
+      "loglik_sol0": -45.9375,
+      "loglik_sol1": -56.5,
+      "loglik_sol0_norm": -7.65625,
+      "loglik_sol1_norm": -9.416666666666666,
+      "loglik_sol0_bytes": -2.87109375,
+      "loglik_sol1_bytes": -2.4565217391304346,
+      "n_tokens_sol0": 6,
+      "n_tokens_sol1": 6,
+      "n_bytes_sol0": 16,
+      "n_bytes_sol1": 23,
+      "choice_logliks": [
+        -45.9375,
+        -56.5,
+        -45.5625,
+        -40.4375
+      ],
+      "choice_logliks_norm": [
+        -7.65625,
+        -9.416666666666666,
+        -9.1125,
+        -8.0875
+      ],
+      "choice_logliks_bytes": [
+        -2.87109375,
+        -2.4565217391304346,
+        -3.2544642857142856,
+        -3.110576923076923
+      ],
+      "choice_n_tokens": [
+        6,
+        6,
+        5,
+        5
+      ],
+      "choice_n_bytes": [
+        16,
+        23,
+        14,
+        13
+      ]
+    },
+    {
+      "item_id": "parallel_ex000064_fao_latn",
+      "correct": false,
+      "prediction": 0,
+      "reference": 3,
+      "loglik_sol0": -100.47607421875,
+      "loglik_sol1": -99.36669921875,
+      "loglik_sol0_norm": -7.7289287860576925,
+      "loglik_sol1_norm": -7.097621372767857,
+      "loglik_sol0_bytes": -2.3922874813988093,
+      "loglik_sol1_bytes": -2.48416748046875,
+      "n_tokens_sol0": 13,
+      "n_tokens_sol1": 14,
+      "n_bytes_sol0": 42,
+      "n_bytes_sol1": 40,
+      "choice_logliks": [
+        -100.47607421875,
+        -99.36669921875,
+        -97.78857421875,
+        -97.35107421875
+      ],
+      "choice_logliks_norm": [
+        -7.7289287860576925,
+        -7.097621372767857,
+        -6.984898158482143,
+        -7.488544170673077
+      ],
+      "choice_logliks_bytes": [
+        -2.3922874813988093,
+        -2.48416748046875,
+        -2.44471435546875,
+        -2.5618703741776314
+      ],
+      "choice_n_tokens": [
+        13,
+        14,
+        14,
+        13
+      ],
+      "choice_n_bytes": [
+        42,
+        40,
+        40,
+        38
+      ]
+    },
+    {
+      "item_id": "parallel_ex000065_fao_latn",
+      "correct": false,
+      "prediction": 0,
+      "reference": 3,
+      "loglik_sol0": -163.07421875,
+      "loglik_sol1": -188.453125,
+      "loglik_sol0_norm": -7.765438988095238,
+      "loglik_sol1_norm": -8.566051136363637,
+      "loglik_sol0_bytes": -2.398150275735294,
+      "loglik_sol1_bytes": -2.4796463815789473,
+      "n_tokens_sol0": 21,
+      "n_tokens_sol1": 22,
+      "n_bytes_sol0": 68,
+      "n_bytes_sol1": 76,
+      "choice_logliks": [
+        -163.07421875,
+        -188.453125,
+        -192.90625,
+        -192.337890625
+      ],
+      "choice_logliks_norm": [
+        -7.765438988095238,
+        -8.566051136363637,
+        -8.387228260869565,
+        -8.362516983695652
+      ],
+      "choice_logliks_bytes": [
+        -2.398150275735294,
+        -2.4796463815789473,
+        -2.441851265822785,
+        -2.4658703926282053
+      ],
+      "choice_n_tokens": [
+        21,
+        22,
+        23,
+        23
+      ],
+      "choice_n_bytes": [
+        68,
+        76,
+        79,
+        78
+      ]
+    },
+    {
+      "item_id": "parallel_ex000066_fao_latn",
+      "correct": true,
+      "prediction": 2,
+      "reference": 2,
+      "loglik_sol0": -45.125,
+      "loglik_sol1": -48.1875,
+      "loglik_sol0_norm": -9.025,
+      "loglik_sol1_norm": -9.6375,
+      "loglik_sol0_bytes": -3.2232142857142856,
+      "loglik_sol1_bytes": -3.4419642857142856,
+      "n_tokens_sol0": 5,
+      "n_tokens_sol1": 5,
+      "n_bytes_sol0": 14,
+      "n_bytes_sol1": 14,
+      "choice_logliks": [
+        -45.125,
+        -48.1875,
+        -43.125,
+        -28.8125
+      ],
+      "choice_logliks_norm": [
+        -9.025,
+        -9.6375,
+        -7.1875,
+        -9.604166666666666
+      ],
+      "choice_logliks_bytes": [
+        -3.2232142857142856,
+        -3.4419642857142856,
+        -3.080357142857143,
+        -3.6015625
+      ],
+      "choice_n_tokens": [
+        5,
+        5,
+        6,
+        3
+      ],
+      "choice_n_bytes": [
+        14,
+        14,
+        14,
+        8
+      ]
+    },
+    {
+      "item_id": "parallel_ex000067_fao_latn",
+      "correct": false,
+      "prediction": 0,
+      "reference": 2,
+      "loglik_sol0": -24.1875,
+      "loglik_sol1": -29.90625,
+      "loglik_sol0_norm": -12.09375,
+      "loglik_sol1_norm": -9.96875,
+      "loglik_sol0_bytes": -2.41875,
+      "loglik_sol1_bytes": -3.73828125,
+      "n_tokens_sol0": 2,
+      "n_tokens_sol1": 3,
+      "n_bytes_sol0": 10,
+      "n_bytes_sol1": 8,
+      "choice_logliks": [
+        -24.1875,
+        -29.90625,
+        -29.4375,
+        -48.78125
+      ],
+      "choice_logliks_norm": [
+        -12.09375,
+        -9.96875,
+        -7.359375,
+        -9.75625
+      ],
+      "choice_logliks_bytes": [
+        -2.41875,
+        -3.73828125,
+        -3.2708333333333335,
+        -3.484375
+      ],
+      "choice_n_tokens": [
+        2,
+        3,
+        4,
+        5
+      ],
+      "choice_n_bytes": [
+        10,
+        8,
+        9,
+        14
+      ]
+    },
+    {
+      "item_id": "parallel_ex000068_fao_latn",
+      "correct": true,
+      "prediction": 0,
+      "reference": 0,
+      "loglik_sol0": -86.671875,
+      "loglik_sol1": -87.5,
+      "loglik_sol0_norm": -7.22265625,
+      "loglik_sol1_norm": -7.291666666666667,
+      "loglik_sol0_bytes": -2.6264204545454546,
+      "loglik_sol1_bytes": -2.6515151515151514,
+      "n_tokens_sol0": 12,
+      "n_tokens_sol1": 12,
+      "n_bytes_sol0": 33,
+      "n_bytes_sol1": 33,
+      "choice_logliks": [
+        -86.671875,
+        -87.5,
+        -91.578125,
+        -88.6953125
+      ],
+      "choice_logliks_norm": [
+        -7.22265625,
+        -7.291666666666667,
+        -7.044471153846154,
+        -7.391276041666667
+      ],
+      "choice_logliks_bytes": [
+        -2.6264204545454546,
+        -2.6515151515151514,
+        -2.775094696969697,
+        -2.687736742424242
+      ],
+      "choice_n_tokens": [
+        12,
+        12,
+        13,
+        12
+      ],
+      "choice_n_bytes": [
+        33,
+        33,
+        33,
+        33
+      ]
+    },
+    {
+      "item_id": "parallel_ex000069_fao_latn",
+      "correct": false,
+      "prediction": 2,
+      "reference": 1,
+      "loglik_sol0": -37.53125,
+      "loglik_sol1": -45.0,
+      "loglik_sol0_norm": -6.255208333333333,
+      "loglik_sol1_norm": -7.5,
+      "loglik_sol0_bytes": -3.1276041666666665,
+      "loglik_sol1_bytes": -3.4615384615384617,
+      "n_tokens_sol0": 6,
+      "n_tokens_sol1": 6,
+      "n_bytes_sol0": 12,
+      "n_bytes_sol1": 13,
+      "choice_logliks": [
+        -37.53125,
+        -45.0,
+        -61.8125,
+        -52.46875
+      ],
+      "choice_logliks_norm": [
+        -6.255208333333333,
+        -7.5,
+        -7.7265625,
+        -7.495535714285714
+      ],
+      "choice_logliks_bytes": [
+        -3.1276041666666665,
+        -3.4615384615384617,
+        -2.809659090909091,
+        -3.747767857142857
+      ],
+      "choice_n_tokens": [
+        6,
+        6,
+        8,
+        7
+      ],
+      "choice_n_bytes": [
+        12,
+        13,
+        22,
+        14
+      ]
+    },
+    {
+      "item_id": "parallel_ex000070_fao_latn",
+      "correct": true,
+      "prediction": 0,
+      "reference": 0,
+      "loglik_sol0": -67.546875,
+      "loglik_sol1": -135.109375,
+      "loglik_sol0_norm": -7.505208333333333,
+      "loglik_sol1_norm": -8.4443359375,
+      "loglik_sol0_bytes": -2.412388392857143,
+      "loglik_sol1_bytes": -2.5492334905660377,
+      "n_tokens_sol0": 9,
+      "n_tokens_sol1": 16,
+      "n_bytes_sol0": 28,
+      "n_bytes_sol1": 53,
+      "choice_logliks": [
+        -67.546875,
+        -135.109375,
+        -138.5625,
+        -93.62890625
+      ],
+      "choice_logliks_norm": [
+        -7.505208333333333,
+        -8.4443359375,
+        -9.2375,
+        -7.802408854166667
+      ],
+      "choice_logliks_bytes": [
+        -2.412388392857143,
+        -2.5492334905660377,
+        -2.6646634615384617,
+        -2.463918585526316
+      ],
+      "choice_n_tokens": [
+        9,
+        16,
+        15,
+        12
+      ],
+      "choice_n_bytes": [
+        28,
+        53,
+        52,
+        38
+      ]
+    },
+    {
+      "item_id": "parallel_ex000071_fao_latn",
+      "correct": false,
+      "prediction": 0,
+      "reference": 3,
+      "loglik_sol0": -110.7939453125,
+      "loglik_sol1": -118.015625,
+      "loglik_sol0_norm": -5.539697265625,
+      "loglik_sol1_norm": -8.4296875,
+      "loglik_sol0_bytes": -1.7045222355769232,
+      "loglik_sol1_bytes": -2.565557065217391,
+      "n_tokens_sol0": 20,
+      "n_tokens_sol1": 14,
+      "n_bytes_sol0": 65,
+      "n_bytes_sol1": 46,
+      "choice_logliks": [
+        -110.7939453125,
+        -118.015625,
+        -112.7119140625,
+        -108.47265625
+      ],
+      "choice_logliks_norm": [
+        -5.539697265625,
+        -8.4296875,
+        -5.635595703125,
+        -5.709087171052632
+      ],
+      "choice_logliks_bytes": [
+        -1.7045222355769232,
+        -2.565557065217391,
+        -1.8785319010416666,
+        -1.8385195974576272
+      ],
+      "choice_n_tokens": [
+        20,
+        14,
+        20,
+        19
+      ],
+      "choice_n_bytes": [
+        65,
+        46,
+        60,
+        59
+      ]
+    },
+    {
+      "item_id": "parallel_ex000072_fao_latn",
+      "correct": true,
+      "prediction": 3,
+      "reference": 3,
+      "loglik_sol0": -85.6279296875,
+      "loglik_sol1": -101.44970703125,
+      "loglik_sol0_norm": -6.116280691964286,
+      "loglik_sol1_norm": -6.763313802083333,
+      "loglik_sol0_bytes": -1.8218708444148937,
+      "loglik_sol1_bytes": -1.9892099417892157,
+      "n_tokens_sol0": 14,
+      "n_tokens_sol1": 15,
+      "n_bytes_sol0": 47,
+      "n_bytes_sol1": 51,
+      "choice_logliks": [
+        -85.6279296875,
+        -101.44970703125,
+        -83.212890625,
+        -76.6865234375
+      ],
+      "choice_logliks_norm": [
+        -6.116280691964286,
+        -6.763313802083333,
+        -5.943777901785714,
+        -5.112434895833333
+      ],
+      "choice_logliks_bytes": [
+        -1.8218708444148937,
+        -1.9892099417892157,
+        -1.770487034574468,
+        -1.7428755326704546
+      ],
+      "choice_n_tokens": [
+        14,
+        15,
+        14,
+        15
+      ],
+      "choice_n_bytes": [
+        47,
+        51,
+        47,
+        44
+      ]
+    },
+    {
+      "item_id": "parallel_ex000073_fao_latn",
+      "correct": true,
+      "prediction": 1,
+      "reference": 1,
+      "loglik_sol0": -122.125,
+      "loglik_sol1": -129.40625,
+      "loglik_sol0_norm": -8.141666666666667,
+      "loglik_sol1_norm": -8.627083333333333,
+      "loglik_sol0_bytes": -2.654891304347826,
+      "loglik_sol1_bytes": -2.6409438775510203,
+      "n_tokens_sol0": 15,
+      "n_tokens_sol1": 15,
+      "n_bytes_sol0": 46,
+      "n_bytes_sol1": 49,
+      "choice_logliks": [
+        -122.125,
+        -129.40625,
+        -119.34375,
+        -125.796875
+      ],
+      "choice_logliks_norm": [
+        -8.141666666666667,
+        -8.627083333333333,
+        -7.95625,
+        -8.386458333333334
+      ],
+      "choice_logliks_bytes": [
+        -2.654891304347826,
+        -2.6409438775510203,
+        -2.7123579545454546,
+        -2.676529255319149
+      ],
+      "choice_n_tokens": [
+        15,
+        15,
+        15,
+        15
+      ],
+      "choice_n_bytes": [
+        46,
+        49,
+        44,
+        47
+      ]
+    },
+    {
+      "item_id": "parallel_ex000074_fao_latn",
+      "correct": true,
+      "prediction": 2,
+      "reference": 2,
+      "loglik_sol0": -70.671875,
+      "loglik_sol1": -76.25,
+      "loglik_sol0_norm": -7.852430555555555,
+      "loglik_sol1_norm": -8.472222222222221,
+      "loglik_sol0_bytes": -2.5239955357142856,
+      "loglik_sol1_bytes": -2.824074074074074,
+      "n_tokens_sol0": 9,
+      "n_tokens_sol1": 9,
+      "n_bytes_sol0": 28,
+      "n_bytes_sol1": 27,
+      "choice_logliks": [
+        -70.671875,
+        -76.25,
+        -77.59375,
+        -81.8125
+      ],
+      "choice_logliks_norm": [
+        -7.852430555555555,
+        -8.472222222222221,
+        -8.621527777777779,
+        -10.2265625
+      ],
+      "choice_logliks_bytes": [
+        -2.5239955357142856,
+        -2.824074074074074,
+        -2.351325757575758,
+        -2.40625
+      ],
+      "choice_n_tokens": [
+        9,
+        9,
+        9,
+        8
+      ],
+      "choice_n_bytes": [
+        28,
+        27,
+        33,
+        34
+      ]
+    },
+    {
+      "item_id": "parallel_ex000075_fao_latn",
+      "correct": false,
+      "prediction": 1,
+      "reference": 0,
+      "loglik_sol0": -32.15625,
+      "loglik_sol1": -32.2109375,
+      "loglik_sol0_norm": -10.71875,
+      "loglik_sol1_norm": -8.052734375,
+      "loglik_sol0_bytes": -3.215625,
+      "loglik_sol1_bytes": -2.9282670454545454,
+      "n_tokens_sol0": 3,
+      "n_tokens_sol1": 4,
+      "n_bytes_sol0": 10,
+      "n_bytes_sol1": 11,
+      "choice_logliks": [
+        -32.15625,
+        -32.2109375,
+        -30.1875,
+        -31.125
+      ],
+      "choice_logliks_norm": [
+        -10.71875,
+        -8.052734375,
+        -10.0625,
+        -10.375
+      ],
+      "choice_logliks_bytes": [
+        -3.215625,
+        -2.9282670454545454,
+        -3.3541666666666665,
+        -3.4583333333333335
+      ],
+      "choice_n_tokens": [
+        3,
+        4,
+        3,
+        3
+      ],
+      "choice_n_bytes": [
+        10,
+        11,
+        9,
+        9
+      ]
+    },
+    {
+      "item_id": "parallel_ex000076_fao_latn",
+      "correct": false,
+      "prediction": 3,
+      "reference": 1,
+      "loglik_sol0": -91.40625,
+      "loglik_sol1": -49.53125,
+      "loglik_sol0_norm": -10.15625,
+      "loglik_sol1_norm": -9.90625,
+      "loglik_sol0_bytes": -2.8564453125,
+      "loglik_sol1_bytes": -3.3020833333333335,
+      "n_tokens_sol0": 9,
+      "n_tokens_sol1": 5,
+      "n_bytes_sol0": 32,
+      "n_bytes_sol1": 15,
+      "choice_logliks": [
+        -91.40625,
+        -49.53125,
+        -98.84375,
+        -88.25
+      ],
+      "choice_logliks_norm": [
+        -10.15625,
+        -9.90625,
+        -9.884375,
+        -9.805555555555555
+      ],
+      "choice_logliks_bytes": [
+        -2.8564453125,
+        -3.3020833333333335,
+        -3.294791666666667,
+        -2.846774193548387
+      ],
+      "choice_n_tokens": [
+        9,
+        5,
+        10,
+        9
+      ],
+      "choice_n_bytes": [
+        32,
+        15,
+        30,
+        31
+      ]
+    },
+    {
+      "item_id": "parallel_ex000077_fao_latn",
+      "correct": true,
+      "prediction": 1,
+      "reference": 1,
+      "loglik_sol0": -29.125,
+      "loglik_sol1": -37.5625,
+      "loglik_sol0_norm": -9.708333333333334,
+      "loglik_sol1_norm": -9.390625,
+      "loglik_sol0_bytes": -3.640625,
+      "loglik_sol1_bytes": -2.504166666666667,
+      "n_tokens_sol0": 3,
+      "n_tokens_sol1": 4,
+      "n_bytes_sol0": 8,
+      "n_bytes_sol1": 15,
+      "choice_logliks": [
+        -29.125,
+        -37.5625,
+        -34.03125,
+        -27.15625
+      ],
+      "choice_logliks_norm": [
+        -9.708333333333334,
+        -9.390625,
+        -8.5078125,
+        -9.052083333333334
+      ],
+      "choice_logliks_bytes": [
+        -3.640625,
+        -2.504166666666667,
+        -3.403125,
+        -3.017361111111111
+      ],
+      "choice_n_tokens": [
+        3,
+        4,
+        4,
+        3
+      ],
+      "choice_n_bytes": [
+        8,
+        15,
+        10,
+        9
+      ]
+    },
+    {
+      "item_id": "parallel_ex000078_fao_latn",
+      "correct": false,
+      "prediction": 1,
+      "reference": 0,
+      "loglik_sol0": -53.03125,
+      "loglik_sol1": -37.96875,
+      "loglik_sol0_norm": -7.575892857142857,
+      "loglik_sol1_norm": -9.4921875,
+      "loglik_sol0_bytes": -3.314453125,
+      "loglik_sol1_bytes": -2.920673076923077,
+      "n_tokens_sol0": 7,
+      "n_tokens_sol1": 4,
+      "n_bytes_sol0": 16,
+      "n_bytes_sol1": 13,
+      "choice_logliks": [
+        -53.03125,
+        -37.96875,
+        -29.375,
+        -32.375
+      ],
+      "choice_logliks_norm": [
+        -7.575892857142857,
+        -9.4921875,
+        -9.791666666666666,
+        -10.791666666666666
+      ],
+      "choice_logliks_bytes": [
+        -3.314453125,
+        -2.920673076923077,
+        -3.671875,
+        -3.2375
+      ],
+      "choice_n_tokens": [
+        7,
+        4,
+        3,
+        3
+      ],
+      "choice_n_bytes": [
+        16,
+        13,
+        8,
+        10
+      ]
+    },
+    {
+      "item_id": "parallel_ex000079_fao_latn",
+      "correct": false,
+      "prediction": 0,
+      "reference": 1,
+      "loglik_sol0": -76.234375,
+      "loglik_sol1": -79.28125,
+      "loglik_sol0_norm": -9.529296875,
+      "loglik_sol1_norm": -9.91015625,
+      "loglik_sol0_bytes": -2.459173387096774,
+      "loglik_sol1_bytes": -2.8314732142857144,
+      "n_tokens_sol0": 8,
+      "n_tokens_sol1": 8,
+      "n_bytes_sol0": 31,
+      "n_bytes_sol1": 28,
+      "choice_logliks": [
+        -76.234375,
+        -79.28125,
+        -64.34375,
+        -82.875
+      ],
+      "choice_logliks_norm": [
+        -9.529296875,
+        -9.91015625,
+        -8.04296875,
+        -10.359375
+      ],
+      "choice_logliks_bytes": [
+        -2.459173387096774,
+        -2.8314732142857144,
+        -2.4747596153846154,
+        -2.9598214285714284
+      ],
+      "choice_n_tokens": [
+        8,
+        8,
+        8,
+        8
+      ],
+      "choice_n_bytes": [
+        31,
+        28,
+        26,
+        28
+      ]
+    },
+    {
+      "item_id": "parallel_ex000080_fao_latn",
+      "correct": false,
+      "prediction": 1,
+      "reference": 0,
+      "loglik_sol0": -58.97314453125,
+      "loglik_sol1": -44.1630859375,
+      "loglik_sol0_norm": -5.897314453125,
+      "loglik_sol1_norm": -4.907009548611111,
+      "loglik_sol0_bytes": -1.7870649857954546,
+      "loglik_sol1_bytes": -1.5228650323275863,
+      "n_tokens_sol0": 10,
+      "n_tokens_sol1": 9,
+      "n_bytes_sol0": 33,
+      "n_bytes_sol1": 29,
+      "choice_logliks": [
+        -58.97314453125,
+        -44.1630859375,
+        -54.53125,
+        -60.390625
+      ],
+      "choice_logliks_norm": [
+        -5.897314453125,
+        -4.907009548611111,
+        -6.81640625,
+        -7.548828125
+      ],
+      "choice_logliks_bytes": [
+        -1.7870649857954546,
+        -1.5228650323275863,
+        -2.2721354166666665,
+        -2.415625
+      ],
+      "choice_n_tokens": [
+        10,
+        9,
+        8,
+        8
+      ],
+      "choice_n_bytes": [
+        33,
+        29,
+        24,
+        25
+      ]
+    },
+    {
+      "item_id": "parallel_ex000081_fao_latn",
+      "correct": false,
+      "prediction": 0,
+      "reference": 1,
+      "loglik_sol0": -118.96875,
+      "loglik_sol1": -99.65625,
+      "loglik_sol0_norm": -7.93125,
+      "loglik_sol1_norm": -8.3046875,
+      "loglik_sol0_bytes": -2.203125,
+      "loglik_sol1_bytes": -2.214583333333333,
+      "n_tokens_sol0": 15,
+      "n_tokens_sol1": 12,
+      "n_bytes_sol0": 54,
+      "n_bytes_sol1": 45,
+      "choice_logliks": [
+        -118.96875,
+        -99.65625,
+        -88.671875,
+        -131.828125
+      ],
+      "choice_logliks_norm": [
+        -7.93125,
+        -8.3046875,
+        -8.8671875,
+        -8.2392578125
+      ],
+      "choice_logliks_bytes": [
+        -2.203125,
+        -2.214583333333333,
+        -2.463107638888889,
+        -2.234375
+      ],
+      "choice_n_tokens": [
+        15,
+        12,
+        10,
+        16
+      ],
+      "choice_n_bytes": [
+        54,
+        45,
+        36,
+        59
+      ]
+    },
+    {
+      "item_id": "parallel_ex000082_fao_latn",
+      "correct": false,
+      "prediction": 1,
+      "reference": 0,
+      "loglik_sol0": -60.0625,
+      "loglik_sol1": -66.5,
+      "loglik_sol0_norm": -7.5078125,
+      "loglik_sol1_norm": -7.388888888888889,
+      "loglik_sol0_bytes": -2.6114130434782608,
+      "loglik_sol1_bytes": -2.462962962962963,
+      "n_tokens_sol0": 8,
+      "n_tokens_sol1": 9,
+      "n_bytes_sol0": 23,
+      "n_bytes_sol1": 27,
+      "choice_logliks": [
+        -60.0625,
+        -66.5,
+        -63.84375,
+        -45.375
+      ],
+      "choice_logliks_norm": [
+        -7.5078125,
+        -7.388888888888889,
+        -7.09375,
+        -6.482142857142857
+      ],
+      "choice_logliks_bytes": [
+        -2.6114130434782608,
+        -2.462962962962963,
+        -2.66015625,
+        -2.6691176470588234
+      ],
+      "choice_n_tokens": [
+        8,
+        9,
+        9,
+        7
+      ],
+      "choice_n_bytes": [
+        23,
+        27,
+        24,
+        17
+      ]
+    },
+    {
+      "item_id": "parallel_ex000083_fao_latn",
+      "correct": true,
+      "prediction": 0,
+      "reference": 0,
+      "loglik_sol0": -33.1171875,
+      "loglik_sol1": -40.6328125,
+      "loglik_sol0_norm": -5.51953125,
+      "loglik_sol1_norm": -6.772135416666667,
+      "loglik_sol0_bytes": -2.2078125,
+      "loglik_sol1_bytes": -2.708854166666667,
+      "n_tokens_sol0": 6,
+      "n_tokens_sol1": 6,
+      "n_bytes_sol0": 15,
+      "n_bytes_sol1": 15,
+      "choice_logliks": [
+        -33.1171875,
+        -40.6328125,
+        -36.65625,
+        -50.6875
+      ],
+      "choice_logliks_norm": [
+        -5.51953125,
+        -6.772135416666667,
+        -6.109375,
+        -10.1375
+      ],
+      "choice_logliks_bytes": [
+        -2.2078125,
+        -2.708854166666667,
+        -2.44375,
+        -3.6205357142857144
+      ],
+      "choice_n_tokens": [
+        6,
+        6,
+        6,
+        5
+      ],
+      "choice_n_bytes": [
+        15,
+        15,
+        15,
+        14
+      ]
+    },
+    {
+      "item_id": "parallel_ex000084_fao_latn",
+      "correct": false,
+      "prediction": 2,
+      "reference": 1,
+      "loglik_sol0": -62.828125,
+      "loglik_sol1": -16.78125,
+      "loglik_sol0_norm": -7.853515625,
+      "loglik_sol1_norm": -8.390625,
+      "loglik_sol0_bytes": -2.513125,
+      "loglik_sol1_bytes": -5.59375,
+      "n_tokens_sol0": 8,
+      "n_tokens_sol1": 2,
+      "n_bytes_sol0": 25,
+      "n_bytes_sol1": 3,
+      "choice_logliks": [
+        -62.828125,
+        -16.78125,
+        -68.25,
+        -9.5625
+      ],
+      "choice_logliks_norm": [
+        -7.853515625,
+        -8.390625,
+        -9.75,
+        -9.5625
+      ],
+      "choice_logliks_bytes": [
+        -2.513125,
+        -5.59375,
+        -2.1328125,
+        -4.78125
+      ],
+      "choice_n_tokens": [
+        8,
+        2,
+        7,
+        1
+      ],
+      "choice_n_bytes": [
+        25,
+        3,
+        32,
+        2
+      ]
+    },
+    {
+      "item_id": "parallel_ex000085_fao_latn",
+      "correct": false,
+      "prediction": 3,
+      "reference": 0,
+      "loglik_sol0": -135.9375,
+      "loglik_sol1": -145.453125,
+      "loglik_sol0_norm": -7.552083333333333,
+      "loglik_sol1_norm": -7.655427631578948,
+      "loglik_sol0_bytes": -1.8621575342465753,
+      "loglik_sol1_bytes": -1.9655827702702702,
+      "n_tokens_sol0": 18,
+      "n_tokens_sol1": 19,
+      "n_bytes_sol0": 73,
+      "n_bytes_sol1": 74,
+      "choice_logliks": [
+        -135.9375,
+        -145.453125,
+        -110.4453125,
+        -94.58984375
+      ],
+      "choice_logliks_norm": [
+        -7.552083333333333,
+        -7.655427631578948,
+        -7.363020833333334,
+        -6.305989583333333
+      ],
+      "choice_logliks_bytes": [
+        -1.8621575342465753,
+        -1.9655827702702702,
+        -1.7531001984126984,
+        -1.603217690677966
+      ],
+      "choice_n_tokens": [
+        18,
+        19,
+        15,
+        15
+      ],
+      "choice_n_bytes": [
+        73,
+        74,
+        63,
+        59
+      ]
+    },
+    {
+      "item_id": "parallel_ex000086_fao_latn",
+      "correct": false,
+      "prediction": 3,
+      "reference": 0,
+      "loglik_sol0": -42.9375,
+      "loglik_sol1": -65.46875,
+      "loglik_sol0_norm": -7.15625,
+      "loglik_sol1_norm": -7.274305555555555,
+      "loglik_sol0_bytes": -2.8625,
+      "loglik_sol1_bytes": -2.7278645833333335,
+      "n_tokens_sol0": 6,
+      "n_tokens_sol1": 9,
+      "n_bytes_sol0": 15,
+      "n_bytes_sol1": 24,
+      "choice_logliks": [
+        -42.9375,
+        -65.46875,
+        -46.59375,
+        -80.203125
+      ],
+      "choice_logliks_norm": [
+        -7.15625,
+        -7.274305555555555,
+        -7.765625,
+        -8.0203125
+      ],
+      "choice_logliks_bytes": [
+        -2.8625,
+        -2.7278645833333335,
+        -2.912109375,
+        -2.291517857142857
+      ],
+      "choice_n_tokens": [
+        6,
+        9,
+        6,
+        10
+      ],
+      "choice_n_bytes": [
+        15,
+        24,
+        16,
+        35
+      ]
+    },
+    {
+      "item_id": "parallel_ex000087_fao_latn",
+      "correct": false,
+      "prediction": 2,
+      "reference": 3,
+      "loglik_sol0": -75.203125,
+      "loglik_sol1": -72.359375,
+      "loglik_sol0_norm": -6.8366477272727275,
+      "loglik_sol1_norm": -7.2359375,
+      "loglik_sol0_bytes": -2.685825892857143,
+      "loglik_sol1_bytes": -2.584263392857143,
+      "n_tokens_sol0": 11,
+      "n_tokens_sol1": 10,
+      "n_bytes_sol0": 28,
+      "n_bytes_sol1": 28,
+      "choice_logliks": [
+        -75.203125,
+        -72.359375,
+        -69.328125,
+        -73.421875
+      ],
+      "choice_logliks_norm": [
+        -6.8366477272727275,
+        -7.2359375,
+        -6.9328125,
+        -6.674715909090909
+      ],
+      "choice_logliks_bytes": [
+        -2.685825892857143,
+        -2.584263392857143,
+        -2.4760044642857144,
+        -2.6222098214285716
+      ],
+      "choice_n_tokens": [
+        11,
+        10,
+        10,
+        11
+      ],
+      "choice_n_bytes": [
+        28,
+        28,
+        28,
+        28
+      ]
+    },
+    {
+      "item_id": "parallel_ex000088_fao_latn",
+      "correct": false,
+      "prediction": 2,
+      "reference": 3,
+      "loglik_sol0": -127.2974853515625,
+      "loglik_sol1": -66.544921875,
+      "loglik_sol0_norm": -5.0918994140625,
+      "loglik_sol1_norm": -5.118840144230769,
+      "loglik_sol0_bytes": -2.121624755859375,
+      "loglik_sol1_bytes": -2.294652478448276,
+      "n_tokens_sol0": 25,
+      "n_tokens_sol1": 13,
+      "n_bytes_sol0": 60,
+      "n_bytes_sol1": 29,
+      "choice_logliks": [
+        -127.2974853515625,
+        -66.544921875,
+        -127.1650390625,
+        -127.53466796875
+      ],
+      "choice_logliks_norm": [
+        -5.0918994140625,
+        -5.118840144230769,
+        -5.0866015625,
+        -5.10138671875
+      ],
+      "choice_logliks_bytes": [
+        -2.121624755859375,
+        -2.294652478448276,
+        -2.1194173177083333,
+        -2.1255777994791667
+      ],
+      "choice_n_tokens": [
+        25,
+        13,
+        25,
+        25
+      ],
+      "choice_n_bytes": [
+        60,
+        29,
+        60,
+        60
+      ]
+    },
+    {
+      "item_id": "parallel_ex000089_fao_latn",
+      "correct": false,
+      "prediction": 3,
+      "reference": 2,
+      "loglik_sol0": -179.4296875,
+      "loglik_sol1": -179.3671875,
+      "loglik_sol0_norm": -8.155894886363637,
+      "loglik_sol1_norm": -7.798573369565218,
+      "loglik_sol0_bytes": -2.3302556818181817,
+      "loglik_sol1_bytes": -2.2704707278481013,
+      "n_tokens_sol0": 22,
+      "n_tokens_sol1": 23,
+      "n_bytes_sol0": 77,
+      "n_bytes_sol1": 79,
+      "choice_logliks": [
+        -179.4296875,
+        -179.3671875,
+        -151.3359375,
+        -134.880859375
+      ],
+      "choice_logliks_norm": [
+        -8.155894886363637,
+        -7.798573369565218,
+        -7.206473214285714,
+        -5.864385190217392
+      ],
+      "choice_logliks_bytes": [
+        -2.3302556818181817,
+        -2.2704707278481013,
+        -2.3646240234375,
+        -2.043649384469697
+      ],
+      "choice_n_tokens": [
+        22,
+        23,
+        21,
+        23
+      ],
+      "choice_n_bytes": [
+        77,
+        79,
+        64,
+        66
+      ]
+    },
+    {
+      "item_id": "parallel_ex000090_fao_latn",
+      "correct": true,
+      "prediction": 0,
+      "reference": 0,
+      "loglik_sol0": -140.609375,
+      "loglik_sol1": -119.421875,
+      "loglik_sol0_norm": -7.811631944444445,
+      "loglik_sol1_norm": -9.186298076923077,
+      "loglik_sol0_bytes": -2.2678931451612905,
+      "loglik_sol1_bytes": -2.296574519230769,
+      "n_tokens_sol0": 18,
+      "n_tokens_sol1": 13,
+      "n_bytes_sol0": 62,
+      "n_bytes_sol1": 52,
+      "choice_logliks": [
+        -140.609375,
+        -119.421875,
+        -58.71875,
+        -114.87109375
+      ],
+      "choice_logliks_norm": [
+        -7.811631944444445,
+        -9.186298076923077,
+        -9.786458333333334,
+        -8.83623798076923
+      ],
+      "choice_logliks_bytes": [
+        -2.2678931451612905,
+        -2.296574519230769,
+        -2.5529891304347827,
+        -2.3931477864583335
+      ],
+      "choice_n_tokens": [
+        18,
+        13,
+        6,
+        13
+      ],
+      "choice_n_bytes": [
+        62,
+        52,
+        23,
+        48
+      ]
+    },
+    {
+      "item_id": "parallel_ex000091_fao_latn",
+      "correct": false,
+      "prediction": 2,
+      "reference": 3,
+      "loglik_sol0": -49.59375,
+      "loglik_sol1": -49.15625,
+      "loglik_sol0_norm": -8.265625,
+      "loglik_sol1_norm": -9.83125,
+      "loglik_sol0_bytes": -3.099609375,
+      "loglik_sol1_bytes": -3.277083333333333,
+      "n_tokens_sol0": 6,
+      "n_tokens_sol1": 5,
+      "n_bytes_sol0": 16,
+      "n_bytes_sol1": 15,
+      "choice_logliks": [
+        -49.59375,
+        -49.15625,
+        -34.0,
+        -47.25
+      ],
+      "choice_logliks_norm": [
+        -8.265625,
+        -9.83125,
+        -8.5,
+        -9.45
+      ],
+      "choice_logliks_bytes": [
+        -3.099609375,
+        -3.277083333333333,
+        -2.6153846153846154,
+        -3.375
+      ],
+      "choice_n_tokens": [
+        6,
+        5,
+        4,
+        5
+      ],
+      "choice_n_bytes": [
+        16,
+        15,
+        13,
+        14
+      ]
+    },
+    {
+      "item_id": "parallel_ex000092_fao_latn",
+      "correct": false,
+      "prediction": 1,
+      "reference": 2,
+      "loglik_sol0": -92.7802734375,
+      "loglik_sol1": -93.517578125,
+      "loglik_sol0_norm": -6.627162388392857,
+      "loglik_sol1_norm": -6.679827008928571,
+      "loglik_sol0_bytes": -2.2629334984756095,
+      "loglik_sol1_bytes": -2.174827398255814,
+      "n_tokens_sol0": 14,
+      "n_tokens_sol1": 14,
+      "n_bytes_sol0": 41,
+      "n_bytes_sol1": 43,
+      "choice_logliks": [
+        -92.7802734375,
+        -93.517578125,
+        -122.484375,
+        -126.03125
+      ],
+      "choice_logliks_norm": [
+        -6.627162388392857,
+        -6.679827008928571,
+        -8.748883928571429,
+        -8.402083333333334
+      ],
+      "choice_logliks_bytes": [
+        -2.2629334984756095,
+        -2.174827398255814,
+        -2.721875,
+        -2.8006944444444444
+      ],
+      "choice_n_tokens": [
+        14,
+        14,
+        14,
+        15
+      ],
+      "choice_n_bytes": [
+        41,
+        43,
+        45,
+        45
+      ]
+    },
+    {
+      "item_id": "parallel_ex000093_fao_latn",
+      "correct": false,
+      "prediction": 3,
+      "reference": 0,
+      "loglik_sol0": -68.6875,
+      "loglik_sol1": -65.53125,
+      "loglik_sol0_norm": -8.5859375,
+      "loglik_sol1_norm": -8.19140625,
+      "loglik_sol0_bytes": -2.5439814814814814,
+      "loglik_sol1_bytes": -2.5204326923076925,
+      "n_tokens_sol0": 8,
+      "n_tokens_sol1": 8,
+      "n_bytes_sol0": 27,
+      "n_bytes_sol1": 26,
+      "choice_logliks": [
+        -68.6875,
+        -65.53125,
+        -61.5625,
+        -61.96875
+      ],
+      "choice_logliks_norm": [
+        -8.5859375,
+        -8.19140625,
+        -8.794642857142858,
+        -8.852678571428571
+      ],
+      "choice_logliks_bytes": [
+        -2.5439814814814814,
+        -2.5204326923076925,
+        -2.5651041666666665,
+        -2.3834134615384617
+      ],
+      "choice_n_tokens": [
+        8,
+        8,
+        7,
+        7
+      ],
+      "choice_n_bytes": [
+        27,
+        26,
+        24,
+        26
+      ]
+    },
+    {
+      "item_id": "parallel_ex000094_fao_latn",
+      "correct": false,
+      "prediction": 0,
+      "reference": 1,
+      "loglik_sol0": -56.90625,
+      "loglik_sol1": -46.1875,
+      "loglik_sol0_norm": -9.484375,
+      "loglik_sol1_norm": -7.697916666666667,
+      "loglik_sol0_bytes": -2.37109375,
+      "loglik_sol1_bytes": -2.7169117647058822,
+      "n_tokens_sol0": 6,
+      "n_tokens_sol1": 6,
+      "n_bytes_sol0": 24,
+      "n_bytes_sol1": 17,
+      "choice_logliks": [
+        -56.90625,
+        -46.1875,
+        -51.59375,
+        -32.8125
+      ],
+      "choice_logliks_norm": [
+        -9.484375,
+        -7.697916666666667,
+        -8.598958333333334,
+        -8.203125
+      ],
+      "choice_logliks_bytes": [
+        -2.37109375,
+        -2.7169117647058822,
+        -3.224609375,
+        -2.734375
+      ],
+      "choice_n_tokens": [
+        6,
+        6,
+        6,
+        4
+      ],
+      "choice_n_bytes": [
+        24,
+        17,
+        16,
+        12
+      ]
+    },
+    {
+      "item_id": "parallel_ex000095_fao_latn",
+      "correct": false,
+      "prediction": 0,
+      "reference": 2,
+      "loglik_sol0": -43.46875,
+      "loglik_sol1": -45.0,
+      "loglik_sol0_norm": -8.69375,
+      "loglik_sol1_norm": -11.25,
+      "loglik_sol0_bytes": -2.716796875,
+      "loglik_sol1_bytes": -2.8125,
+      "n_tokens_sol0": 5,
+      "n_tokens_sol1": 4,
+      "n_bytes_sol0": 16,
+      "n_bytes_sol1": 16,
+      "choice_logliks": [
+        -43.46875,
+        -45.0,
+        -44.65625,
+        -43.421875
+      ],
+      "choice_logliks_norm": [
+        -8.69375,
+        -11.25,
+        -8.93125,
+        -7.236979166666667
+      ],
+      "choice_logliks_bytes": [
+        -2.716796875,
+        -2.8125,
+        -3.189732142857143,
+        -2.894791666666667
+      ],
+      "choice_n_tokens": [
+        5,
+        4,
+        5,
+        6
+      ],
+      "choice_n_bytes": [
+        16,
+        16,
+        14,
+        15
+      ]
+    },
+    {
+      "item_id": "parallel_ex000096_fao_latn",
+      "correct": false,
+      "prediction": 0,
+      "reference": 3,
+      "loglik_sol0": -72.4732666015625,
+      "loglik_sol1": -52.8115234375,
+      "loglik_sol0_norm": -4.529579162597656,
+      "loglik_sol1_norm": -7.544503348214286,
+      "loglik_sol0_bytes": -1.3937166654146635,
+      "loglik_sol1_bytes": -2.4005237926136362,
+      "n_tokens_sol0": 16,
+      "n_tokens_sol1": 7,
+      "n_bytes_sol0": 52,
+      "n_bytes_sol1": 22,
+      "choice_logliks": [
+        -72.4732666015625,
+        -52.8115234375,
+        -81.70367431640625,
+        -72.15625
+      ],
+      "choice_logliks_norm": [
+        -4.529579162597656,
+        -7.544503348214286,
+        -5.106479644775391,
+        -10.308035714285714
+      ],
+      "choice_logliks_bytes": [
+        -1.3937166654146635,
+        -2.4005237926136362,
+        -1.513031005859375,
+        -2.488146551724138
+      ],
+      "choice_n_tokens": [
+        16,
+        7,
+        16,
+        7
+      ],
+      "choice_n_bytes": [
+        52,
+        22,
+        54,
+        29
+      ]
+    },
+    {
+      "item_id": "parallel_ex000097_fao_latn",
+      "correct": false,
+      "prediction": 2,
+      "reference": 1,
+      "loglik_sol0": -141.654296875,
+      "loglik_sol1": -128.966796875,
+      "loglik_sol0_norm": -6.158882472826087,
+      "loglik_sol1_norm": -5.6072520380434785,
+      "loglik_sol0_bytes": -1.7706787109375,
+      "loglik_sol1_bytes": -1.5921826774691359,
+      "n_tokens_sol0": 23,
+      "n_tokens_sol1": 23,
+      "n_bytes_sol0": 80,
+      "n_bytes_sol1": 81,
+      "choice_logliks": [
+        -141.654296875,
+        -128.966796875,
+        -131.71875,
+        -143.353515625
+      ],
+      "choice_logliks_norm": [
+        -6.158882472826087,
+        -5.6072520380434785,
+        -5.26875,
+        -6.232761548913044
+      ],
+      "choice_logliks_bytes": [
+        -1.7706787109375,
+        -1.5921826774691359,
+        -1.5140086206896552,
+        -1.7919189453125
+      ],
+      "choice_n_tokens": [
+        23,
+        23,
+        25,
+        23
+      ],
+      "choice_n_bytes": [
+        80,
+        81,
+        87,
+        80
+      ]
+    },
+    {
+      "item_id": "parallel_ex000098_fao_latn",
+      "correct": false,
+      "prediction": 2,
+      "reference": 0,
+      "loglik_sol0": -17.609375,
+      "loglik_sol1": -18.375,
+      "loglik_sol0_norm": -8.8046875,
+      "loglik_sol1_norm": -9.1875,
+      "loglik_sol0_bytes": -2.9348958333333335,
+      "loglik_sol1_bytes": -3.0625,
+      "n_tokens_sol0": 2,
+      "n_tokens_sol1": 2,
+      "n_bytes_sol0": 6,
+      "n_bytes_sol1": 6,
+      "choice_logliks": [
+        -17.609375,
+        -18.375,
+        -15.9375,
+        -15.953125
+      ],
+      "choice_logliks_norm": [
+        -8.8046875,
+        -9.1875,
+        -7.96875,
+        -7.9765625
+      ],
+      "choice_logliks_bytes": [
+        -2.9348958333333335,
+        -3.0625,
+        -2.65625,
+        -2.6588541666666665
+      ],
+      "choice_n_tokens": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "choice_n_bytes": [
+        6,
+        6,
+        6,
+        6
+      ]
+    },
+    {
+      "item_id": "parallel_ex000099_fao_latn",
+      "correct": false,
+      "prediction": 1,
+      "reference": 2,
+      "loglik_sol0": -41.65625,
+      "loglik_sol1": -33.0390625,
+      "loglik_sol0_norm": -6.942708333333333,
+      "loglik_sol1_norm": -5.506510416666667,
+      "loglik_sol0_bytes": -4.628472222222222,
+      "loglik_sol1_bytes": -3.6710069444444446,
+      "n_tokens_sol0": 6,
+      "n_tokens_sol1": 6,
+      "n_bytes_sol0": 9,
+      "n_bytes_sol1": 9,
+      "choice_logliks": [
+        -41.65625,
+        -33.0390625,
+        -34.9140625,
+        -33.7890625
+      ],
+      "choice_logliks_norm": [
+        -6.942708333333333,
+        -5.506510416666667,
+        -5.819010416666667,
+        -5.631510416666667
+      ],
+      "choice_logliks_bytes": [
+        -4.628472222222222,
+        -3.6710069444444446,
+        -3.8793402777777777,
+        -3.7543402777777777
+      ],
+      "choice_n_tokens": [
+        6,
+        6,
+        6,
+        6
+      ],
+      "choice_n_bytes": [
+        9,
+        9,
+        9,
+        9
+      ]
+    },
+    {
+      "item_id": "parallel_ex000100_fao_latn",
+      "correct": false,
+      "prediction": 3,
+      "reference": 2,
+      "loglik_sol0": -24.34375,
+      "loglik_sol1": -42.78125,
+      "loglik_sol0_norm": -8.114583333333334,
+      "loglik_sol1_norm": -8.55625,
+      "loglik_sol0_bytes": -3.4776785714285716,
+      "loglik_sol1_bytes": -3.8892045454545454,
+      "n_tokens_sol0": 3,
+      "n_tokens_sol1": 5,
+      "n_bytes_sol0": 7,
+      "n_bytes_sol1": 11,
+      "choice_logliks": [
+        -24.34375,
+        -42.78125,
+        -28.5,
+        -23.9375
+      ],
+      "choice_logliks_norm": [
+        -8.114583333333334,
+        -8.55625,
+        -9.5,
+        -7.979166666666667
+      ],
+      "choice_logliks_bytes": [
+        -3.4776785714285716,
+        -3.8892045454545454,
+        -4.071428571428571,
+        -3.419642857142857
+      ],
+      "choice_n_tokens": [
+        3,
+        5,
+        3,
+        3
+      ],
+      "choice_n_bytes": [
+        7,
+        11,
+        7,
+        7
+      ]
+    },
+    {
+      "item_id": "parallel_ex000101_fao_latn",
+      "correct": false,
+      "prediction": 3,
+      "reference": 2,
+      "loglik_sol0": -32.4453125,
+      "loglik_sol1": -31.7734375,
+      "loglik_sol0_norm": -5.407552083333333,
+      "loglik_sol1_norm": -5.295572916666667,
+      "loglik_sol0_bytes": -3.6050347222222223,
+      "loglik_sol1_bytes": -3.5303819444444446,
+      "n_tokens_sol0": 6,
+      "n_tokens_sol1": 6,
+      "n_bytes_sol0": 9,
+      "n_bytes_sol1": 9,
+      "choice_logliks": [
+        -32.4453125,
+        -31.7734375,
+        -32.1171875,
+        -31.3984375
+      ],
+      "choice_logliks_norm": [
+        -5.407552083333333,
+        -5.295572916666667,
+        -5.352864583333333,
+        -5.233072916666667
+      ],
+      "choice_logliks_bytes": [
+        -3.6050347222222223,
+        -3.5303819444444446,
+        -3.568576388888889,
+        -3.4887152777777777
+      ],
+      "choice_n_tokens": [
+        6,
+        6,
+        6,
+        6
+      ],
+      "choice_n_bytes": [
+        9,
+        9,
+        9,
+        9
+      ]
+    },
+    {
+      "item_id": "parallel_ex000102_fao_latn",
+      "correct": true,
+      "prediction": 1,
+      "reference": 1,
+      "loglik_sol0": -31.03125,
+      "loglik_sol1": -38.78125,
+      "loglik_sol0_norm": -7.7578125,
+      "loglik_sol1_norm": -9.6953125,
+      "loglik_sol0_bytes": -3.4479166666666665,
+      "loglik_sol1_bytes": -2.5854166666666667,
+      "n_tokens_sol0": 4,
+      "n_tokens_sol1": 4,
+      "n_bytes_sol0": 9,
+      "n_bytes_sol1": 15,
+      "choice_logliks": [
+        -31.03125,
+        -38.78125,
+        -16.65625,
+        -41.6875
+      ],
+      "choice_logliks_norm": [
+        -7.7578125,
+        -9.6953125,
+        -8.328125,
+        -6.947916666666667
+      ],
+      "choice_logliks_bytes": [
+        -3.4479166666666665,
+        -2.5854166666666667,
+        -4.1640625,
+        -3.206730769230769
+      ],
+      "choice_n_tokens": [
+        4,
+        4,
+        2,
+        6
+      ],
+      "choice_n_bytes": [
+        9,
+        15,
+        4,
+        13
+      ]
+    },
+    {
+      "item_id": "parallel_ex000103_fao_latn",
+      "correct": false,
+      "prediction": 1,
+      "reference": 0,
+      "loglik_sol0": -127.55859375,
+      "loglik_sol1": -73.43359375,
+      "loglik_sol0_norm": -7.972412109375,
+      "loglik_sol1_norm": -6.67578125,
+      "loglik_sol0_bytes": -2.4530498798076925,
+      "loglik_sol1_bytes": -2.2947998046875,
+      "n_tokens_sol0": 16,
+      "n_tokens_sol1": 11,
+      "n_bytes_sol0": 52,
+      "n_bytes_sol1": 32,
+      "choice_logliks": [
+        -127.55859375,
+        -73.43359375,
+        -97.90234375,
+        -81.09375
+      ],
+      "choice_logliks_norm": [
+        -7.972412109375,
+        -6.67578125,
+        -7.530949519230769,
+        -8.109375
+      ],
+      "choice_logliks_bytes": [
+        -2.4530498798076925,
+        -2.2947998046875,
+        -2.44755859375,
+        -2.4573863636363638
+      ],
+      "choice_n_tokens": [
+        16,
+        11,
+        13,
+        10
+      ],
+      "choice_n_bytes": [
+        52,
+        32,
+        40,
+        33
+      ]
+    },
+    {
+      "item_id": "parallel_ex000104_fao_latn",
+      "correct": false,
+      "prediction": 1,
+      "reference": 3,
+      "loglik_sol0": -18.59375,
+      "loglik_sol1": -40.25,
+      "loglik_sol0_norm": -9.296875,
+      "loglik_sol1_norm": -8.05,
+      "loglik_sol0_bytes": -4.6484375,
+      "loglik_sol1_bytes": -2.875,
+      "n_tokens_sol0": 2,
+      "n_tokens_sol1": 5,
+      "n_bytes_sol0": 4,
+      "n_bytes_sol1": 14,
+      "choice_logliks": [
+        -18.59375,
+        -40.25,
+        -44.40625,
+        -69.75
+      ],
+      "choice_logliks_norm": [
+        -9.296875,
+        -8.05,
+        -8.88125,
+        -11.625
+      ],
+      "choice_logliks_bytes": [
+        -4.6484375,
+        -2.875,
+        -3.171875,
+        -3.032608695652174
+      ],
+      "choice_n_tokens": [
+        2,
+        5,
+        5,
+        6
+      ],
+      "choice_n_bytes": [
+        4,
+        14,
+        14,
+        23
+      ]
+    },
+    {
+      "item_id": "parallel_ex000105_fao_latn",
+      "correct": false,
+      "prediction": 2,
+      "reference": 0,
+      "loglik_sol0": -51.484375,
+      "loglik_sol1": -62.984375,
+      "loglik_sol0_norm": -7.354910714285714,
+      "loglik_sol1_norm": -8.997767857142858,
+      "loglik_sol0_bytes": -2.8602430555555554,
+      "loglik_sol1_bytes": -2.8629261363636362,
+      "n_tokens_sol0": 7,
+      "n_tokens_sol1": 7,
+      "n_bytes_sol0": 18,
+      "n_bytes_sol1": 22,
+      "choice_logliks": [
+        -51.484375,
+        -62.984375,
+        -47.25,
+        -101.28125
+      ],
+      "choice_logliks_norm": [
+        -7.354910714285714,
+        -8.997767857142858,
+        -6.75,
+        -8.440104166666666
+      ],
+      "choice_logliks_bytes": [
+        -2.8602430555555554,
+        -2.8629261363636362,
+        -2.486842105263158,
+        -2.53203125
+      ],
+      "choice_n_tokens": [
+        7,
+        7,
+        7,
+        12
+      ],
+      "choice_n_bytes": [
+        18,
+        22,
+        19,
+        40
+      ]
+    },
+    {
+      "item_id": "parallel_ex000106_fao_latn",
+      "correct": true,
+      "prediction": 2,
+      "reference": 2,
+      "loglik_sol0": -34.90625,
+      "loglik_sol1": -39.6875,
+      "loglik_sol0_norm": -8.7265625,
+      "loglik_sol1_norm": -7.9375,
+      "loglik_sol0_bytes": -3.490625,
+      "loglik_sol1_bytes": -3.6079545454545454,
+      "n_tokens_sol0": 4,
+      "n_tokens_sol1": 5,
+      "n_bytes_sol0": 10,
+      "n_bytes_sol1": 11,
+      "choice_logliks": [
+        -34.90625,
+        -39.6875,
+        -30.0625,
+        -49.03125
+      ],
+      "choice_logliks_norm": [
+        -8.7265625,
+        -7.9375,
+        -7.515625,
+        -8.171875
+      ],
+      "choice_logliks_bytes": [
+        -3.490625,
+        -3.6079545454545454,
+        -2.7329545454545454,
+        -3.26875
+      ],
+      "choice_n_tokens": [
+        4,
+        5,
+        4,
+        6
+      ],
+      "choice_n_bytes": [
+        10,
+        11,
+        11,
+        15
+      ]
+    },
+    {
+      "item_id": "parallel_ex000107_fao_latn",
+      "correct": true,
+      "prediction": 3,
+      "reference": 3,
+      "loglik_sol0": -49.0625,
+      "loglik_sol1": -38.21875,
+      "loglik_sol0_norm": -9.8125,
+      "loglik_sol1_norm": -7.64375,
+      "loglik_sol0_bytes": -2.886029411764706,
+      "loglik_sol1_bytes": -3.1848958333333335,
+      "n_tokens_sol0": 5,
+      "n_tokens_sol1": 5,
+      "n_bytes_sol0": 17,
+      "n_bytes_sol1": 12,
+      "choice_logliks": [
+        -49.0625,
+        -38.21875,
+        -81.921875,
+        -77.140625
+      ],
+      "choice_logliks_norm": [
+        -9.8125,
+        -7.64375,
+        -7.447443181818182,
+        -7.7140625
+      ],
+      "choice_logliks_bytes": [
+        -2.886029411764706,
+        -3.1848958333333335,
+        -2.730729166666667,
+        -2.488407258064516
+      ],
+      "choice_n_tokens": [
+        5,
+        5,
+        11,
+        10
+      ],
+      "choice_n_bytes": [
+        17,
+        12,
+        30,
+        31
+      ]
+    },
+    {
+      "item_id": "parallel_ex000108_fao_latn",
+      "correct": true,
+      "prediction": 1,
+      "reference": 1,
+      "loglik_sol0": -92.8125,
+      "loglik_sol1": -25.03125,
+      "loglik_sol0_norm": -9.28125,
+      "loglik_sol1_norm": -8.34375,
+      "loglik_sol0_bytes": -2.729779411764706,
+      "loglik_sol1_bytes": -2.503125,
+      "n_tokens_sol0": 10,
+      "n_tokens_sol1": 3,
+      "n_bytes_sol0": 34,
+      "n_bytes_sol1": 10,
+      "choice_logliks": [
+        -92.8125,
+        -25.03125,
+        -51.6875,
+        -66.59375
+      ],
+      "choice_logliks_norm": [
+        -9.28125,
+        -8.34375,
+        -8.614583333333334,
+        -7.399305555555555
+      ],
+      "choice_logliks_bytes": [
+        -2.729779411764706,
+        -2.503125,
+        -3.23046875,
+        -3.1711309523809526
+      ],
+      "choice_n_tokens": [
+        10,
+        3,
+        6,
+        9
+      ],
+      "choice_n_bytes": [
+        34,
+        10,
+        16,
+        21
+      ]
+    }
+  ]
+}

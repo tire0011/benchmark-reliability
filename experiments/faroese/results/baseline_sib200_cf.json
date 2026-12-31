@@ -1,0 +1,2664 @@
+{
+  "model": "openeurollm/lli-0.4b-baseline-30bt",
+  "task": "sib200_cf",
+  "dtype": "bfloat16",
+  "device": "cuda",
+  "normalize_bytes": false,
+  "n_items": 204,
+  "accuracy": 12.745098039215685,
+  "elapsed_seconds": 74.3570384979248,
+  "predictions": [
+    {
+      "item_id": "sib200_1523",
+      "correct": false,
+      "score": 0.7801914215087891,
+      "prediction": 2,
+      "reference": 4,
+      "loglik_a": -21.240968704223633,
+      "loglik_b": -22.021160125732422,
+      "metadata": {
+        "true_category": "science/technology",
+        "predicted_category": "health"
+      }
+    },
+    {
+      "item_id": "sib200_1644",
+      "correct": false,
+      "score": 2.912449836730957,
+      "prediction": 2,
+      "reference": 4,
+      "loglik_a": -19.492030143737793,
+      "loglik_b": -22.40447998046875,
+      "metadata": {
+        "true_category": "science/technology",
+        "predicted_category": "health"
+      }
+    },
+    {
+      "item_id": "sib200_558",
+      "correct": false,
+      "score": 2.6355342864990234,
+      "prediction": 2,
+      "reference": 4,
+      "loglik_a": -19.88277816772461,
+      "loglik_b": -22.518312454223633,
+      "metadata": {
+        "true_category": "science/technology",
+        "predicted_category": "health"
+      }
+    },
+    {
+      "item_id": "sib200_456",
+      "correct": false,
+      "score": 4.084580421447754,
+      "prediction": 2,
+      "reference": 4,
+      "loglik_a": -19.303579330444336,
+      "loglik_b": -23.38815975189209,
+      "metadata": {
+        "true_category": "science/technology",
+        "predicted_category": "health"
+      }
+    },
+    {
+      "item_id": "sib200_906",
+      "correct": false,
+      "score": 2.890148162841797,
+      "prediction": 2,
+      "reference": 4,
+      "loglik_a": -19.307826042175293,
+      "loglik_b": -22.19797420501709,
+      "metadata": {
+        "true_category": "science/technology",
+        "predicted_category": "health"
+      }
+    },
+    {
+      "item_id": "sib200_452",
+      "correct": false,
+      "score": 3.672880172729492,
+      "prediction": 2,
+      "reference": 4,
+      "loglik_a": -19.67096519470215,
+      "loglik_b": -23.34384536743164,
+      "metadata": {
+        "true_category": "science/technology",
+        "predicted_category": "health"
+      }
+    },
+    {
+      "item_id": "sib200_1557",
+      "correct": false,
+      "score": 4.744220733642578,
+      "prediction": 2,
+      "reference": 4,
+      "loglik_a": -18.82050609588623,
+      "loglik_b": -23.56472682952881,
+      "metadata": {
+        "true_category": "science/technology",
+        "predicted_category": "health"
+      }
+    },
+    {
+      "item_id": "sib200_1360",
+      "correct": false,
+      "score": 2.6984996795654297,
+      "prediction": 2,
+      "reference": 4,
+      "loglik_a": -20.314451217651367,
+      "loglik_b": -23.012950897216797,
+      "metadata": {
+        "true_category": "science/technology",
+        "predicted_category": "health"
+      }
+    },
+    {
+      "item_id": "sib200_1675",
+      "correct": false,
+      "score": 3.042957305908203,
+      "prediction": 2,
+      "reference": 4,
+      "loglik_a": -19.340458869934082,
+      "loglik_b": -22.383416175842285,
+      "metadata": {
+        "true_category": "science/technology",
+        "predicted_category": "health"
+      }
+    },
+    {
+      "item_id": "sib200_1430",
+      "correct": false,
+      "score": 0.8394227027893066,
+      "prediction": 3,
+      "reference": 4,
+      "loglik_a": -22.44409465789795,
+      "loglik_b": -23.283517360687256,
+      "metadata": {
+        "true_category": "science/technology",
+        "predicted_category": "politics"
+      }
+    },
+    {
+      "item_id": "sib200_1907",
+      "correct": false,
+      "score": 2.92181396484375,
+      "prediction": 2,
+      "reference": 4,
+      "loglik_a": -19.901071548461914,
+      "loglik_b": -22.822885513305664,
+      "metadata": {
+        "true_category": "science/technology",
+        "predicted_category": "health"
+      }
+    },
+    {
+      "item_id": "sib200_1555",
+      "correct": false,
+      "score": 2.792438507080078,
+      "prediction": 2,
+      "reference": 4,
+      "loglik_a": -19.542613983154297,
+      "loglik_b": -22.335052490234375,
+      "metadata": {
+        "true_category": "science/technology",
+        "predicted_category": "health"
+      }
+    },
+    {
+      "item_id": "sib200_1632",
+      "correct": false,
+      "score": 3.2425460815429688,
+      "prediction": 2,
+      "reference": 4,
+      "loglik_a": -19.684569358825684,
+      "loglik_b": -22.927115440368652,
+      "metadata": {
+        "true_category": "science/technology",
+        "predicted_category": "health"
+      }
+    },
+    {
+      "item_id": "sib200_1354",
+      "correct": false,
+      "score": 3.4466190338134766,
+      "prediction": 2,
+      "reference": 4,
+      "loglik_a": -20.062129020690918,
+      "loglik_b": -23.508748054504395,
+      "metadata": {
+        "true_category": "science/technology",
+        "predicted_category": "health"
+      }
+    },
+    {
+      "item_id": "sib200_462",
+      "correct": false,
+      "score": 5.11106014251709,
+      "prediction": 2,
+      "reference": 4,
+      "loglik_a": -18.907140731811523,
+      "loglik_b": -24.018200874328613,
+      "metadata": {
+        "true_category": "science/technology",
+        "predicted_category": "health"
+      }
+    },
+    {
+      "item_id": "sib200_404",
+      "correct": false,
+      "score": 2.9988956451416016,
+      "prediction": 2,
+      "reference": 4,
+      "loglik_a": -20.441272735595703,
+      "loglik_b": -23.440168380737305,
+      "metadata": {
+        "true_category": "science/technology",
+        "predicted_category": "health"
+      }
+    },
+    {
+      "item_id": "sib200_604",
+      "correct": false,
+      "score": 4.885917663574219,
+      "prediction": 2,
+      "reference": 4,
+      "loglik_a": -19.477391242980957,
+      "loglik_b": -24.363308906555176,
+      "metadata": {
+        "true_category": "science/technology",
+        "predicted_category": "health"
+      }
+    },
+    {
+      "item_id": "sib200_352",
+      "correct": false,
+      "score": 2.4940834045410156,
+      "prediction": 2,
+      "reference": 4,
+      "loglik_a": -20.092551231384277,
+      "loglik_b": -22.586634635925293,
+      "metadata": {
+        "true_category": "science/technology",
+        "predicted_category": "health"
+      }
+    },
+    {
+      "item_id": "sib200_459",
+      "correct": false,
+      "score": 1.4781646728515625,
+      "prediction": 2,
+      "reference": 4,
+      "loglik_a": -20.83124351501465,
+      "loglik_b": -22.30940818786621,
+      "metadata": {
+        "true_category": "science/technology",
+        "predicted_category": "health"
+      }
+    },
+    {
+      "item_id": "sib200_1519",
+      "correct": false,
+      "score": 3.516368865966797,
+      "prediction": 2,
+      "reference": 4,
+      "loglik_a": -19.096403121948242,
+      "loglik_b": -22.61277198791504,
+      "metadata": {
+        "true_category": "science/technology",
+        "predicted_category": "health"
+      }
+    },
+    {
+      "item_id": "sib200_1338",
+      "correct": false,
+      "score": 2.8485231399536133,
+      "prediction": 2,
+      "reference": 4,
+      "loglik_a": -19.906923294067383,
+      "loglik_b": -22.755446434020996,
+      "metadata": {
+        "true_category": "science/technology",
+        "predicted_category": "health"
+      }
+    },
+    {
+      "item_id": "sib200_1679",
+      "correct": false,
+      "score": 1.6573467254638672,
+      "prediction": 3,
+      "reference": 4,
+      "loglik_a": -22.58670425415039,
+      "loglik_b": -24.244050979614258,
+      "metadata": {
+        "true_category": "science/technology",
+        "predicted_category": "politics"
+      }
+    },
+    {
+      "item_id": "sib200_1428",
+      "correct": false,
+      "score": 2.7516441345214844,
+      "prediction": 2,
+      "reference": 4,
+      "loglik_a": -20.04572296142578,
+      "loglik_b": -22.797367095947266,
+      "metadata": {
+        "true_category": "science/technology",
+        "predicted_category": "health"
+      }
+    },
+    {
+      "item_id": "sib200_1432",
+      "correct": false,
+      "score": 2.9030838012695312,
+      "prediction": 2,
+      "reference": 4,
+      "loglik_a": -19.209461212158203,
+      "loglik_b": -22.112545013427734,
+      "metadata": {
+        "true_category": "science/technology",
+        "predicted_category": "health"
+      }
+    },
+    {
+      "item_id": "sib200_1024",
+      "correct": false,
+      "score": 4.290702819824219,
+      "prediction": 2,
+      "reference": 4,
+      "loglik_a": -18.90456533432007,
+      "loglik_b": -23.195268154144287,
+      "metadata": {
+        "true_category": "science/technology",
+        "predicted_category": "health"
+      }
+    },
+    {
+      "item_id": "sib200_373",
+      "correct": false,
+      "score": 2.961268424987793,
+      "prediction": 2,
+      "reference": 4,
+      "loglik_a": -20.427327156066895,
+      "loglik_b": -23.388595581054688,
+      "metadata": {
+        "true_category": "science/technology",
+        "predicted_category": "health"
+      }
+    },
+    {
+      "item_id": "sib200_1332",
+      "correct": false,
+      "score": 1.7421684265136719,
+      "prediction": 2,
+      "reference": 4,
+      "loglik_a": -22.6169490814209,
+      "loglik_b": -24.35911750793457,
+      "metadata": {
+        "true_category": "science/technology",
+        "predicted_category": "health"
+      }
+    },
+    {
+      "item_id": "sib200_1670",
+      "correct": false,
+      "score": 2.8489837646484375,
+      "prediction": 2,
+      "reference": 4,
+      "loglik_a": -19.987226486206055,
+      "loglik_b": -22.836210250854492,
+      "metadata": {
+        "true_category": "science/technology",
+        "predicted_category": "health"
+      }
+    },
+    {
+      "item_id": "sib200_61",
+      "correct": false,
+      "score": 2.8195037841796875,
+      "prediction": 2,
+      "reference": 4,
+      "loglik_a": -19.733488082885742,
+      "loglik_b": -22.55299186706543,
+      "metadata": {
+        "true_category": "science/technology",
+        "predicted_category": "health"
+      }
+    },
+    {
+      "item_id": "sib200_454",
+      "correct": false,
+      "score": 3.0776877403259277,
+      "prediction": 2,
+      "reference": 4,
+      "loglik_a": -19.863584995269775,
+      "loglik_b": -22.941272735595703,
+      "metadata": {
+        "true_category": "science/technology",
+        "predicted_category": "health"
+      }
+    },
+    {
+      "item_id": "sib200_1234",
+      "correct": false,
+      "score": 2.245356559753418,
+      "prediction": 2,
+      "reference": 4,
+      "loglik_a": -20.508164405822754,
+      "loglik_b": -22.753520965576172,
+      "metadata": {
+        "true_category": "science/technology",
+        "predicted_category": "health"
+      }
+    },
+    {
+      "item_id": "sib200_1025",
+      "correct": false,
+      "score": 3.14453125,
+      "prediction": 2,
+      "reference": 4,
+      "loglik_a": -20.209522247314453,
+      "loglik_b": -23.354053497314453,
+      "metadata": {
+        "true_category": "science/technology",
+        "predicted_category": "health"
+      }
+    },
+    {
+      "item_id": "sib200_1254",
+      "correct": false,
+      "score": 1.2637290954589844,
+      "prediction": 2,
+      "reference": 4,
+      "loglik_a": -20.153396606445312,
+      "loglik_b": -21.417125701904297,
+      "metadata": {
+        "true_category": "science/technology",
+        "predicted_category": "health"
+      }
+    },
+    {
+      "item_id": "sib200_780",
+      "correct": false,
+      "score": 3.1826019287109375,
+      "prediction": 2,
+      "reference": 4,
+      "loglik_a": -18.713218688964844,
+      "loglik_b": -21.89582061767578,
+      "metadata": {
+        "true_category": "science/technology",
+        "predicted_category": "health"
+      }
+    },
+    {
+      "item_id": "sib200_649",
+      "correct": false,
+      "score": 0.6149005889892578,
+      "prediction": 2,
+      "reference": 4,
+      "loglik_a": -20.223854064941406,
+      "loglik_b": -20.838754653930664,
+      "metadata": {
+        "true_category": "science/technology",
+        "predicted_category": "health"
+      }
+    },
+    {
+      "item_id": "sib200_917",
+      "correct": false,
+      "score": 2.683744430541992,
+      "prediction": 2,
+      "reference": 4,
+      "loglik_a": -20.07824993133545,
+      "loglik_b": -22.76199436187744,
+      "metadata": {
+        "true_category": "science/technology",
+        "predicted_category": "health"
+      }
+    },
+    {
+      "item_id": "sib200_603",
+      "correct": false,
+      "score": 3.4666900634765625,
+      "prediction": 2,
+      "reference": 4,
+      "loglik_a": -18.058507919311523,
+      "loglik_b": -21.525197982788086,
+      "metadata": {
+        "true_category": "science/technology",
+        "predicted_category": "health"
+      }
+    },
+    {
+      "item_id": "sib200_1518",
+      "correct": false,
+      "score": 2.3254528045654297,
+      "prediction": 2,
+      "reference": 4,
+      "loglik_a": -19.560660362243652,
+      "loglik_b": -21.886113166809082,
+      "metadata": {
+        "true_category": "science/technology",
+        "predicted_category": "health"
+      }
+    },
+    {
+      "item_id": "sib200_584",
+      "correct": false,
+      "score": 3.6503448486328125,
+      "prediction": 2,
+      "reference": 4,
+      "loglik_a": -18.518638610839844,
+      "loglik_b": -22.168983459472656,
+      "metadata": {
+        "true_category": "science/technology",
+        "predicted_category": "health"
+      }
+    },
+    {
+      "item_id": "sib200_1589",
+      "correct": false,
+      "score": 0.9109668731689453,
+      "prediction": 2,
+      "reference": 4,
+      "loglik_a": -18.729110717773438,
+      "loglik_b": -19.640077590942383,
+      "metadata": {
+        "true_category": "science/technology",
+        "predicted_category": "health"
+      }
+    },
+    {
+      "item_id": "sib200_1558",
+      "correct": false,
+      "score": 1.843247413635254,
+      "prediction": 2,
+      "reference": 4,
+      "loglik_a": -20.05607795715332,
+      "loglik_b": -21.899325370788574,
+      "metadata": {
+        "true_category": "science/technology",
+        "predicted_category": "health"
+      }
+    },
+    {
+      "item_id": "sib200_922",
+      "correct": false,
+      "score": 3.390625476837158,
+      "prediction": 2,
+      "reference": 4,
+      "loglik_a": -20.253347873687744,
+      "loglik_b": -23.643973350524902,
+      "metadata": {
+        "true_category": "science/technology",
+        "predicted_category": "health"
+      }
+    },
+    {
+      "item_id": "sib200_1981",
+      "correct": false,
+      "score": 3.5645761489868164,
+      "prediction": 2,
+      "reference": 4,
+      "loglik_a": -19.17658042907715,
+      "loglik_b": -22.741156578063965,
+      "metadata": {
+        "true_category": "science/technology",
+        "predicted_category": "health"
+      }
+    },
+    {
+      "item_id": "sib200_351",
+      "correct": false,
+      "score": 3.7062644958496094,
+      "prediction": 2,
+      "reference": 4,
+      "loglik_a": -20.11220932006836,
+      "loglik_b": -23.81847381591797,
+      "metadata": {
+        "true_category": "science/technology",
+        "predicted_category": "health"
+      }
+    },
+    {
+      "item_id": "sib200_1429",
+      "correct": false,
+      "score": 4.304288864135742,
+      "prediction": 2,
+      "reference": 4,
+      "loglik_a": -18.691510677337646,
+      "loglik_b": -22.99579954147339,
+      "metadata": {
+        "true_category": "science/technology",
+        "predicted_category": "health"
+      }
+    },
+    {
+      "item_id": "sib200_578",
+      "correct": false,
+      "score": 3.3021726608276367,
+      "prediction": 2,
+      "reference": 4,
+      "loglik_a": -19.098767280578613,
+      "loglik_b": -22.40093994140625,
+      "metadata": {
+        "true_category": "science/technology",
+        "predicted_category": "health"
+      }
+    },
+    {
+      "item_id": "sib200_905",
+      "correct": false,
+      "score": 2.010692596435547,
+      "prediction": 2,
+      "reference": 4,
+      "loglik_a": -20.327762603759766,
+      "loglik_b": -22.338455200195312,
+      "metadata": {
+        "true_category": "science/technology",
+        "predicted_category": "health"
+      }
+    },
+    {
+      "item_id": "sib200_264",
+      "correct": false,
+      "score": 2.874174118041992,
+      "prediction": 2,
+      "reference": 4,
+      "loglik_a": -19.842575073242188,
+      "loglik_b": -22.71674919128418,
+      "metadata": {
+        "true_category": "science/technology",
+        "predicted_category": "health"
+      }
+    },
+    {
+      "item_id": "sib200_628",
+      "correct": false,
+      "score": 4.227333068847656,
+      "prediction": 2,
+      "reference": 4,
+      "loglik_a": -19.881317138671875,
+      "loglik_b": -24.10865020751953,
+      "metadata": {
+        "true_category": "science/technology",
+        "predicted_category": "health"
+      }
+    },
+    {
+      "item_id": "sib200_1366",
+      "correct": false,
+      "score": 2.943471908569336,
+      "prediction": 2,
+      "reference": 4,
+      "loglik_a": -19.99704933166504,
+      "loglik_b": -22.940521240234375,
+      "metadata": {
+        "true_category": "science/technology",
+        "predicted_category": "health"
+      }
+    },
+    {
+      "item_id": "sib200_779",
+      "correct": false,
+      "score": 2.8190956115722656,
+      "prediction": 2,
+      "reference": 4,
+      "loglik_a": -19.341068267822266,
+      "loglik_b": -22.16016387939453,
+      "metadata": {
+        "true_category": "science/technology",
+        "predicted_category": "health"
+      }
+    },
+    {
+      "item_id": "sib200_1874",
+      "correct": false,
+      "score": 1.7573490142822266,
+      "prediction": 2,
+      "reference": 6,
+      "loglik_a": -20.774170875549316,
+      "loglik_b": -22.531519889831543,
+      "metadata": {
+        "true_category": "travel",
+        "predicted_category": "health"
+      }
+    },
+    {
+      "item_id": "sib200_1734",
+      "correct": false,
+      "score": 2.0460028648376465,
+      "prediction": 2,
+      "reference": 6,
+      "loglik_a": -19.775397777557373,
+      "loglik_b": -21.82140064239502,
+      "metadata": {
+        "true_category": "travel",
+        "predicted_category": "health"
+      }
+    },
+    {
+      "item_id": "sib200_1840",
+      "correct": false,
+      "score": 0.42339611053466797,
+      "prediction": 2,
+      "reference": 6,
+      "loglik_a": -21.16019058227539,
+      "loglik_b": -21.58358669281006,
+      "metadata": {
+        "true_category": "travel",
+        "predicted_category": "health"
+      }
+    },
+    {
+      "item_id": "sib200_1919",
+      "correct": false,
+      "score": 3.541571617126465,
+      "prediction": 2,
+      "reference": 6,
+      "loglik_a": -18.615424156188965,
+      "loglik_b": -22.15699577331543,
+      "metadata": {
+        "true_category": "travel",
+        "predicted_category": "health"
+      }
+    },
+    {
+      "item_id": "sib200_828",
+      "correct": false,
+      "score": 1.9998321533203125,
+      "prediction": 2,
+      "reference": 6,
+      "loglik_a": -20.82217788696289,
+      "loglik_b": -22.822010040283203,
+      "metadata": {
+        "true_category": "travel",
+        "predicted_category": "health"
+      }
+    },
+    {
+      "item_id": "sib200_818",
+      "correct": false,
+      "score": 2.804718017578125,
+      "prediction": 2,
+      "reference": 6,
+      "loglik_a": -18.053691864013672,
+      "loglik_b": -20.858409881591797,
+      "metadata": {
+        "true_category": "travel",
+        "predicted_category": "health"
+      }
+    },
+    {
+      "item_id": "sib200_978",
+      "correct": false,
+      "score": 3.79180908203125,
+      "prediction": 2,
+      "reference": 6,
+      "loglik_a": -19.024282455444336,
+      "loglik_b": -22.816091537475586,
+      "metadata": {
+        "true_category": "travel",
+        "predicted_category": "health"
+      }
+    },
+    {
+      "item_id": "sib200_765",
+      "correct": false,
+      "score": 2.5399904251098633,
+      "prediction": 2,
+      "reference": 6,
+      "loglik_a": -20.096458435058594,
+      "loglik_b": -22.636448860168457,
+      "metadata": {
+        "true_category": "travel",
+        "predicted_category": "health"
+      }
+    },
+    {
+      "item_id": "sib200_1992",
+      "correct": false,
+      "score": 3.9363040924072266,
+      "prediction": 2,
+      "reference": 6,
+      "loglik_a": -18.640389442443848,
+      "loglik_b": -22.576693534851074,
+      "metadata": {
+        "true_category": "travel",
+        "predicted_category": "health"
+      }
+    },
+    {
+      "item_id": "sib200_823",
+      "correct": false,
+      "score": 2.7871170043945312,
+      "prediction": 2,
+      "reference": 6,
+      "loglik_a": -18.53654670715332,
+      "loglik_b": -21.32366371154785,
+      "metadata": {
+        "true_category": "travel",
+        "predicted_category": "health"
+      }
+    },
+    {
+      "item_id": "sib200_762",
+      "correct": false,
+      "score": 2.670713424682617,
+      "prediction": 2,
+      "reference": 6,
+      "loglik_a": -19.198978424072266,
+      "loglik_b": -21.869691848754883,
+      "metadata": {
+        "true_category": "travel",
+        "predicted_category": "health"
+      }
+    },
+    {
+      "item_id": "sib200_932",
+      "correct": false,
+      "score": 3.145073890686035,
+      "prediction": 2,
+      "reference": 6,
+      "loglik_a": -20.010075569152832,
+      "loglik_b": -23.155149459838867,
+      "metadata": {
+        "true_category": "travel",
+        "predicted_category": "health"
+      }
+    },
+    {
+      "item_id": "sib200_678",
+      "correct": false,
+      "score": 4.508087158203125,
+      "prediction": 2,
+      "reference": 6,
+      "loglik_a": -19.404288291931152,
+      "loglik_b": -23.912375450134277,
+      "metadata": {
+        "true_category": "travel",
+        "predicted_category": "health"
+      }
+    },
+    {
+      "item_id": "sib200_822",
+      "correct": false,
+      "score": 3.0895767211914062,
+      "prediction": 2,
+      "reference": 6,
+      "loglik_a": -19.13036870956421,
+      "loglik_b": -22.219945430755615,
+      "metadata": {
+        "true_category": "travel",
+        "predicted_category": "health"
+      }
+    },
+    {
+      "item_id": "sib200_1820",
+      "correct": false,
+      "score": 3.046097755432129,
+      "prediction": 2,
+      "reference": 6,
+      "loglik_a": -21.303438186645508,
+      "loglik_b": -24.349535942077637,
+      "metadata": {
+        "true_category": "travel",
+        "predicted_category": "health"
+      }
+    },
+    {
+      "item_id": "sib200_1947",
+      "correct": false,
+      "score": 1.456735610961914,
+      "prediction": 2,
+      "reference": 6,
+      "loglik_a": -19.216468811035156,
+      "loglik_b": -20.67320442199707,
+      "metadata": {
+        "true_category": "travel",
+        "predicted_category": "health"
+      }
+    },
+    {
+      "item_id": "sib200_1713",
+      "correct": false,
+      "score": 2.9278640747070312,
+      "prediction": 2,
+      "reference": 6,
+      "loglik_a": -19.376083374023438,
+      "loglik_b": -22.30394744873047,
+      "metadata": {
+        "true_category": "travel",
+        "predicted_category": "health"
+      }
+    },
+    {
+      "item_id": "sib200_731",
+      "correct": false,
+      "score": 3.0338134765625,
+      "prediction": 2,
+      "reference": 6,
+      "loglik_a": -19.77387237548828,
+      "loglik_b": -22.80768585205078,
+      "metadata": {
+        "true_category": "travel",
+        "predicted_category": "health"
+      }
+    },
+    {
+      "item_id": "sib200_1808",
+      "correct": false,
+      "score": 2.6831092834472656,
+      "prediction": 2,
+      "reference": 6,
+      "loglik_a": -18.63951873779297,
+      "loglik_b": -21.322628021240234,
+      "metadata": {
+        "true_category": "travel",
+        "predicted_category": "health"
+      }
+    },
+    {
+      "item_id": "sib200_1929",
+      "correct": false,
+      "score": 2.4067840576171875,
+      "prediction": 2,
+      "reference": 6,
+      "loglik_a": -20.193317413330078,
+      "loglik_b": -22.600101470947266,
+      "metadata": {
+        "true_category": "travel",
+        "predicted_category": "health"
+      }
+    },
+    {
+      "item_id": "sib200_131",
+      "correct": false,
+      "score": 2.879638671875,
+      "prediction": 2,
+      "reference": 6,
+      "loglik_a": -20.275023460388184,
+      "loglik_b": -23.154662132263184,
+      "metadata": {
+        "true_category": "travel",
+        "predicted_category": "health"
+      }
+    },
+    {
+      "item_id": "sib200_814",
+      "correct": false,
+      "score": 2.1066884994506836,
+      "prediction": 2,
+      "reference": 6,
+      "loglik_a": -20.606456756591797,
+      "loglik_b": -22.71314525604248,
+      "metadata": {
+        "true_category": "travel",
+        "predicted_category": "health"
+      }
+    },
+    {
+      "item_id": "sib200_1799",
+      "correct": false,
+      "score": 1.8349571228027344,
+      "prediction": 2,
+      "reference": 6,
+      "loglik_a": -20.511878967285156,
+      "loglik_b": -22.34683609008789,
+      "metadata": {
+        "true_category": "travel",
+        "predicted_category": "health"
+      }
+    },
+    {
+      "item_id": "sib200_1715",
+      "correct": false,
+      "score": 1.9971599578857422,
+      "prediction": 2,
+      "reference": 6,
+      "loglik_a": -21.041610717773438,
+      "loglik_b": -23.03877067565918,
+      "metadata": {
+        "true_category": "travel",
+        "predicted_category": "health"
+      }
+    },
+    {
+      "item_id": "sib200_1801",
+      "correct": false,
+      "score": 4.225519180297852,
+      "prediction": 2,
+      "reference": 6,
+      "loglik_a": -20.46027374267578,
+      "loglik_b": -24.685792922973633,
+      "metadata": {
+        "true_category": "travel",
+        "predicted_category": "health"
+      }
+    },
+    {
+      "item_id": "sib200_957",
+      "correct": false,
+      "score": 3.5661587715148926,
+      "prediction": 2,
+      "reference": 6,
+      "loglik_a": -19.9672269821167,
+      "loglik_b": -23.533385753631592,
+      "metadata": {
+        "true_category": "travel",
+        "predicted_category": "health"
+      }
+    },
+    {
+      "item_id": "sib200_953",
+      "correct": false,
+      "score": 1.729445457458496,
+      "prediction": 2,
+      "reference": 6,
+      "loglik_a": -20.09331226348877,
+      "loglik_b": -21.822757720947266,
+      "metadata": {
+        "true_category": "travel",
+        "predicted_category": "health"
+      }
+    },
+    {
+      "item_id": "sib200_1334",
+      "correct": false,
+      "score": 2.249103546142578,
+      "prediction": 2,
+      "reference": 6,
+      "loglik_a": -19.453682899475098,
+      "loglik_b": -21.702786445617676,
+      "metadata": {
+        "true_category": "travel",
+        "predicted_category": "health"
+      }
+    },
+    {
+      "item_id": "sib200_931",
+      "correct": false,
+      "score": 2.296314239501953,
+      "prediction": 2,
+      "reference": 6,
+      "loglik_a": -20.09122085571289,
+      "loglik_b": -22.387535095214844,
+      "metadata": {
+        "true_category": "travel",
+        "predicted_category": "health"
+      }
+    },
+    {
+      "item_id": "sib200_855",
+      "correct": false,
+      "score": 1.039438247680664,
+      "prediction": 2,
+      "reference": 6,
+      "loglik_a": -21.150400161743164,
+      "loglik_b": -22.189838409423828,
+      "metadata": {
+        "true_category": "travel",
+        "predicted_category": "health"
+      }
+    },
+    {
+      "item_id": "sib200_1607",
+      "correct": false,
+      "score": 3.885723114013672,
+      "prediction": 2,
+      "reference": 6,
+      "loglik_a": -19.518481254577637,
+      "loglik_b": -23.40420436859131,
+      "metadata": {
+        "true_category": "travel",
+        "predicted_category": "health"
+      }
+    },
+    {
+      "item_id": "sib200_2004",
+      "correct": false,
+      "score": 3.1109771728515625,
+      "prediction": 2,
+      "reference": 6,
+      "loglik_a": -20.034432411193848,
+      "loglik_b": -23.14540958404541,
+      "metadata": {
+        "true_category": "travel",
+        "predicted_category": "health"
+      }
+    },
+    {
+      "item_id": "sib200_677",
+      "correct": false,
+      "score": 0.9217185974121094,
+      "prediction": 2,
+      "reference": 6,
+      "loglik_a": -21.042771339416504,
+      "loglik_b": -21.964489936828613,
+      "metadata": {
+        "true_category": "travel",
+        "predicted_category": "health"
+      }
+    },
+    {
+      "item_id": "sib200_1932",
+      "correct": false,
+      "score": 2.9625024795532227,
+      "prediction": 2,
+      "reference": 6,
+      "loglik_a": -19.135013580322266,
+      "loglik_b": -22.09751605987549,
+      "metadata": {
+        "true_category": "travel",
+        "predicted_category": "health"
+      }
+    },
+    {
+      "item_id": "sib200_846",
+      "correct": false,
+      "score": 1.8900833129882812,
+      "prediction": 2,
+      "reference": 6,
+      "loglik_a": -23.292320251464844,
+      "loglik_b": -25.182403564453125,
+      "metadata": {
+        "true_category": "travel",
+        "predicted_category": "health"
+      }
+    },
+    {
+      "item_id": "sib200_960",
+      "correct": false,
+      "score": 4.047822952270508,
+      "prediction": 2,
+      "reference": 6,
+      "loglik_a": -18.77655792236328,
+      "loglik_b": -22.82438087463379,
+      "metadata": {
+        "true_category": "travel",
+        "predicted_category": "health"
+      }
+    },
+    {
+      "item_id": "sib200_662",
+      "correct": false,
+      "score": 2.6025390625,
+      "prediction": 2,
+      "reference": 6,
+      "loglik_a": -19.59691619873047,
+      "loglik_b": -22.19945526123047,
+      "metadata": {
+        "true_category": "travel",
+        "predicted_category": "health"
+      }
+    },
+    {
+      "item_id": "sib200_942",
+      "correct": false,
+      "score": 1.6176223754882812,
+      "prediction": 2,
+      "reference": 6,
+      "loglik_a": -21.200931549072266,
+      "loglik_b": -22.818553924560547,
+      "metadata": {
+        "true_category": "travel",
+        "predicted_category": "health"
+      }
+    },
+    {
+      "item_id": "sib200_1894",
+      "correct": false,
+      "score": 4.186151504516602,
+      "prediction": 2,
+      "reference": 6,
+      "loglik_a": -19.02275848388672,
+      "loglik_b": -23.20890998840332,
+      "metadata": {
+        "true_category": "travel",
+        "predicted_category": "health"
+      }
+    },
+    {
+      "item_id": "sib200_956",
+      "correct": false,
+      "score": 4.655447006225586,
+      "prediction": 2,
+      "reference": 6,
+      "loglik_a": -18.15642738342285,
+      "loglik_b": -22.811874389648438,
+      "metadata": {
+        "true_category": "travel",
+        "predicted_category": "health"
+      }
+    },
+    {
+      "item_id": "sib200_1172",
+      "correct": false,
+      "score": 4.773246765136719,
+      "prediction": 2,
+      "reference": 3,
+      "loglik_a": -18.908384323120117,
+      "loglik_b": -23.681631088256836,
+      "metadata": {
+        "true_category": "politics",
+        "predicted_category": "health"
+      }
+    },
+    {
+      "item_id": "sib200_433",
+      "correct": false,
+      "score": 2.7257919311523438,
+      "prediction": 2,
+      "reference": 3,
+      "loglik_a": -18.85076332092285,
+      "loglik_b": -21.576555252075195,
+      "metadata": {
+        "true_category": "politics",
+        "predicted_category": "health"
+      }
+    },
+    {
+      "item_id": "sib200_1162",
+      "correct": false,
+      "score": 2.6334571838378906,
+      "prediction": 2,
+      "reference": 3,
+      "loglik_a": -20.727413177490234,
+      "loglik_b": -23.360870361328125,
+      "metadata": {
+        "true_category": "politics",
+        "predicted_category": "health"
+      }
+    },
+    {
+      "item_id": "sib200_1320",
+      "correct": false,
+      "score": 4.173946380615234,
+      "prediction": 2,
+      "reference": 3,
+      "loglik_a": -19.059913635253906,
+      "loglik_b": -23.23386001586914,
+      "metadata": {
+        "true_category": "politics",
+        "predicted_category": "health"
+      }
+    },
+    {
+      "item_id": "sib200_181",
+      "correct": false,
+      "score": 2.5960283279418945,
+      "prediction": 2,
+      "reference": 3,
+      "loglik_a": -19.345792770385742,
+      "loglik_b": -21.941821098327637,
+      "metadata": {
+        "true_category": "politics",
+        "predicted_category": "health"
+      }
+    },
+    {
+      "item_id": "sib200_963",
+      "correct": false,
+      "score": 2.833843231201172,
+      "prediction": 2,
+      "reference": 3,
+      "loglik_a": -20.081525802612305,
+      "loglik_b": -22.915369033813477,
+      "metadata": {
+        "true_category": "politics",
+        "predicted_category": "health"
+      }
+    },
+    {
+      "item_id": "sib200_1068",
+      "correct": false,
+      "score": 3.520379066467285,
+      "prediction": 2,
+      "reference": 3,
+      "loglik_a": -19.984179496765137,
+      "loglik_b": -23.504558563232422,
+      "metadata": {
+        "true_category": "politics",
+        "predicted_category": "health"
+      }
+    },
+    {
+      "item_id": "sib200_284",
+      "correct": false,
+      "score": 2.006723403930664,
+      "prediction": 2,
+      "reference": 3,
+      "loglik_a": -19.33002471923828,
+      "loglik_b": -21.336748123168945,
+      "metadata": {
+        "true_category": "politics",
+        "predicted_category": "health"
+      }
+    },
+    {
+      "item_id": "sib200_1868",
+      "correct": false,
+      "score": 3.929295539855957,
+      "prediction": 2,
+      "reference": 3,
+      "loglik_a": -19.119647979736328,
+      "loglik_b": -23.048943519592285,
+      "metadata": {
+        "true_category": "politics",
+        "predicted_category": "health"
+      }
+    },
+    {
+      "item_id": "sib200_1015",
+      "correct": false,
+      "score": 0.5143461227416992,
+      "prediction": 2,
+      "reference": 3,
+      "loglik_a": -20.804551124572754,
+      "loglik_b": -21.318897247314453,
+      "metadata": {
+        "true_category": "politics",
+        "predicted_category": "health"
+      }
+    },
+    {
+      "item_id": "sib200_1023",
+      "correct": false,
+      "score": 4.327495574951172,
+      "prediction": 2,
+      "reference": 3,
+      "loglik_a": -18.920955657958984,
+      "loglik_b": -23.248451232910156,
+      "metadata": {
+        "true_category": "politics",
+        "predicted_category": "health"
+      }
+    },
+    {
+      "item_id": "sib200_1545",
+      "correct": false,
+      "score": 2.73126220703125,
+      "prediction": 2,
+      "reference": 3,
+      "loglik_a": -18.556575775146484,
+      "loglik_b": -21.287837982177734,
+      "metadata": {
+        "true_category": "politics",
+        "predicted_category": "health"
+      }
+    },
+    {
+      "item_id": "sib200_300",
+      "correct": false,
+      "score": 3.6467742919921875,
+      "prediction": 2,
+      "reference": 3,
+      "loglik_a": -19.14420509338379,
+      "loglik_b": -22.790979385375977,
+      "metadata": {
+        "true_category": "politics",
+        "predicted_category": "health"
+      }
+    },
+    {
+      "item_id": "sib200_1565",
+      "correct": false,
+      "score": 2.333993911743164,
+      "prediction": 2,
+      "reference": 3,
+      "loglik_a": -19.916513442993164,
+      "loglik_b": -22.250507354736328,
+      "metadata": {
+        "true_category": "politics",
+        "predicted_category": "health"
+      }
+    },
+    {
+      "item_id": "sib200_8",
+      "correct": false,
+      "score": 3.433948516845703,
+      "prediction": 2,
+      "reference": 3,
+      "loglik_a": -18.781490325927734,
+      "loglik_b": -22.215438842773438,
+      "metadata": {
+        "true_category": "politics",
+        "predicted_category": "health"
+      }
+    },
+    {
+      "item_id": "sib200_489",
+      "correct": false,
+      "score": 3.1920766830444336,
+      "prediction": 2,
+      "reference": 3,
+      "loglik_a": -20.423315048217773,
+      "loglik_b": -23.615391731262207,
+      "metadata": {
+        "true_category": "politics",
+        "predicted_category": "health"
+      }
+    },
+    {
+      "item_id": "sib200_1543",
+      "correct": false,
+      "score": 0.14575481414794922,
+      "prediction": 2,
+      "reference": 3,
+      "loglik_a": -18.754034996032715,
+      "loglik_b": -18.899789810180664,
+      "metadata": {
+        "true_category": "politics",
+        "predicted_category": "health"
+      }
+    },
+    {
+      "item_id": "sib200_1296",
+      "correct": false,
+      "score": 1.675302505493164,
+      "prediction": 2,
+      "reference": 3,
+      "loglik_a": -20.472105026245117,
+      "loglik_b": -22.14740753173828,
+      "metadata": {
+        "true_category": "politics",
+        "predicted_category": "health"
+      }
+    },
+    {
+      "item_id": "sib200_1289",
+      "correct": true,
+      "score": 0.7223596572875977,
+      "prediction": 3,
+      "reference": 3,
+      "loglik_a": -20.810616970062256,
+      "loglik_b": -21.532976627349854,
+      "metadata": {
+        "true_category": "politics",
+        "predicted_category": "politics"
+      }
+    },
+    {
+      "item_id": "sib200_1413",
+      "correct": false,
+      "score": 2.5832366943359375,
+      "prediction": 2,
+      "reference": 3,
+      "loglik_a": -19.463826179504395,
+      "loglik_b": -22.047062873840332,
+      "metadata": {
+        "true_category": "politics",
+        "predicted_category": "health"
+      }
+    },
+    {
+      "item_id": "sib200_1161",
+      "correct": false,
+      "score": 2.8009586334228516,
+      "prediction": 2,
+      "reference": 3,
+      "loglik_a": -19.88188362121582,
+      "loglik_b": -22.682842254638672,
+      "metadata": {
+        "true_category": "politics",
+        "predicted_category": "health"
+      }
+    },
+    {
+      "item_id": "sib200_1067",
+      "correct": false,
+      "score": 1.8266448974609375,
+      "prediction": 2,
+      "reference": 3,
+      "loglik_a": -20.390408515930176,
+      "loglik_b": -22.217053413391113,
+      "metadata": {
+        "true_category": "politics",
+        "predicted_category": "health"
+      }
+    },
+    {
+      "item_id": "sib200_1440",
+      "correct": false,
+      "score": 2.801036834716797,
+      "prediction": 2,
+      "reference": 3,
+      "loglik_a": -20.246740341186523,
+      "loglik_b": -23.04777717590332,
+      "metadata": {
+        "true_category": "politics",
+        "predicted_category": "health"
+      }
+    },
+    {
+      "item_id": "sib200_1937",
+      "correct": false,
+      "score": 2.775667190551758,
+      "prediction": 2,
+      "reference": 3,
+      "loglik_a": -20.18927001953125,
+      "loglik_b": -22.964937210083008,
+      "metadata": {
+        "true_category": "politics",
+        "predicted_category": "health"
+      }
+    },
+    {
+      "item_id": "sib200_168",
+      "correct": false,
+      "score": 3.2173213958740234,
+      "prediction": 2,
+      "reference": 3,
+      "loglik_a": -18.936969757080078,
+      "loglik_b": -22.1542911529541,
+      "metadata": {
+        "true_category": "politics",
+        "predicted_category": "health"
+      }
+    },
+    {
+      "item_id": "sib200_1055",
+      "correct": false,
+      "score": 2.8069610595703125,
+      "prediction": 2,
+      "reference": 3,
+      "loglik_a": -19.246013641357422,
+      "loglik_b": -22.052974700927734,
+      "metadata": {
+        "true_category": "politics",
+        "predicted_category": "health"
+      }
+    },
+    {
+      "item_id": "sib200_1319",
+      "correct": false,
+      "score": 2.3255138397216797,
+      "prediction": 2,
+      "reference": 3,
+      "loglik_a": -20.48492431640625,
+      "loglik_b": -22.81043815612793,
+      "metadata": {
+        "true_category": "politics",
+        "predicted_category": "health"
+      }
+    },
+    {
+      "item_id": "sib200_92",
+      "correct": false,
+      "score": 2.533036231994629,
+      "prediction": 2,
+      "reference": 3,
+      "loglik_a": -20.951388359069824,
+      "loglik_b": -23.484424591064453,
+      "metadata": {
+        "true_category": "politics",
+        "predicted_category": "health"
+      }
+    },
+    {
+      "item_id": "sib200_1189",
+      "correct": false,
+      "score": 3.822450637817383,
+      "prediction": 2,
+      "reference": 3,
+      "loglik_a": -19.281455993652344,
+      "loglik_b": -23.103906631469727,
+      "metadata": {
+        "true_category": "politics",
+        "predicted_category": "health"
+      }
+    },
+    {
+      "item_id": "sib200_1295",
+      "correct": false,
+      "score": 4.098520278930664,
+      "prediction": 2,
+      "reference": 3,
+      "loglik_a": -18.165334701538086,
+      "loglik_b": -22.26385498046875,
+      "metadata": {
+        "true_category": "politics",
+        "predicted_category": "health"
+      }
+    },
+    {
+      "item_id": "sib200_1323",
+      "correct": false,
+      "score": 5.38901424407959,
+      "prediction": 2,
+      "reference": 5,
+      "loglik_a": -17.46196937561035,
+      "loglik_b": -22.85098361968994,
+      "metadata": {
+        "true_category": "sports",
+        "predicted_category": "health"
+      }
+    },
+    {
+      "item_id": "sib200_308",
+      "correct": false,
+      "score": 2.5560474395751953,
+      "prediction": 2,
+      "reference": 5,
+      "loglik_a": -19.351250648498535,
+      "loglik_b": -21.90729808807373,
+      "metadata": {
+        "true_category": "sports",
+        "predicted_category": "health"
+      }
+    },
+    {
+      "item_id": "sib200_215",
+      "correct": true,
+      "score": 2.824228286743164,
+      "prediction": 5,
+      "reference": 5,
+      "loglik_a": -15.862545013427734,
+      "loglik_b": -18.6867733001709,
+      "metadata": {
+        "true_category": "sports",
+        "predicted_category": "sports"
+      }
+    },
+    {
+      "item_id": "sib200_1748",
+      "correct": false,
+      "score": 4.480149269104004,
+      "prediction": 2,
+      "reference": 5,
+      "loglik_a": -19.153204441070557,
+      "loglik_b": -23.63335371017456,
+      "metadata": {
+        "true_category": "sports",
+        "predicted_category": "health"
+      }
+    },
+    {
+      "item_id": "sib200_6",
+      "correct": false,
+      "score": 2.8935890197753906,
+      "prediction": 2,
+      "reference": 5,
+      "loglik_a": -19.94082260131836,
+      "loglik_b": -22.83441162109375,
+      "metadata": {
+        "true_category": "sports",
+        "predicted_category": "health"
+      }
+    },
+    {
+      "item_id": "sib200_552",
+      "correct": true,
+      "score": 7.119034767150879,
+      "prediction": 5,
+      "reference": 5,
+      "loglik_a": -11.63062334060669,
+      "loglik_b": -18.74965810775757,
+      "metadata": {
+        "true_category": "sports",
+        "predicted_category": "sports"
+      }
+    },
+    {
+      "item_id": "sib200_159",
+      "correct": false,
+      "score": 3.253744125366211,
+      "prediction": 2,
+      "reference": 5,
+      "loglik_a": -19.888100147247314,
+      "loglik_b": -23.141844272613525,
+      "metadata": {
+        "true_category": "sports",
+        "predicted_category": "health"
+      }
+    },
+    {
+      "item_id": "sib200_11",
+      "correct": false,
+      "score": 1.17864990234375,
+      "prediction": 2,
+      "reference": 5,
+      "loglik_a": -21.193025588989258,
+      "loglik_b": -22.371675491333008,
+      "metadata": {
+        "true_category": "sports",
+        "predicted_category": "health"
+      }
+    },
+    {
+      "item_id": "sib200_184",
+      "correct": false,
+      "score": 3.8508453369140625,
+      "prediction": 2,
+      "reference": 5,
+      "loglik_a": -19.215927124023438,
+      "loglik_b": -23.0667724609375,
+      "metadata": {
+        "true_category": "sports",
+        "predicted_category": "health"
+      }
+    },
+    {
+      "item_id": "sib200_1335",
+      "correct": false,
+      "score": 1.629608154296875,
+      "prediction": 2,
+      "reference": 5,
+      "loglik_a": -19.871091842651367,
+      "loglik_b": -21.500699996948242,
+      "metadata": {
+        "true_category": "sports",
+        "predicted_category": "health"
+      }
+    },
+    {
+      "item_id": "sib200_1317",
+      "correct": false,
+      "score": 3.9453887939453125,
+      "prediction": 2,
+      "reference": 5,
+      "loglik_a": -19.540796279907227,
+      "loglik_b": -23.48618507385254,
+      "metadata": {
+        "true_category": "sports",
+        "predicted_category": "health"
+      }
+    },
+    {
+      "item_id": "sib200_1200",
+      "correct": false,
+      "score": 3.449420928955078,
+      "prediction": 2,
+      "reference": 5,
+      "loglik_a": -19.6164493560791,
+      "loglik_b": -23.06587028503418,
+      "metadata": {
+        "true_category": "sports",
+        "predicted_category": "health"
+      }
+    },
+    {
+      "item_id": "sib200_1750",
+      "correct": false,
+      "score": 4.158771514892578,
+      "prediction": 2,
+      "reference": 5,
+      "loglik_a": -18.728515625,
+      "loglik_b": -22.887287139892578,
+      "metadata": {
+        "true_category": "sports",
+        "predicted_category": "health"
+      }
+    },
+    {
+      "item_id": "sib200_1149",
+      "correct": false,
+      "score": 1.4479279518127441,
+      "prediction": 2,
+      "reference": 5,
+      "loglik_a": -20.43443775177002,
+      "loglik_b": -21.882365703582764,
+      "metadata": {
+        "true_category": "sports",
+        "predicted_category": "health"
+      }
+    },
+    {
+      "item_id": "sib200_1199",
+      "correct": false,
+      "score": 3.1257710456848145,
+      "prediction": 2,
+      "reference": 5,
+      "loglik_a": -20.098870754241943,
+      "loglik_b": -23.224641799926758,
+      "metadata": {
+        "true_category": "sports",
+        "predicted_category": "health"
+      }
+    },
+    {
+      "item_id": "sib200_1177",
+      "correct": false,
+      "score": 3.604248046875,
+      "prediction": 2,
+      "reference": 5,
+      "loglik_a": -18.7955379486084,
+      "loglik_b": -22.3997859954834,
+      "metadata": {
+        "true_category": "sports",
+        "predicted_category": "health"
+      }
+    },
+    {
+      "item_id": "sib200_1853",
+      "correct": false,
+      "score": 0.9023857116699219,
+      "prediction": 2,
+      "reference": 5,
+      "loglik_a": -20.14425754547119,
+      "loglik_b": -21.046643257141113,
+      "metadata": {
+        "true_category": "sports",
+        "predicted_category": "health"
+      }
+    },
+    {
+      "item_id": "sib200_158",
+      "correct": false,
+      "score": 3.928685188293457,
+      "prediction": 2,
+      "reference": 5,
+      "loglik_a": -19.628687858581543,
+      "loglik_b": -23.557373046875,
+      "metadata": {
+        "true_category": "sports",
+        "predicted_category": "health"
+      }
+    },
+    {
+      "item_id": "sib200_809",
+      "correct": false,
+      "score": 3.629831314086914,
+      "prediction": 2,
+      "reference": 5,
+      "loglik_a": -19.856992721557617,
+      "loglik_b": -23.48682403564453,
+      "metadata": {
+        "true_category": "sports",
+        "predicted_category": "health"
+      }
+    },
+    {
+      "item_id": "sib200_1062",
+      "correct": false,
+      "score": 2.6793212890625,
+      "prediction": 2,
+      "reference": 5,
+      "loglik_a": -20.260108947753906,
+      "loglik_b": -22.939430236816406,
+      "metadata": {
+        "true_category": "sports",
+        "predicted_category": "health"
+      }
+    },
+    {
+      "item_id": "sib200_1417",
+      "correct": false,
+      "score": 2.732625961303711,
+      "prediction": 2,
+      "reference": 5,
+      "loglik_a": -19.122658729553223,
+      "loglik_b": -21.855284690856934,
+      "metadata": {
+        "true_category": "sports",
+        "predicted_category": "health"
+      }
+    },
+    {
+      "item_id": "sib200_78",
+      "correct": false,
+      "score": 3.399629592895508,
+      "prediction": 2,
+      "reference": 5,
+      "loglik_a": -19.66099262237549,
+      "loglik_b": -23.060622215270996,
+      "metadata": {
+        "true_category": "sports",
+        "predicted_category": "health"
+      }
+    },
+    {
+      "item_id": "sib200_1238",
+      "correct": false,
+      "score": 2.2574615478515625,
+      "prediction": 2,
+      "reference": 5,
+      "loglik_a": -20.5010929107666,
+      "loglik_b": -22.758554458618164,
+      "metadata": {
+        "true_category": "sports",
+        "predicted_category": "health"
+      }
+    },
+    {
+      "item_id": "sib200_551",
+      "correct": true,
+      "score": 3.8966522216796875,
+      "prediction": 5,
+      "reference": 5,
+      "loglik_a": -15.400046348571777,
+      "loglik_b": -19.296698570251465,
+      "metadata": {
+        "true_category": "sports",
+        "predicted_category": "sports"
+      }
+    },
+    {
+      "item_id": "sib200_1324",
+      "correct": false,
+      "score": 0.49713134765625,
+      "prediction": 3,
+      "reference": 5,
+      "loglik_a": -22.634105682373047,
+      "loglik_b": -23.131237030029297,
+      "metadata": {
+        "true_category": "sports",
+        "predicted_category": "politics"
+      }
+    },
+    {
+      "item_id": "sib200_1584",
+      "correct": true,
+      "score": 1.4697132110595703,
+      "prediction": 2,
+      "reference": 2,
+      "loglik_a": -20.815505981445312,
+      "loglik_b": -22.285219192504883,
+      "metadata": {
+        "true_category": "health",
+        "predicted_category": "health"
+      }
+    },
+    {
+      "item_id": "sib200_803",
+      "correct": true,
+      "score": 2.4901771545410156,
+      "prediction": 2,
+      "reference": 2,
+      "loglik_a": -19.288637161254883,
+      "loglik_b": -21.7788143157959,
+      "metadata": {
+        "true_category": "health",
+        "predicted_category": "health"
+      }
+    },
+    {
+      "item_id": "sib200_564",
+      "correct": true,
+      "score": 3.3527450561523438,
+      "prediction": 2,
+      "reference": 2,
+      "loglik_a": -20.552579879760742,
+      "loglik_b": -23.905324935913086,
+      "metadata": {
+        "true_category": "health",
+        "predicted_category": "health"
+      }
+    },
+    {
+      "item_id": "sib200_1482",
+      "correct": true,
+      "score": 1.7528038024902344,
+      "prediction": 2,
+      "reference": 2,
+      "loglik_a": -22.26905059814453,
+      "loglik_b": -24.021854400634766,
+      "metadata": {
+        "true_category": "health",
+        "predicted_category": "health"
+      }
+    },
+    {
+      "item_id": "sib200_1",
+      "correct": true,
+      "score": 3.043365478515625,
+      "prediction": 2,
+      "reference": 2,
+      "loglik_a": -19.06597137451172,
+      "loglik_b": -22.109336853027344,
+      "metadata": {
+        "true_category": "health",
+        "predicted_category": "health"
+      }
+    },
+    {
+      "item_id": "sib200_998",
+      "correct": true,
+      "score": 2.2726001739501953,
+      "prediction": 2,
+      "reference": 2,
+      "loglik_a": -20.394043922424316,
+      "loglik_b": -22.66664409637451,
+      "metadata": {
+        "true_category": "health",
+        "predicted_category": "health"
+      }
+    },
+    {
+      "item_id": "sib200_511",
+      "correct": true,
+      "score": 2.2433738708496094,
+      "prediction": 2,
+      "reference": 2,
+      "loglik_a": -19.984630584716797,
+      "loglik_b": -22.228004455566406,
+      "metadata": {
+        "true_category": "health",
+        "predicted_category": "health"
+      }
+    },
+    {
+      "item_id": "sib200_138",
+      "correct": true,
+      "score": 3.4240036010742188,
+      "prediction": 2,
+      "reference": 2,
+      "loglik_a": -19.866899490356445,
+      "loglik_b": -23.290903091430664,
+      "metadata": {
+        "true_category": "health",
+        "predicted_category": "health"
+      }
+    },
+    {
+      "item_id": "sib200_520",
+      "correct": true,
+      "score": 3.754852294921875,
+      "prediction": 2,
+      "reference": 2,
+      "loglik_a": -20.49428939819336,
+      "loglik_b": -24.249141693115234,
+      "metadata": {
+        "true_category": "health",
+        "predicted_category": "health"
+      }
+    },
+    {
+      "item_id": "sib200_1226",
+      "correct": true,
+      "score": 2.1254539489746094,
+      "prediction": 2,
+      "reference": 2,
+      "loglik_a": -21.262889862060547,
+      "loglik_b": -23.388343811035156,
+      "metadata": {
+        "true_category": "health",
+        "predicted_category": "health"
+      }
+    },
+    {
+      "item_id": "sib200_1526",
+      "correct": true,
+      "score": 2.546161651611328,
+      "prediction": 2,
+      "reference": 2,
+      "loglik_a": -18.671344757080078,
+      "loglik_b": -21.217506408691406,
+      "metadata": {
+        "true_category": "health",
+        "predicted_category": "health"
+      }
+    },
+    {
+      "item_id": "sib200_1153",
+      "correct": true,
+      "score": 1.8270206451416016,
+      "prediction": 2,
+      "reference": 2,
+      "loglik_a": -20.340889930725098,
+      "loglik_b": -22.1679105758667,
+      "metadata": {
+        "true_category": "health",
+        "predicted_category": "health"
+      }
+    },
+    {
+      "item_id": "sib200_1208",
+      "correct": true,
+      "score": 2.7206897735595703,
+      "prediction": 2,
+      "reference": 2,
+      "loglik_a": -19.23218584060669,
+      "loglik_b": -21.95287561416626,
+      "metadata": {
+        "true_category": "health",
+        "predicted_category": "health"
+      }
+    },
+    {
+      "item_id": "sib200_1204",
+      "correct": true,
+      "score": 3.7939395904541016,
+      "prediction": 2,
+      "reference": 2,
+      "loglik_a": -18.585988998413086,
+      "loglik_b": -22.379928588867188,
+      "metadata": {
+        "true_category": "health",
+        "predicted_category": "health"
+      }
+    },
+    {
+      "item_id": "sib200_1822",
+      "correct": true,
+      "score": 3.2458620071411133,
+      "prediction": 2,
+      "reference": 2,
+      "loglik_a": -20.299443244934082,
+      "loglik_b": -23.545305252075195,
+      "metadata": {
+        "true_category": "health",
+        "predicted_category": "health"
+      }
+    },
+    {
+      "item_id": "sib200_510",
+      "correct": true,
+      "score": 3.102933883666992,
+      "prediction": 2,
+      "reference": 2,
+      "loglik_a": -20.17951202392578,
+      "loglik_b": -23.282445907592773,
+      "metadata": {
+        "true_category": "health",
+        "predicted_category": "health"
+      }
+    },
+    {
+      "item_id": "sib200_1097",
+      "correct": true,
+      "score": 1.6557464599609375,
+      "prediction": 2,
+      "reference": 2,
+      "loglik_a": -21.26219940185547,
+      "loglik_b": -22.917945861816406,
+      "metadata": {
+        "true_category": "health",
+        "predicted_category": "health"
+      }
+    },
+    {
+      "item_id": "sib200_1129",
+      "correct": true,
+      "score": 2.358151435852051,
+      "prediction": 2,
+      "reference": 2,
+      "loglik_a": -20.18009853363037,
+      "loglik_b": -22.538249969482422,
+      "metadata": {
+        "true_category": "health",
+        "predicted_category": "health"
+      }
+    },
+    {
+      "item_id": "sib200_495",
+      "correct": true,
+      "score": 3.993375778198242,
+      "prediction": 2,
+      "reference": 2,
+      "loglik_a": -20.02097225189209,
+      "loglik_b": -24.014348030090332,
+      "metadata": {
+        "true_category": "health",
+        "predicted_category": "health"
+      }
+    },
+    {
+      "item_id": "sib200_1279",
+      "correct": true,
+      "score": 4.131100654602051,
+      "prediction": 2,
+      "reference": 2,
+      "loglik_a": -19.04860782623291,
+      "loglik_b": -23.17970848083496,
+      "metadata": {
+        "true_category": "health",
+        "predicted_category": "health"
+      }
+    },
+    {
+      "item_id": "sib200_997",
+      "correct": true,
+      "score": 1.3804569244384766,
+      "prediction": 2,
+      "reference": 2,
+      "loglik_a": -19.466794967651367,
+      "loglik_b": -20.847251892089844,
+      "metadata": {
+        "true_category": "health",
+        "predicted_category": "health"
+      }
+    },
+    {
+      "item_id": "sib200_1576",
+      "correct": true,
+      "score": 3.1344566345214844,
+      "prediction": 2,
+      "reference": 2,
+      "loglik_a": -20.292644023895264,
+      "loglik_b": -23.427100658416748,
+      "metadata": {
+        "true_category": "health",
+        "predicted_category": "health"
+      }
+    },
+    {
+      "item_id": "sib200_1187",
+      "correct": false,
+      "score": 4.710748672485352,
+      "prediction": 2,
+      "reference": 0,
+      "loglik_a": -18.458054542541504,
+      "loglik_b": -23.168803215026855,
+      "metadata": {
+        "true_category": "entertainment",
+        "predicted_category": "health"
+      }
+    },
+    {
+      "item_id": "sib200_1221",
+      "correct": false,
+      "score": 3.049650192260742,
+      "prediction": 2,
+      "reference": 0,
+      "loglik_a": -20.175116539001465,
+      "loglik_b": -23.224766731262207,
+      "metadata": {
+        "true_category": "entertainment",
+        "predicted_category": "health"
+      }
+    },
+    {
+      "item_id": "sib200_1791",
+      "correct": false,
+      "score": 2.640292167663574,
+      "prediction": 2,
+      "reference": 0,
+      "loglik_a": -21.547173500061035,
+      "loglik_b": -24.18746566772461,
+      "metadata": {
+        "true_category": "entertainment",
+        "predicted_category": "health"
+      }
+    },
+    {
+      "item_id": "sib200_777",
+      "correct": false,
+      "score": 2.7430973052978516,
+      "prediction": 2,
+      "reference": 0,
+      "loglik_a": -18.96957778930664,
+      "loglik_b": -21.712675094604492,
+      "metadata": {
+        "true_category": "entertainment",
+        "predicted_category": "health"
+      }
+    },
+    {
+      "item_id": "sib200_668",
+      "correct": false,
+      "score": 3.1622886657714844,
+      "prediction": 2,
+      "reference": 0,
+      "loglik_a": -19.690589904785156,
+      "loglik_b": -22.85287857055664,
+      "metadata": {
+        "true_category": "entertainment",
+        "predicted_category": "health"
+      }
+    },
+    {
+      "item_id": "sib200_38",
+      "correct": false,
+      "score": 2.0692977905273438,
+      "prediction": 2,
+      "reference": 0,
+      "loglik_a": -20.48419189453125,
+      "loglik_b": -22.553489685058594,
+      "metadata": {
+        "true_category": "entertainment",
+        "predicted_category": "health"
+      }
+    },
+    {
+      "item_id": "sib200_1058",
+      "correct": false,
+      "score": 3.6337852478027344,
+      "prediction": 2,
+      "reference": 0,
+      "loglik_a": -18.26637077331543,
+      "loglik_b": -21.900156021118164,
+      "metadata": {
+        "true_category": "entertainment",
+        "predicted_category": "health"
+      }
+    },
+    {
+      "item_id": "sib200_414",
+      "correct": false,
+      "score": 3.98321533203125,
+      "prediction": 2,
+      "reference": 0,
+      "loglik_a": -20.57633113861084,
+      "loglik_b": -24.55954647064209,
+      "metadata": {
+        "true_category": "entertainment",
+        "predicted_category": "health"
+      }
+    },
+    {
+      "item_id": "sib200_39",
+      "correct": false,
+      "score": 1.9488029479980469,
+      "prediction": 2,
+      "reference": 0,
+      "loglik_a": -20.557842254638672,
+      "loglik_b": -22.50664520263672,
+      "metadata": {
+        "true_category": "entertainment",
+        "predicted_category": "health"
+      }
+    },
+    {
+      "item_id": "sib200_480",
+      "correct": false,
+      "score": 2.9302597045898438,
+      "prediction": 2,
+      "reference": 0,
+      "loglik_a": -19.163601875305176,
+      "loglik_b": -22.09386157989502,
+      "metadata": {
+        "true_category": "entertainment",
+        "predicted_category": "health"
+      }
+    },
+    {
+      "item_id": "sib200_1896",
+      "correct": false,
+      "score": 2.7458572387695312,
+      "prediction": 2,
+      "reference": 0,
+      "loglik_a": -20.49135971069336,
+      "loglik_b": -23.23721694946289,
+      "metadata": {
+        "true_category": "entertainment",
+        "predicted_category": "health"
+      }
+    },
+    {
+      "item_id": "sib200_1602",
+      "correct": false,
+      "score": 2.3541927337646484,
+      "prediction": 2,
+      "reference": 0,
+      "loglik_a": -20.254688262939453,
+      "loglik_b": -22.6088809967041,
+      "metadata": {
+        "true_category": "entertainment",
+        "predicted_category": "health"
+      }
+    },
+    {
+      "item_id": "sib200_1898",
+      "correct": false,
+      "score": 3.1731719970703125,
+      "prediction": 2,
+      "reference": 0,
+      "loglik_a": -19.838258743286133,
+      "loglik_b": -23.011430740356445,
+      "metadata": {
+        "true_category": "entertainment",
+        "predicted_category": "health"
+      }
+    },
+    {
+      "item_id": "sib200_1797",
+      "correct": false,
+      "score": 1.7821969985961914,
+      "prediction": 2,
+      "reference": 0,
+      "loglik_a": -20.284032821655273,
+      "loglik_b": -22.066229820251465,
+      "metadata": {
+        "true_category": "entertainment",
+        "predicted_category": "health"
+      }
+    },
+    {
+      "item_id": "sib200_344",
+      "correct": false,
+      "score": 2.2301387786865234,
+      "prediction": 2,
+      "reference": 0,
+      "loglik_a": -19.630803108215332,
+      "loglik_b": -21.860941886901855,
+      "metadata": {
+        "true_category": "entertainment",
+        "predicted_category": "health"
+      }
+    },
+    {
+      "item_id": "sib200_1209",
+      "correct": false,
+      "score": 3.8536758422851562,
+      "prediction": 2,
+      "reference": 0,
+      "loglik_a": -19.884254455566406,
+      "loglik_b": -23.737930297851562,
+      "metadata": {
+        "true_category": "entertainment",
+        "predicted_category": "health"
+      }
+    },
+    {
+      "item_id": "sib200_1235",
+      "correct": false,
+      "score": 4.825893402099609,
+      "prediction": 2,
+      "reference": 0,
+      "loglik_a": -17.971162796020508,
+      "loglik_b": -22.797056198120117,
+      "metadata": {
+        "true_category": "entertainment",
+        "predicted_category": "health"
+      }
+    },
+    {
+      "item_id": "sib200_309",
+      "correct": false,
+      "score": 3.6165618896484375,
+      "prediction": 2,
+      "reference": 0,
+      "loglik_a": -19.500619888305664,
+      "loglik_b": -23.1171817779541,
+      "metadata": {
+        "true_category": "entertainment",
+        "predicted_category": "health"
+      }
+    },
+    {
+      "item_id": "sib200_1020",
+      "correct": false,
+      "score": 2.581941604614258,
+      "prediction": 2,
+      "reference": 0,
+      "loglik_a": -20.14345359802246,
+      "loglik_b": -22.72539520263672,
+      "metadata": {
+        "true_category": "entertainment",
+        "predicted_category": "health"
+      }
+    },
+    {
+      "item_id": "sib200_1648",
+      "correct": false,
+      "score": 1.3384246826171875,
+      "prediction": 2,
+      "reference": 1,
+      "loglik_a": -20.636592864990234,
+      "loglik_b": -21.975017547607422,
+      "metadata": {
+        "true_category": "geography",
+        "predicted_category": "health"
+      }
+    },
+    {
+      "item_id": "sib200_1690",
+      "correct": false,
+      "score": 2.769280433654785,
+      "prediction": 2,
+      "reference": 1,
+      "loglik_a": -21.173142433166504,
+      "loglik_b": -23.94242286682129,
+      "metadata": {
+        "true_category": "geography",
+        "predicted_category": "health"
+      }
+    },
+    {
+      "item_id": "sib200_1903",
+      "correct": false,
+      "score": 3.887331962585449,
+      "prediction": 2,
+      "reference": 1,
+      "loglik_a": -20.186941146850586,
+      "loglik_b": -24.074273109436035,
+      "metadata": {
+        "true_category": "geography",
+        "predicted_category": "health"
+      }
+    },
+    {
+      "item_id": "sib200_891",
+      "correct": false,
+      "score": 3.2137489318847656,
+      "prediction": 2,
+      "reference": 1,
+      "loglik_a": -20.81713581085205,
+      "loglik_b": -24.030884742736816,
+      "metadata": {
+        "true_category": "geography",
+        "predicted_category": "health"
+      }
+    },
+    {
+      "item_id": "sib200_706",
+      "correct": false,
+      "score": 2.7168846130371094,
+      "prediction": 2,
+      "reference": 1,
+      "loglik_a": -20.171813011169434,
+      "loglik_b": -22.888697624206543,
+      "metadata": {
+        "true_category": "geography",
+        "predicted_category": "health"
+      }
+    },
+    {
+      "item_id": "sib200_117",
+      "correct": false,
+      "score": 3.1775293350219727,
+      "prediction": 2,
+      "reference": 1,
+      "loglik_a": -20.940189838409424,
+      "loglik_b": -24.117719173431396,
+      "metadata": {
+        "true_category": "geography",
+        "predicted_category": "health"
+      }
+    },
+    {
+      "item_id": "sib200_1459",
+      "correct": false,
+      "score": 3.08056640625,
+      "prediction": 2,
+      "reference": 1,
+      "loglik_a": -21.401095390319824,
+      "loglik_b": -24.481661796569824,
+      "metadata": {
+        "true_category": "geography",
+        "predicted_category": "health"
+      }
+    },
+    {
+      "item_id": "sib200_400",
+      "correct": false,
+      "score": 3.818359375,
+      "prediction": 2,
+      "reference": 1,
+      "loglik_a": -20.281461715698242,
+      "loglik_b": -24.099821090698242,
+      "metadata": {
+        "true_category": "geography",
+        "predicted_category": "health"
+      }
+    },
+    {
+      "item_id": "sib200_139",
+      "correct": false,
+      "score": 2.8747520446777344,
+      "prediction": 2,
+      "reference": 1,
+      "loglik_a": -19.25669002532959,
+      "loglik_b": -22.131442070007324,
+      "metadata": {
+        "true_category": "geography",
+        "predicted_category": "health"
+      }
+    },
+    {
+      "item_id": "sib200_429",
+      "correct": false,
+      "score": 3.416623592376709,
+      "prediction": 2,
+      "reference": 1,
+      "loglik_a": -19.028805255889893,
+      "loglik_b": -22.4454288482666,
+      "metadata": {
+        "true_category": "geography",
+        "predicted_category": "health"
+      }
+    },
+    {
+      "item_id": "sib200_1900",
+      "correct": false,
+      "score": 2.9820985794067383,
+      "prediction": 2,
+      "reference": 1,
+      "loglik_a": -19.098471641540527,
+      "loglik_b": -22.080570220947266,
+      "metadata": {
+        "true_category": "geography",
+        "predicted_category": "health"
+      }
+    },
+    {
+      "item_id": "sib200_1765",
+      "correct": false,
+      "score": 3.252923011779785,
+      "prediction": 2,
+      "reference": 1,
+      "loglik_a": -19.53321123123169,
+      "loglik_b": -22.786134243011475,
+      "metadata": {
+        "true_category": "geography",
+        "predicted_category": "health"
+      }
+    },
+    {
+      "item_id": "sib200_326",
+      "correct": false,
+      "score": 1.8566322326660156,
+      "prediction": 2,
+      "reference": 1,
+      "loglik_a": -20.805944442749023,
+      "loglik_b": -22.66257667541504,
+      "metadata": {
+        "true_category": "geography",
+        "predicted_category": "health"
+      }
+    },
+    {
+      "item_id": "sib200_1649",
+      "correct": false,
+      "score": 2.9999160766601562,
+      "prediction": 2,
+      "reference": 1,
+      "loglik_a": -20.96794891357422,
+      "loglik_b": -23.967864990234375,
+      "metadata": {
+        "true_category": "geography",
+        "predicted_category": "health"
+      }
+    },
+    {
+      "item_id": "sib200_1731",
+      "correct": false,
+      "score": 3.4195079803466797,
+      "prediction": 2,
+      "reference": 1,
+      "loglik_a": -19.340107917785645,
+      "loglik_b": -22.759615898132324,
+      "metadata": {
+        "true_category": "geography",
+        "predicted_category": "health"
+      }
+    },
+    {
+      "item_id": "sib200_289",
+      "correct": false,
+      "score": 3.2858848571777344,
+      "prediction": 2,
+      "reference": 1,
+      "loglik_a": -18.079978942871094,
+      "loglik_b": -21.365863800048828,
+      "metadata": {
+        "true_category": "geography",
+        "predicted_category": "health"
+      }
+    },
+    {
+      "item_id": "sib200_1457",
+      "correct": false,
+      "score": 2.8408069610595703,
+      "prediction": 2,
+      "reference": 1,
+      "loglik_a": -21.564489364624023,
+      "loglik_b": -24.405296325683594,
+      "metadata": {
+        "true_category": "geography",
+        "predicted_category": "health"
+      }
+    }
+  ]
+}

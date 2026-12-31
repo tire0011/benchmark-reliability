@@ -1,0 +1,2796 @@
+{
+  "model": "openeurollm/lli-0.4b-10p-hplt3-fao-30bt",
+  "task": "multiblimp",
+  "dtype": "bfloat16",
+  "device": "cuda",
+  "normalize_bytes": true,
+  "n_items": 232,
+  "accuracy": 99.13793103448276,
+  "elapsed_seconds": 43.092775106430054,
+  "predictions": [
+    {
+      "item_id": "multiblimp_0",
+      "correct": true,
+      "score": 0.07086154448647863,
+      "prediction": 1,
+      "reference": 1,
+      "loglik_a": -0.7053293573095444,
+      "loglik_b": -0.776190901796023,
+      "metadata": {
+        "phenomenon": "SV-P"
+      }
+    },
+    {
+      "item_id": "multiblimp_1",
+      "correct": true,
+      "score": 0.15273187843764702,
+      "prediction": 1,
+      "reference": 1,
+      "loglik_a": -0.793157135568014,
+      "loglik_b": -0.945889014005661,
+      "metadata": {
+        "phenomenon": "SV-P"
+      }
+    },
+    {
+      "item_id": "multiblimp_2",
+      "correct": true,
+      "score": 0.32940140442970467,
+      "prediction": 1,
+      "reference": 1,
+      "loglik_a": -0.7440465688705444,
+      "loglik_b": -1.073447973300249,
+      "metadata": {
+        "phenomenon": "SV-P"
+      }
+    },
+    {
+      "item_id": "multiblimp_3",
+      "correct": true,
+      "score": 0.19199742990381563,
+      "prediction": 1,
+      "reference": 1,
+      "loglik_a": -1.0180701227749096,
+      "loglik_b": -1.2100675526787252,
+      "metadata": {
+        "phenomenon": "SV-P"
+      }
+    },
+    {
+      "item_id": "multiblimp_4",
+      "correct": true,
+      "score": 0.12722503367941174,
+      "prediction": 1,
+      "reference": 1,
+      "loglik_a": -0.8871018091837565,
+      "loglik_b": -1.0143268428631682,
+      "metadata": {
+        "phenomenon": "SV-P"
+      }
+    },
+    {
+      "item_id": "multiblimp_5",
+      "correct": true,
+      "score": 0.12391579621716553,
+      "prediction": 1,
+      "reference": 1,
+      "loglik_a": -0.7579434812068939,
+      "loglik_b": -0.8818592774240595,
+      "metadata": {
+        "phenomenon": "SV-P"
+      }
+    },
+    {
+      "item_id": "multiblimp_6",
+      "correct": true,
+      "score": 0.1409139297495574,
+      "prediction": 1,
+      "reference": 1,
+      "loglik_a": -0.8698826317835335,
+      "loglik_b": -1.010796561533091,
+      "metadata": {
+        "phenomenon": "SV-P"
+      }
+    },
+    {
+      "item_id": "multiblimp_7",
+      "correct": true,
+      "score": 0.00902096724648882,
+      "prediction": 1,
+      "reference": 1,
+      "loglik_a": -0.7877105282198998,
+      "loglik_b": -0.7967314954663887,
+      "metadata": {
+        "phenomenon": "SV-P"
+      }
+    },
+    {
+      "item_id": "multiblimp_8",
+      "correct": true,
+      "score": 0.23130642469034424,
+      "prediction": 1,
+      "reference": 1,
+      "loglik_a": -0.9598183882863898,
+      "loglik_b": -1.191124812976734,
+      "metadata": {
+        "phenomenon": "SV-P"
+      }
+    },
+    {
+      "item_id": "multiblimp_9",
+      "correct": true,
+      "score": 0.08948229153951015,
+      "prediction": 1,
+      "reference": 1,
+      "loglik_a": -1.3169670899709065,
+      "loglik_b": -1.4064493815104167,
+      "metadata": {
+        "phenomenon": "SV-P"
+      }
+    },
+    {
+      "item_id": "multiblimp_10",
+      "correct": true,
+      "score": 0.7474487044594504,
+      "prediction": 1,
+      "reference": 1,
+      "loglik_a": -0.9758088371970437,
+      "loglik_b": -1.7232575416564941,
+      "metadata": {
+        "phenomenon": "SV-P"
+      }
+    },
+    {
+      "item_id": "multiblimp_11",
+      "correct": true,
+      "score": 0.08221448225593697,
+      "prediction": 1,
+      "reference": 1,
+      "loglik_a": -0.683968523880104,
+      "loglik_b": -0.766183006136041,
+      "metadata": {
+        "phenomenon": "SV-P"
+      }
+    },
+    {
+      "item_id": "multiblimp_12",
+      "correct": true,
+      "score": 0.08455154777500029,
+      "prediction": 1,
+      "reference": 1,
+      "loglik_a": -0.8365336269945711,
+      "loglik_b": -0.9210851747695714,
+      "metadata": {
+        "phenomenon": "SV-P"
+      }
+    },
+    {
+      "item_id": "multiblimp_13",
+      "correct": true,
+      "score": 0.12610650195698558,
+      "prediction": 1,
+      "reference": 1,
+      "loglik_a": -1.1511281629403431,
+      "loglik_b": -1.2772346648973287,
+      "metadata": {
+        "phenomenon": "SV-P"
+      }
+    },
+    {
+      "item_id": "multiblimp_14",
+      "correct": true,
+      "score": 0.13840091797253873,
+      "prediction": 1,
+      "reference": 1,
+      "loglik_a": -1.0022458113156831,
+      "loglik_b": -1.1406467292882219,
+      "metadata": {
+        "phenomenon": "SV-P"
+      }
+    },
+    {
+      "item_id": "multiblimp_15",
+      "correct": true,
+      "score": 0.09405359999513174,
+      "prediction": 1,
+      "reference": 1,
+      "loglik_a": -0.7097324420665873,
+      "loglik_b": -0.803786042061719,
+      "metadata": {
+        "phenomenon": "SV-#"
+      }
+    },
+    {
+      "item_id": "multiblimp_16",
+      "correct": true,
+      "score": 0.14618536873646848,
+      "prediction": 1,
+      "reference": 1,
+      "loglik_a": -1.3081867771763955,
+      "loglik_b": -1.454372145912864,
+      "metadata": {
+        "phenomenon": "SV-#"
+      }
+    },
+    {
+      "item_id": "multiblimp_17",
+      "correct": true,
+      "score": 0.10039250539696742,
+      "prediction": 1,
+      "reference": 1,
+      "loglik_a": -0.8944933207138724,
+      "loglik_b": -0.9948858261108399,
+      "metadata": {
+        "phenomenon": "SV-#"
+      }
+    },
+    {
+      "item_id": "multiblimp_18",
+      "correct": true,
+      "score": 0.09360530797172983,
+      "prediction": 1,
+      "reference": 1,
+      "loglik_a": -1.0018512781928568,
+      "loglik_b": -1.0954565861645866,
+      "metadata": {
+        "phenomenon": "SV-#"
+      }
+    },
+    {
+      "item_id": "multiblimp_19",
+      "correct": true,
+      "score": 0.10661823664729297,
+      "prediction": 1,
+      "reference": 1,
+      "loglik_a": -1.0711017088456587,
+      "loglik_b": -1.1777199454929517,
+      "metadata": {
+        "phenomenon": "SV-#"
+      }
+    },
+    {
+      "item_id": "multiblimp_20",
+      "correct": true,
+      "score": 0.0826991719584309,
+      "prediction": 1,
+      "reference": 1,
+      "loglik_a": -1.140326742203005,
+      "loglik_b": -1.223025914161436,
+      "metadata": {
+        "phenomenon": "SV-#"
+      }
+    },
+    {
+      "item_id": "multiblimp_21",
+      "correct": true,
+      "score": 0.05912111355708194,
+      "prediction": 1,
+      "reference": 1,
+      "loglik_a": -0.8444827593289889,
+      "loglik_b": -0.9036038728860708,
+      "metadata": {
+        "phenomenon": "SV-#"
+      }
+    },
+    {
+      "item_id": "multiblimp_22",
+      "correct": true,
+      "score": 0.10281431747205327,
+      "prediction": 1,
+      "reference": 1,
+      "loglik_a": -0.8183573159304532,
+      "loglik_b": -0.9211716334025065,
+      "metadata": {
+        "phenomenon": "SV-#"
+      }
+    },
+    {
+      "item_id": "multiblimp_23",
+      "correct": true,
+      "score": 0.08284049395287385,
+      "prediction": 1,
+      "reference": 1,
+      "loglik_a": -0.6883471655845642,
+      "loglik_b": -0.7711876595374381,
+      "metadata": {
+        "phenomenon": "SV-#"
+      }
+    },
+    {
+      "item_id": "multiblimp_24",
+      "correct": true,
+      "score": 0.10661111066215923,
+      "prediction": 1,
+      "reference": 1,
+      "loglik_a": -0.5486706777622825,
+      "loglik_b": -0.6552817884244417,
+      "metadata": {
+        "phenomenon": "SV-#"
+      }
+    },
+    {
+      "item_id": "multiblimp_25",
+      "correct": true,
+      "score": 0.1111782603793674,
+      "prediction": 1,
+      "reference": 1,
+      "loglik_a": -0.6446569442749024,
+      "loglik_b": -0.7558352046542698,
+      "metadata": {
+        "phenomenon": "SV-#"
+      }
+    },
+    {
+      "item_id": "multiblimp_26",
+      "correct": true,
+      "score": 0.08948868971604573,
+      "prediction": 1,
+      "reference": 1,
+      "loglik_a": -0.5085174487187312,
+      "loglik_b": -0.5980061384347769,
+      "metadata": {
+        "phenomenon": "SV-#"
+      }
+    },
+    {
+      "item_id": "multiblimp_27",
+      "correct": true,
+      "score": 0.03237674365172516,
+      "prediction": 1,
+      "reference": 1,
+      "loglik_a": -0.6401547257964676,
+      "loglik_b": -0.6725314694481928,
+      "metadata": {
+        "phenomenon": "SV-#"
+      }
+    },
+    {
+      "item_id": "multiblimp_28",
+      "correct": true,
+      "score": 0.383951886027467,
+      "prediction": 1,
+      "reference": 1,
+      "loglik_a": -0.8984233935674032,
+      "loglik_b": -1.2823752795948702,
+      "metadata": {
+        "phenomenon": "SV-#"
+      }
+    },
+    {
+      "item_id": "multiblimp_29",
+      "correct": true,
+      "score": 0.12703759968280792,
+      "prediction": 1,
+      "reference": 1,
+      "loglik_a": -0.9870138913393021,
+      "loglik_b": -1.11405149102211,
+      "metadata": {
+        "phenomenon": "SV-#"
+      }
+    },
+    {
+      "item_id": "multiblimp_30",
+      "correct": true,
+      "score": 0.04506075196849735,
+      "prediction": 1,
+      "reference": 1,
+      "loglik_a": -0.8085336493349623,
+      "loglik_b": -0.8535944013034596,
+      "metadata": {
+        "phenomenon": "SV-#"
+      }
+    },
+    {
+      "item_id": "multiblimp_31",
+      "correct": true,
+      "score": 0.11015870209896195,
+      "prediction": 1,
+      "reference": 1,
+      "loglik_a": -0.9484358628590902,
+      "loglik_b": -1.0585945649580522,
+      "metadata": {
+        "phenomenon": "SV-#"
+      }
+    },
+    {
+      "item_id": "multiblimp_32",
+      "correct": true,
+      "score": 0.05078619849574462,
+      "prediction": 1,
+      "reference": 1,
+      "loglik_a": -0.8365336269945711,
+      "loglik_b": -0.8873198254903157,
+      "metadata": {
+        "phenomenon": "SV-#"
+      }
+    },
+    {
+      "item_id": "multiblimp_33",
+      "correct": true,
+      "score": 0.17101735481317504,
+      "prediction": 1,
+      "reference": 1,
+      "loglik_a": -1.180065115292867,
+      "loglik_b": -1.351082470106042,
+      "metadata": {
+        "phenomenon": "SV-#"
+      }
+    },
+    {
+      "item_id": "multiblimp_34",
+      "correct": true,
+      "score": 0.05796064230240361,
+      "prediction": 1,
+      "reference": 1,
+      "loglik_a": -0.8241545935471852,
+      "loglik_b": -0.8821152358495888,
+      "metadata": {
+        "phenomenon": "SV-#"
+      }
+    },
+    {
+      "item_id": "multiblimp_35",
+      "correct": true,
+      "score": 0.191394379025414,
+      "prediction": 1,
+      "reference": 1,
+      "loglik_a": -1.208344504946754,
+      "loglik_b": -1.399738883972168,
+      "metadata": {
+        "phenomenon": "SV-#"
+      }
+    },
+    {
+      "item_id": "multiblimp_36",
+      "correct": true,
+      "score": 0.2046856108165923,
+      "prediction": 1,
+      "reference": 1,
+      "loglik_a": -0.6208501906622024,
+      "loglik_b": -0.8255358014787947,
+      "metadata": {
+        "phenomenon": "SV-#"
+      }
+    },
+    {
+      "item_id": "multiblimp_37",
+      "correct": true,
+      "score": 0.10332179378465733,
+      "prediction": 1,
+      "reference": 1,
+      "loglik_a": -0.4714276661743989,
+      "loglik_b": -0.5747494599590562,
+      "metadata": {
+        "phenomenon": "SV-#"
+      }
+    },
+    {
+      "item_id": "multiblimp_38",
+      "correct": true,
+      "score": 0.1628337069222463,
+      "prediction": 1,
+      "reference": 1,
+      "loglik_a": -1.0690561595715975,
+      "loglik_b": -1.2318898664938438,
+      "metadata": {
+        "phenomenon": "SV-#"
+      }
+    },
+    {
+      "item_id": "multiblimp_39",
+      "correct": true,
+      "score": 0.2147616446018219,
+      "prediction": 1,
+      "reference": 1,
+      "loglik_a": -1.2062984704971313,
+      "loglik_b": -1.4210601150989532,
+      "metadata": {
+        "phenomenon": "SV-#"
+      }
+    },
+    {
+      "item_id": "multiblimp_40",
+      "correct": true,
+      "score": 0.13330710664087408,
+      "prediction": 1,
+      "reference": 1,
+      "loglik_a": -0.847488140573307,
+      "loglik_b": -0.9807952472141811,
+      "metadata": {
+        "phenomenon": "SV-#"
+      }
+    },
+    {
+      "item_id": "multiblimp_41",
+      "correct": true,
+      "score": 0.034549007902339945,
+      "prediction": 1,
+      "reference": 1,
+      "loglik_a": -0.847488140573307,
+      "loglik_b": -0.882037148475647,
+      "metadata": {
+        "phenomenon": "SV-#"
+      }
+    },
+    {
+      "item_id": "multiblimp_42",
+      "correct": true,
+      "score": 0.040873162674181396,
+      "prediction": 1,
+      "reference": 1,
+      "loglik_a": -1.2062984704971313,
+      "loglik_b": -1.2471716331713127,
+      "metadata": {
+        "phenomenon": "SV-#"
+      }
+    },
+    {
+      "item_id": "multiblimp_43",
+      "correct": true,
+      "score": 0.08986776279582365,
+      "prediction": 1,
+      "reference": 1,
+      "loglik_a": -0.9113829184551628,
+      "loglik_b": -1.0012506812509865,
+      "metadata": {
+        "phenomenon": "SV-P"
+      }
+    },
+    {
+      "item_id": "multiblimp_44",
+      "correct": true,
+      "score": 0.07927549755909902,
+      "prediction": 1,
+      "reference": 1,
+      "loglik_a": -1.0022458113156831,
+      "loglik_b": -1.0815213088747822,
+      "metadata": {
+        "phenomenon": "SV-P"
+      }
+    },
+    {
+      "item_id": "multiblimp_45",
+      "correct": true,
+      "score": 0.0609002475555126,
+      "prediction": 1,
+      "reference": 1,
+      "loglik_a": -0.8131938278675079,
+      "loglik_b": -0.8740940754230205,
+      "metadata": {
+        "phenomenon": "SV-#"
+      }
+    },
+    {
+      "item_id": "multiblimp_46",
+      "correct": true,
+      "score": 0.13331594320443962,
+      "prediction": 1,
+      "reference": 1,
+      "loglik_a": -0.4925094985961914,
+      "loglik_b": -0.625825441800631,
+      "metadata": {
+        "phenomenon": "SV-#"
+      }
+    },
+    {
+      "item_id": "multiblimp_47",
+      "correct": true,
+      "score": 0.18258922042385217,
+      "prediction": 1,
+      "reference": 1,
+      "loglik_a": -1.1430644219921482,
+      "loglik_b": -1.3256536424160004,
+      "metadata": {
+        "phenomenon": "SV-#"
+      }
+    },
+    {
+      "item_id": "multiblimp_48",
+      "correct": true,
+      "score": 0.07470458607340968,
+      "prediction": 1,
+      "reference": 1,
+      "loglik_a": -1.0087140216383823,
+      "loglik_b": -1.083418607711792,
+      "metadata": {
+        "phenomenon": "SV-#"
+      }
+    },
+    {
+      "item_id": "multiblimp_49",
+      "correct": true,
+      "score": 0.12353332171886433,
+      "prediction": 1,
+      "reference": 1,
+      "loglik_a": -0.545398507799421,
+      "loglik_b": -0.6689318295182853,
+      "metadata": {
+        "phenomenon": "SV-#"
+      }
+    },
+    {
+      "item_id": "multiblimp_50",
+      "correct": true,
+      "score": 0.17160443803097336,
+      "prediction": 1,
+      "reference": 1,
+      "loglik_a": -0.7398148343918172,
+      "loglik_b": -0.9114192724227905,
+      "metadata": {
+        "phenomenon": "SV-#"
+      }
+    },
+    {
+      "item_id": "multiblimp_51",
+      "correct": true,
+      "score": 0.12476054359884814,
+      "prediction": 1,
+      "reference": 1,
+      "loglik_a": -1.3091249465942383,
+      "loglik_b": -1.4338854901930864,
+      "metadata": {
+        "phenomenon": "SV-#"
+      }
+    },
+    {
+      "item_id": "multiblimp_52",
+      "correct": true,
+      "score": 0.026527419636591665,
+      "prediction": 1,
+      "reference": 1,
+      "loglik_a": -1.0934455476958176,
+      "loglik_b": -1.1199729673324093,
+      "metadata": {
+        "phenomenon": "SV-#"
+      }
+    },
+    {
+      "item_id": "multiblimp_53",
+      "correct": true,
+      "score": 0.05007285880564449,
+      "prediction": 1,
+      "reference": 1,
+      "loglik_a": -0.605548586164202,
+      "loglik_b": -0.6556214449698465,
+      "metadata": {
+        "phenomenon": "SV-#"
+      }
+    },
+    {
+      "item_id": "multiblimp_54",
+      "correct": true,
+      "score": 0.10892231422558163,
+      "prediction": 1,
+      "reference": 1,
+      "loglik_a": -0.674644947052002,
+      "loglik_b": -0.7835672612775836,
+      "metadata": {
+        "phenomenon": "SV-#"
+      }
+    },
+    {
+      "item_id": "multiblimp_55",
+      "correct": true,
+      "score": 0.08652172164012306,
+      "prediction": 1,
+      "reference": 1,
+      "loglik_a": -1.5483991449529475,
+      "loglik_b": -1.6349208665930706,
+      "metadata": {
+        "phenomenon": "SV-#"
+      }
+    },
+    {
+      "item_id": "multiblimp_56",
+      "correct": true,
+      "score": 0.30251544973124633,
+      "prediction": 1,
+      "reference": 1,
+      "loglik_a": -0.9537960290908813,
+      "loglik_b": -1.2563114788221277,
+      "metadata": {
+        "phenomenon": "SV-#"
+      }
+    },
+    {
+      "item_id": "multiblimp_57",
+      "correct": true,
+      "score": 0.11344623316038766,
+      "prediction": 1,
+      "reference": 1,
+      "loglik_a": -0.4834575365824872,
+      "loglik_b": -0.5969037697428748,
+      "metadata": {
+        "phenomenon": "SV-#"
+      }
+    },
+    {
+      "item_id": "multiblimp_58",
+      "correct": true,
+      "score": 0.16025702225959915,
+      "prediction": 1,
+      "reference": 1,
+      "loglik_a": -0.9011460542678833,
+      "loglik_b": -1.0614030765274824,
+      "metadata": {
+        "phenomenon": "SV-P"
+      }
+    },
+    {
+      "item_id": "multiblimp_59",
+      "correct": true,
+      "score": 0.3593439036822347,
+      "prediction": 1,
+      "reference": 1,
+      "loglik_a": -0.8544303122020903,
+      "loglik_b": -1.213774215884325,
+      "metadata": {
+        "phenomenon": "SV-P"
+      }
+    },
+    {
+      "item_id": "multiblimp_60",
+      "correct": true,
+      "score": 0.17618360994004156,
+      "prediction": 1,
+      "reference": 1,
+      "loglik_a": -0.7465846375985579,
+      "loglik_b": -0.9227682475385994,
+      "metadata": {
+        "phenomenon": "SV-P"
+      }
+    },
+    {
+      "item_id": "multiblimp_61",
+      "correct": true,
+      "score": 0.09997510035452473,
+      "prediction": 1,
+      "reference": 1,
+      "loglik_a": -0.617904316295277,
+      "loglik_b": -0.7178794166498017,
+      "metadata": {
+        "phenomenon": "SV-P"
+      }
+    },
+    {
+      "item_id": "multiblimp_62",
+      "correct": true,
+      "score": 0.19135615451538812,
+      "prediction": 1,
+      "reference": 1,
+      "loglik_a": -0.9061602503061295,
+      "loglik_b": -1.0975164048215176,
+      "metadata": {
+        "phenomenon": "SV-P"
+      }
+    },
+    {
+      "item_id": "multiblimp_63",
+      "correct": true,
+      "score": 0.12676920439010353,
+      "prediction": 1,
+      "reference": 1,
+      "loglik_a": -0.9184648598710151,
+      "loglik_b": -1.0452340642611186,
+      "metadata": {
+        "phenomenon": "SV-P"
+      }
+    },
+    {
+      "item_id": "multiblimp_64",
+      "correct": true,
+      "score": 0.22250211312904117,
+      "prediction": 1,
+      "reference": 1,
+      "loglik_a": -0.4281491552080427,
+      "loglik_b": -0.6506512683370839,
+      "metadata": {
+        "phenomenon": "SV-P"
+      }
+    },
+    {
+      "item_id": "multiblimp_65",
+      "correct": true,
+      "score": 0.1833943867924237,
+      "prediction": 1,
+      "reference": 1,
+      "loglik_a": -0.6740967620502819,
+      "loglik_b": -0.8574911488427056,
+      "metadata": {
+        "phenomenon": "SV-P"
+      }
+    },
+    {
+      "item_id": "multiblimp_66",
+      "correct": true,
+      "score": 0.0549674856251684,
+      "prediction": 1,
+      "reference": 1,
+      "loglik_a": -0.8521676063537598,
+      "loglik_b": -0.9071350919789282,
+      "metadata": {
+        "phenomenon": "SV-P"
+      }
+    },
+    {
+      "item_id": "multiblimp_67",
+      "correct": true,
+      "score": 0.05334676180737796,
+      "prediction": 1,
+      "reference": 1,
+      "loglik_a": -0.5806468579827285,
+      "loglik_b": -0.6339936197901065,
+      "metadata": {
+        "phenomenon": "SV-P"
+      }
+    },
+    {
+      "item_id": "multiblimp_68",
+      "correct": true,
+      "score": 0.40881303699076676,
+      "prediction": 1,
+      "reference": 1,
+      "loglik_a": -1.4200905118669782,
+      "loglik_b": -1.828903548857745,
+      "metadata": {
+        "phenomenon": "SV-P"
+      }
+    },
+    {
+      "item_id": "multiblimp_69",
+      "correct": true,
+      "score": 0.39859634520036913,
+      "prediction": 1,
+      "reference": 1,
+      "loglik_a": -1.1999667623768682,
+      "loglik_b": -1.5985631075772373,
+      "metadata": {
+        "phenomenon": "SV-P"
+      }
+    },
+    {
+      "item_id": "multiblimp_70",
+      "correct": true,
+      "score": 0.18925973929856954,
+      "prediction": 1,
+      "reference": 1,
+      "loglik_a": -0.4832295775413513,
+      "loglik_b": -0.6724893168399209,
+      "metadata": {
+        "phenomenon": "SV-P"
+      }
+    },
+    {
+      "item_id": "multiblimp_71",
+      "correct": true,
+      "score": 0.27563355950748214,
+      "prediction": 1,
+      "reference": 1,
+      "loglik_a": -1.0216913223266602,
+      "loglik_b": -1.2973248818341423,
+      "metadata": {
+        "phenomenon": "SV-P"
+      }
+    },
+    {
+      "item_id": "multiblimp_72",
+      "correct": true,
+      "score": 0.2727446810404457,
+      "prediction": 1,
+      "reference": 1,
+      "loglik_a": -2.7241240882873536,
+      "loglik_b": -2.9968687693277993,
+      "metadata": {
+        "phenomenon": "SV-P"
+      }
+    },
+    {
+      "item_id": "multiblimp_73",
+      "correct": true,
+      "score": 0.16127580912275752,
+      "prediction": 1,
+      "reference": 1,
+      "loglik_a": -0.4532818906009197,
+      "loglik_b": -0.6145576997236772,
+      "metadata": {
+        "phenomenon": "SV-P"
+      }
+    },
+    {
+      "item_id": "multiblimp_74",
+      "correct": true,
+      "score": 0.07216212796037758,
+      "prediction": 1,
+      "reference": 1,
+      "loglik_a": -0.4112974098750523,
+      "loglik_b": -0.4834595378354299,
+      "metadata": {
+        "phenomenon": "SV-P"
+      }
+    },
+    {
+      "item_id": "multiblimp_75",
+      "correct": true,
+      "score": 0.24071878535046887,
+      "prediction": 1,
+      "reference": 1,
+      "loglik_a": -0.7440111311999235,
+      "loglik_b": -0.9847299165503923,
+      "metadata": {
+        "phenomenon": "SV-P"
+      }
+    },
+    {
+      "item_id": "multiblimp_76",
+      "correct": true,
+      "score": 0.17578278978665662,
+      "prediction": 1,
+      "reference": 1,
+      "loglik_a": -1.0719527105490367,
+      "loglik_b": -1.2477355003356934,
+      "metadata": {
+        "phenomenon": "SV-P"
+      }
+    },
+    {
+      "item_id": "multiblimp_77",
+      "correct": true,
+      "score": 0.18162665806763567,
+      "prediction": 1,
+      "reference": 1,
+      "loglik_a": -0.6393393675486246,
+      "loglik_b": -0.8209660256162603,
+      "metadata": {
+        "phenomenon": "SV-P"
+      }
+    },
+    {
+      "item_id": "multiblimp_78",
+      "correct": true,
+      "score": 0.17727791046609687,
+      "prediction": 1,
+      "reference": 1,
+      "loglik_a": -0.9696251275588055,
+      "loglik_b": -1.1469030380249023,
+      "metadata": {
+        "phenomenon": "SV-P"
+      }
+    },
+    {
+      "item_id": "multiblimp_79",
+      "correct": true,
+      "score": 0.2535858042379191,
+      "prediction": 1,
+      "reference": 1,
+      "loglik_a": -0.8164668710608232,
+      "loglik_b": -1.0700526752987423,
+      "metadata": {
+        "phenomenon": "SV-P"
+      }
+    },
+    {
+      "item_id": "multiblimp_80",
+      "correct": true,
+      "score": 0.2761290633160135,
+      "prediction": 1,
+      "reference": 1,
+      "loglik_a": -0.9918769753497579,
+      "loglik_b": -1.2680060386657714,
+      "metadata": {
+        "phenomenon": "SV-P"
+      }
+    },
+    {
+      "item_id": "multiblimp_81",
+      "correct": true,
+      "score": 0.23307782142393063,
+      "prediction": 1,
+      "reference": 1,
+      "loglik_a": -1.5508606818414503,
+      "loglik_b": -1.783938503265381,
+      "metadata": {
+        "phenomenon": "SV-P"
+      }
+    },
+    {
+      "item_id": "multiblimp_82",
+      "correct": true,
+      "score": 0.3128799449565799,
+      "prediction": 1,
+      "reference": 1,
+      "loglik_a": -0.5139286518096924,
+      "loglik_b": -0.8268085967662723,
+      "metadata": {
+        "phenomenon": "SV-P"
+      }
+    },
+    {
+      "item_id": "multiblimp_83",
+      "correct": true,
+      "score": 0.24562634662012384,
+      "prediction": 1,
+      "reference": 1,
+      "loglik_a": -1.0809705522325304,
+      "loglik_b": -1.3265968988526542,
+      "metadata": {
+        "phenomenon": "SV-P"
+      }
+    },
+    {
+      "item_id": "multiblimp_84",
+      "correct": true,
+      "score": 0.7936899871616572,
+      "prediction": 1,
+      "reference": 1,
+      "loglik_a": -1.8063860280173165,
+      "loglik_b": -2.6000760151789737,
+      "metadata": {
+        "phenomenon": "SV-P"
+      }
+    },
+    {
+      "item_id": "multiblimp_85",
+      "correct": true,
+      "score": 0.16662938685356815,
+      "prediction": 1,
+      "reference": 1,
+      "loglik_a": -0.3324877687647373,
+      "loglik_b": -0.49911715561830544,
+      "metadata": {
+        "phenomenon": "SV-P"
+      }
+    },
+    {
+      "item_id": "multiblimp_86",
+      "correct": true,
+      "score": 0.14114095225478662,
+      "prediction": 1,
+      "reference": 1,
+      "loglik_a": -0.8428152257745917,
+      "loglik_b": -0.9839561780293783,
+      "metadata": {
+        "phenomenon": "SV-P"
+      }
+    },
+    {
+      "item_id": "multiblimp_87",
+      "correct": true,
+      "score": 0.18251720376857206,
+      "prediction": 1,
+      "reference": 1,
+      "loglik_a": -1.0063668109000998,
+      "loglik_b": -1.1888840146686719,
+      "metadata": {
+        "phenomenon": "SV-P"
+      }
+    },
+    {
+      "item_id": "multiblimp_88",
+      "correct": true,
+      "score": 0.21406717558164856,
+      "prediction": 1,
+      "reference": 1,
+      "loglik_a": -1.844462201401994,
+      "loglik_b": -2.0585293769836426,
+      "metadata": {
+        "phenomenon": "SV-P"
+      }
+    },
+    {
+      "item_id": "multiblimp_89",
+      "correct": true,
+      "score": 0.2238948883548859,
+      "prediction": 1,
+      "reference": 1,
+      "loglik_a": -0.9122371673583984,
+      "loglik_b": -1.1361320557132844,
+      "metadata": {
+        "phenomenon": "SV-P"
+      }
+    },
+    {
+      "item_id": "multiblimp_90",
+      "correct": true,
+      "score": 0.17317948800737848,
+      "prediction": 1,
+      "reference": 1,
+      "loglik_a": -0.9192465952972868,
+      "loglik_b": -1.0924260833046653,
+      "metadata": {
+        "phenomenon": "SV-P"
+      }
+    },
+    {
+      "item_id": "multiblimp_91",
+      "correct": true,
+      "score": 0.30322749066626886,
+      "prediction": 1,
+      "reference": 1,
+      "loglik_a": -1.2161471923192342,
+      "loglik_b": -1.519374682985503,
+      "metadata": {
+        "phenomenon": "SV-P"
+      }
+    },
+    {
+      "item_id": "multiblimp_92",
+      "correct": true,
+      "score": 0.1300076344643275,
+      "prediction": 1,
+      "reference": 1,
+      "loglik_a": -1.0366871988072115,
+      "loglik_b": -1.166694833271539,
+      "metadata": {
+        "phenomenon": "SV-P"
+      }
+    },
+    {
+      "item_id": "multiblimp_93",
+      "correct": true,
+      "score": 0.1783640725272042,
+      "prediction": 1,
+      "reference": 1,
+      "loglik_a": -1.283644199371338,
+      "loglik_b": -1.462008271898542,
+      "metadata": {
+        "phenomenon": "SV-P"
+      }
+    },
+    {
+      "item_id": "multiblimp_94",
+      "correct": true,
+      "score": 0.33573319835047566,
+      "prediction": 1,
+      "reference": 1,
+      "loglik_a": -1.1050634999429025,
+      "loglik_b": -1.4407966982933782,
+      "metadata": {
+        "phenomenon": "SV-P"
+      }
+    },
+    {
+      "item_id": "multiblimp_95",
+      "correct": true,
+      "score": 0.2716782055649103,
+      "prediction": 1,
+      "reference": 1,
+      "loglik_a": -0.5418310679641425,
+      "loglik_b": -0.8135092735290528,
+      "metadata": {
+        "phenomenon": "SV-P"
+      }
+    },
+    {
+      "item_id": "multiblimp_96",
+      "correct": true,
+      "score": 0.2432803102568084,
+      "prediction": 1,
+      "reference": 1,
+      "loglik_a": -1.034600994166206,
+      "loglik_b": -1.2778813044230144,
+      "metadata": {
+        "phenomenon": "SV-P"
+      }
+    },
+    {
+      "item_id": "multiblimp_97",
+      "correct": true,
+      "score": 0.18393289008641356,
+      "prediction": 1,
+      "reference": 1,
+      "loglik_a": -0.49045750539596766,
+      "loglik_b": -0.6743903954823812,
+      "metadata": {
+        "phenomenon": "SV-P"
+      }
+    },
+    {
+      "item_id": "multiblimp_98",
+      "correct": true,
+      "score": 0.12769129933770174,
+      "prediction": 1,
+      "reference": 1,
+      "loglik_a": -0.7091017359310818,
+      "loglik_b": -0.8367930352687836,
+      "metadata": {
+        "phenomenon": "SV-P"
+      }
+    },
+    {
+      "item_id": "multiblimp_99",
+      "correct": true,
+      "score": 0.22768806315016465,
+      "prediction": 1,
+      "reference": 1,
+      "loglik_a": -0.9000919769550192,
+      "loglik_b": -1.1277800401051838,
+      "metadata": {
+        "phenomenon": "SV-P"
+      }
+    },
+    {
+      "item_id": "multiblimp_100",
+      "correct": true,
+      "score": 0.17064598033614198,
+      "prediction": 1,
+      "reference": 1,
+      "loglik_a": -0.817706952492396,
+      "loglik_b": -0.988352932828538,
+      "metadata": {
+        "phenomenon": "SV-P"
+      }
+    },
+    {
+      "item_id": "multiblimp_101",
+      "correct": true,
+      "score": 0.18743223989540736,
+      "prediction": 1,
+      "reference": 1,
+      "loglik_a": -0.8542123207679162,
+      "loglik_b": -1.0416445606633236,
+      "metadata": {
+        "phenomenon": "SV-P"
+      }
+    },
+    {
+      "item_id": "multiblimp_102",
+      "correct": true,
+      "score": 0.31320925681821765,
+      "prediction": 1,
+      "reference": 1,
+      "loglik_a": -1.0885317094864384,
+      "loglik_b": -1.401740966304656,
+      "metadata": {
+        "phenomenon": "SV-P"
+      }
+    },
+    {
+      "item_id": "multiblimp_103",
+      "correct": true,
+      "score": 0.34186730446753577,
+      "prediction": 1,
+      "reference": 1,
+      "loglik_a": -1.1763924251903186,
+      "loglik_b": -1.5182597296578544,
+      "metadata": {
+        "phenomenon": "SV-P"
+      }
+    },
+    {
+      "item_id": "multiblimp_104",
+      "correct": true,
+      "score": 0.4466411085223835,
+      "prediction": 1,
+      "reference": 1,
+      "loglik_a": -0.5083269352136657,
+      "loglik_b": -0.9549680437360492,
+      "metadata": {
+        "phenomenon": "SV-P"
+      }
+    },
+    {
+      "item_id": "multiblimp_105",
+      "correct": true,
+      "score": 0.2885609264521637,
+      "prediction": 1,
+      "reference": 1,
+      "loglik_a": -0.9902411505233409,
+      "loglik_b": -1.2788020769755046,
+      "metadata": {
+        "phenomenon": "SV-P"
+      }
+    },
+    {
+      "item_id": "multiblimp_106",
+      "correct": true,
+      "score": 0.03008618497937976,
+      "prediction": 1,
+      "reference": 1,
+      "loglik_a": -0.9023435299213116,
+      "loglik_b": -0.9324297149006914,
+      "metadata": {
+        "phenomenon": "SV-P"
+      }
+    },
+    {
+      "item_id": "multiblimp_107",
+      "correct": true,
+      "score": 0.2584358030207017,
+      "prediction": 1,
+      "reference": 1,
+      "loglik_a": -0.3610631507985732,
+      "loglik_b": -0.6194989538192749,
+      "metadata": {
+        "phenomenon": "SV-P"
+      }
+    },
+    {
+      "item_id": "multiblimp_108",
+      "correct": true,
+      "score": 0.07610838816716115,
+      "prediction": 1,
+      "reference": 1,
+      "loglik_a": -1.5428020770733173,
+      "loglik_b": -1.6189104652404784,
+      "metadata": {
+        "phenomenon": "SV-P"
+      }
+    },
+    {
+      "item_id": "multiblimp_109",
+      "correct": true,
+      "score": 0.232694630982899,
+      "prediction": 1,
+      "reference": 1,
+      "loglik_a": -0.7912205317441154,
+      "loglik_b": -1.0239151627270144,
+      "metadata": {
+        "phenomenon": "SV-P"
+      }
+    },
+    {
+      "item_id": "multiblimp_110",
+      "correct": true,
+      "score": 0.11491862210360437,
+      "prediction": 1,
+      "reference": 1,
+      "loglik_a": -0.9209111603823575,
+      "loglik_b": -1.035829782485962,
+      "metadata": {
+        "phenomenon": "SV-P"
+      }
+    },
+    {
+      "item_id": "multiblimp_111",
+      "correct": true,
+      "score": 0.2843112841896389,
+      "prediction": 1,
+      "reference": 1,
+      "loglik_a": -0.8432118892669678,
+      "loglik_b": -1.1275231734566067,
+      "metadata": {
+        "phenomenon": "SV-P"
+      }
+    },
+    {
+      "item_id": "multiblimp_112",
+      "correct": true,
+      "score": 0.21060432906766768,
+      "prediction": 1,
+      "reference": 1,
+      "loglik_a": -0.49348882459244636,
+      "loglik_b": -0.704093153660114,
+      "metadata": {
+        "phenomenon": "SV-P"
+      }
+    },
+    {
+      "item_id": "multiblimp_113",
+      "correct": false,
+      "score": -0.00618392579695759,
+      "prediction": 0,
+      "reference": 1,
+      "loglik_a": -1.452533483505249,
+      "loglik_b": -1.4463495577082914,
+      "metadata": {
+        "phenomenon": "SV-P"
+      }
+    },
+    {
+      "item_id": "multiblimp_114",
+      "correct": true,
+      "score": 0.18366817433231186,
+      "prediction": 1,
+      "reference": 1,
+      "loglik_a": -1.0229805836806427,
+      "loglik_b": -1.2066487580129546,
+      "metadata": {
+        "phenomenon": "SV-P"
+      }
+    },
+    {
+      "item_id": "multiblimp_115",
+      "correct": true,
+      "score": 0.1821360908272911,
+      "prediction": 1,
+      "reference": 1,
+      "loglik_a": -0.6285647523814234,
+      "loglik_b": -0.8107008432087145,
+      "metadata": {
+        "phenomenon": "SV-P"
+      }
+    },
+    {
+      "item_id": "multiblimp_116",
+      "correct": true,
+      "score": 0.20863758867437188,
+      "prediction": 1,
+      "reference": 1,
+      "loglik_a": -0.6798455715179443,
+      "loglik_b": -0.8884831601923162,
+      "metadata": {
+        "phenomenon": "SV-P"
+      }
+    },
+    {
+      "item_id": "multiblimp_117",
+      "correct": true,
+      "score": 0.15437988333585784,
+      "prediction": 1,
+      "reference": 1,
+      "loglik_a": -1.0161572665703007,
+      "loglik_b": -1.1705371499061585,
+      "metadata": {
+        "phenomenon": "SV-P"
+      }
+    },
+    {
+      "item_id": "multiblimp_118",
+      "correct": true,
+      "score": 0.11682808175378911,
+      "prediction": 1,
+      "reference": 1,
+      "loglik_a": -0.7587673759460449,
+      "loglik_b": -0.875595457699834,
+      "metadata": {
+        "phenomenon": "SV-P"
+      }
+    },
+    {
+      "item_id": "multiblimp_119",
+      "correct": true,
+      "score": 0.43848060458314175,
+      "prediction": 1,
+      "reference": 1,
+      "loglik_a": -0.6903762069402957,
+      "loglik_b": -1.1288568115234374,
+      "metadata": {
+        "phenomenon": "SV-P"
+      }
+    },
+    {
+      "item_id": "multiblimp_120",
+      "correct": true,
+      "score": 0.23627241224777407,
+      "prediction": 1,
+      "reference": 1,
+      "loglik_a": -0.5966195943878918,
+      "loglik_b": -0.8328920066356659,
+      "metadata": {
+        "phenomenon": "SV-P"
+      }
+    },
+    {
+      "item_id": "multiblimp_121",
+      "correct": true,
+      "score": 0.08095324537434934,
+      "prediction": 1,
+      "reference": 1,
+      "loglik_a": -0.9563615462359261,
+      "loglik_b": -1.0373147916102754,
+      "metadata": {
+        "phenomenon": "SV-P"
+      }
+    },
+    {
+      "item_id": "multiblimp_122",
+      "correct": true,
+      "score": 0.23182931852707245,
+      "prediction": 1,
+      "reference": 1,
+      "loglik_a": -0.7295751130139386,
+      "loglik_b": -0.9614044315410111,
+      "metadata": {
+        "phenomenon": "SV-P"
+      }
+    },
+    {
+      "item_id": "multiblimp_123",
+      "correct": true,
+      "score": 0.10879142670377817,
+      "prediction": 1,
+      "reference": 1,
+      "loglik_a": -1.3322974059541346,
+      "loglik_b": -1.4410888326579128,
+      "metadata": {
+        "phenomenon": "SV-P"
+      }
+    },
+    {
+      "item_id": "multiblimp_124",
+      "correct": true,
+      "score": 0.2759548272147323,
+      "prediction": 1,
+      "reference": 1,
+      "loglik_a": -1.1293444488987778,
+      "loglik_b": -1.4052992761135101,
+      "metadata": {
+        "phenomenon": "SV-P"
+      }
+    },
+    {
+      "item_id": "multiblimp_125",
+      "correct": true,
+      "score": 0.23716110308162286,
+      "prediction": 1,
+      "reference": 1,
+      "loglik_a": -0.6400611920790239,
+      "loglik_b": -0.8772222951606468,
+      "metadata": {
+        "phenomenon": "SV-P"
+      }
+    },
+    {
+      "item_id": "multiblimp_126",
+      "correct": true,
+      "score": 0.19398413225382316,
+      "prediction": 1,
+      "reference": 1,
+      "loglik_a": -0.8145104272024972,
+      "loglik_b": -1.0084945594563204,
+      "metadata": {
+        "phenomenon": "SV-P"
+      }
+    },
+    {
+      "item_id": "multiblimp_127",
+      "correct": true,
+      "score": 0.16602942707774393,
+      "prediction": 1,
+      "reference": 1,
+      "loglik_a": -0.9758457037118765,
+      "loglik_b": -1.1418751307896204,
+      "metadata": {
+        "phenomenon": "SV-P"
+      }
+    },
+    {
+      "item_id": "multiblimp_128",
+      "correct": true,
+      "score": 0.3373528842453485,
+      "prediction": 1,
+      "reference": 1,
+      "loglik_a": -0.8950080549394762,
+      "loglik_b": -1.2323609391848247,
+      "metadata": {
+        "phenomenon": "SV-P"
+      }
+    },
+    {
+      "item_id": "multiblimp_129",
+      "correct": true,
+      "score": 0.1818335484904292,
+      "prediction": 1,
+      "reference": 1,
+      "loglik_a": -0.578544774612823,
+      "loglik_b": -0.7603783231032523,
+      "metadata": {
+        "phenomenon": "SV-P"
+      }
+    },
+    {
+      "item_id": "multiblimp_130",
+      "correct": true,
+      "score": 0.16203635866923993,
+      "prediction": 1,
+      "reference": 1,
+      "loglik_a": -0.6358636220296224,
+      "loglik_b": -0.7978999806988624,
+      "metadata": {
+        "phenomenon": "SV-P"
+      }
+    },
+    {
+      "item_id": "multiblimp_131",
+      "correct": true,
+      "score": 0.24954304986811704,
+      "prediction": 1,
+      "reference": 1,
+      "loglik_a": -0.4586120545864105,
+      "loglik_b": -0.7081551044545276,
+      "metadata": {
+        "phenomenon": "SV-P"
+      }
+    },
+    {
+      "item_id": "multiblimp_132",
+      "correct": true,
+      "score": 0.14875180016101253,
+      "prediction": 1,
+      "reference": 1,
+      "loglik_a": -0.9888655971473371,
+      "loglik_b": -1.1376173973083497,
+      "metadata": {
+        "phenomenon": "SV-P"
+      }
+    },
+    {
+      "item_id": "multiblimp_133",
+      "correct": true,
+      "score": 0.21358138210368605,
+      "prediction": 1,
+      "reference": 1,
+      "loglik_a": -0.5816845309059575,
+      "loglik_b": -0.7952659130096436,
+      "metadata": {
+        "phenomenon": "SV-P"
+      }
+    },
+    {
+      "item_id": "multiblimp_134",
+      "correct": true,
+      "score": 0.27411672515098484,
+      "prediction": 1,
+      "reference": 1,
+      "loglik_a": -1.4275533146328396,
+      "loglik_b": -1.7016700397838245,
+      "metadata": {
+        "phenomenon": "SV-P"
+      }
+    },
+    {
+      "item_id": "multiblimp_135",
+      "correct": true,
+      "score": 0.269269091643512,
+      "prediction": 1,
+      "reference": 1,
+      "loglik_a": -0.678434911763893,
+      "loglik_b": -0.947704003407405,
+      "metadata": {
+        "phenomenon": "SV-P"
+      }
+    },
+    {
+      "item_id": "multiblimp_136",
+      "correct": true,
+      "score": 0.09693344011750027,
+      "prediction": 1,
+      "reference": 1,
+      "loglik_a": -0.8426642386944263,
+      "loglik_b": -0.9395976788119266,
+      "metadata": {
+        "phenomenon": "SV-P"
+      }
+    },
+    {
+      "item_id": "multiblimp_137",
+      "correct": true,
+      "score": 0.2862913957008948,
+      "prediction": 1,
+      "reference": 1,
+      "loglik_a": -0.8687144994735718,
+      "loglik_b": -1.1550058951744666,
+      "metadata": {
+        "phenomenon": "SV-P"
+      }
+    },
+    {
+      "item_id": "multiblimp_138",
+      "correct": true,
+      "score": 0.17047097262214217,
+      "prediction": 1,
+      "reference": 1,
+      "loglik_a": -0.8503127939560834,
+      "loglik_b": -1.0207837665782256,
+      "metadata": {
+        "phenomenon": "SV-P"
+      }
+    },
+    {
+      "item_id": "multiblimp_139",
+      "correct": true,
+      "score": 0.3156630936123076,
+      "prediction": 1,
+      "reference": 1,
+      "loglik_a": -0.7783780495325724,
+      "loglik_b": -1.09404114314488,
+      "metadata": {
+        "phenomenon": "SV-P"
+      }
+    },
+    {
+      "item_id": "multiblimp_140",
+      "correct": true,
+      "score": 0.2310956601173647,
+      "prediction": 1,
+      "reference": 1,
+      "loglik_a": -0.5608172416687012,
+      "loglik_b": -0.7919129017860659,
+      "metadata": {
+        "phenomenon": "SV-P"
+      }
+    },
+    {
+      "item_id": "multiblimp_141",
+      "correct": true,
+      "score": 0.15457124521784948,
+      "prediction": 1,
+      "reference": 1,
+      "loglik_a": -0.9993983450390044,
+      "loglik_b": -1.1539695902568539,
+      "metadata": {
+        "phenomenon": "SV-P"
+      }
+    },
+    {
+      "item_id": "multiblimp_142",
+      "correct": true,
+      "score": 0.14778151078024537,
+      "prediction": 1,
+      "reference": 1,
+      "loglik_a": -0.7671240281455124,
+      "loglik_b": -0.9149055389257578,
+      "metadata": {
+        "phenomenon": "SV-P"
+      }
+    },
+    {
+      "item_id": "multiblimp_143",
+      "correct": true,
+      "score": 0.19671999214349534,
+      "prediction": 1,
+      "reference": 1,
+      "loglik_a": -0.6308592310491598,
+      "loglik_b": -0.8275792231926551,
+      "metadata": {
+        "phenomenon": "SV-P"
+      }
+    },
+    {
+      "item_id": "multiblimp_144",
+      "correct": true,
+      "score": 0.2397741269431637,
+      "prediction": 1,
+      "reference": 1,
+      "loglik_a": -0.5774014827816986,
+      "loglik_b": -0.8171756097248623,
+      "metadata": {
+        "phenomenon": "SV-P"
+      }
+    },
+    {
+      "item_id": "multiblimp_145",
+      "correct": true,
+      "score": 0.09147454408498912,
+      "prediction": 1,
+      "reference": 1,
+      "loglik_a": -0.587389744245089,
+      "loglik_b": -0.6788642883300782,
+      "metadata": {
+        "phenomenon": "SV-P"
+      }
+    },
+    {
+      "item_id": "multiblimp_146",
+      "correct": true,
+      "score": 0.13421268541304787,
+      "prediction": 1,
+      "reference": 1,
+      "loglik_a": -0.7462945062606061,
+      "loglik_b": -0.880507191673654,
+      "metadata": {
+        "phenomenon": "SV-#"
+      }
+    },
+    {
+      "item_id": "multiblimp_147",
+      "correct": true,
+      "score": 0.04190415203798259,
+      "prediction": 1,
+      "reference": 1,
+      "loglik_a": -0.6058909246854693,
+      "loglik_b": -0.6477950767234519,
+      "metadata": {
+        "phenomenon": "SV-#"
+      }
+    },
+    {
+      "item_id": "multiblimp_148",
+      "correct": true,
+      "score": 0.2542911413553599,
+      "prediction": 1,
+      "reference": 1,
+      "loglik_a": -0.9833079930898305,
+      "loglik_b": -1.2375991344451904,
+      "metadata": {
+        "phenomenon": "SV-#"
+      }
+    },
+    {
+      "item_id": "multiblimp_149",
+      "correct": true,
+      "score": 0.10753660061188397,
+      "prediction": 1,
+      "reference": 1,
+      "loglik_a": -0.8803751800633683,
+      "loglik_b": -0.9879117806752523,
+      "metadata": {
+        "phenomenon": "SV-#"
+      }
+    },
+    {
+      "item_id": "multiblimp_150",
+      "correct": true,
+      "score": 0.1458020528157552,
+      "prediction": 1,
+      "reference": 1,
+      "loglik_a": -0.8254534403483073,
+      "loglik_b": -0.9712554931640625,
+      "metadata": {
+        "phenomenon": "SV-#"
+      }
+    },
+    {
+      "item_id": "multiblimp_151",
+      "correct": true,
+      "score": 0.10137453374252436,
+      "prediction": 1,
+      "reference": 1,
+      "loglik_a": -0.7462945062606061,
+      "loglik_b": -0.8476690400031305,
+      "metadata": {
+        "phenomenon": "SV-#"
+      }
+    },
+    {
+      "item_id": "multiblimp_152",
+      "correct": true,
+      "score": 0.06784432509849803,
+      "prediction": 1,
+      "reference": 1,
+      "loglik_a": -0.9461387108112204,
+      "loglik_b": -1.0139830359097184,
+      "metadata": {
+        "phenomenon": "SV-#"
+      }
+    },
+    {
+      "item_id": "multiblimp_153",
+      "correct": true,
+      "score": 0.03685988382175598,
+      "prediction": 1,
+      "reference": 1,
+      "loglik_a": -0.8178730900004759,
+      "loglik_b": -0.8547329738222319,
+      "metadata": {
+        "phenomenon": "SV-#"
+      }
+    },
+    {
+      "item_id": "multiblimp_154",
+      "correct": true,
+      "score": 0.10613059997558594,
+      "prediction": 1,
+      "reference": 1,
+      "loglik_a": -1.0596132040023805,
+      "loglik_b": -1.1657438039779664,
+      "metadata": {
+        "phenomenon": "SV-#"
+      }
+    },
+    {
+      "item_id": "multiblimp_155",
+      "correct": true,
+      "score": 0.10587678281852353,
+      "prediction": 1,
+      "reference": 1,
+      "loglik_a": -0.9258728338324506,
+      "loglik_b": -1.031749616650974,
+      "metadata": {
+        "phenomenon": "SV-#"
+      }
+    },
+    {
+      "item_id": "multiblimp_156",
+      "correct": true,
+      "score": 0.12271236118517415,
+      "prediction": 1,
+      "reference": 1,
+      "loglik_a": -1.1021103858947754,
+      "loglik_b": -1.2248227470799495,
+      "metadata": {
+        "phenomenon": "SV-#"
+      }
+    },
+    {
+      "item_id": "multiblimp_157",
+      "correct": true,
+      "score": 0.07621433159681024,
+      "prediction": 1,
+      "reference": 1,
+      "loglik_a": -0.9136488817740178,
+      "loglik_b": -0.989863213370828,
+      "metadata": {
+        "phenomenon": "SV-#"
+      }
+    },
+    {
+      "item_id": "multiblimp_158",
+      "correct": true,
+      "score": 0.09828015648085486,
+      "prediction": 1,
+      "reference": 1,
+      "loglik_a": -1.0277607194308578,
+      "loglik_b": -1.1260408759117126,
+      "metadata": {
+        "phenomenon": "SV-#"
+      }
+    },
+    {
+      "item_id": "multiblimp_159",
+      "correct": true,
+      "score": 0.19457279861747445,
+      "prediction": 1,
+      "reference": 1,
+      "loglik_a": -0.7468287511305376,
+      "loglik_b": -0.941401549748012,
+      "metadata": {
+        "phenomenon": "SV-#"
+      }
+    },
+    {
+      "item_id": "multiblimp_160",
+      "correct": true,
+      "score": 0.017576327157575067,
+      "prediction": 1,
+      "reference": 1,
+      "loglik_a": -0.8122627139091492,
+      "loglik_b": -0.8298390410667242,
+      "metadata": {
+        "phenomenon": "SV-P"
+      }
+    },
+    {
+      "item_id": "multiblimp_161",
+      "correct": true,
+      "score": 0.13832991156874408,
+      "prediction": 1,
+      "reference": 1,
+      "loglik_a": -0.6976924856503804,
+      "loglik_b": -0.8360223972191245,
+      "metadata": {
+        "phenomenon": "SV-P"
+      }
+    },
+    {
+      "item_id": "multiblimp_162",
+      "correct": true,
+      "score": 0.11247332944319799,
+      "prediction": 1,
+      "reference": 1,
+      "loglik_a": -0.6752651874835675,
+      "loglik_b": -0.7877385169267654,
+      "metadata": {
+        "phenomenon": "SV-P"
+      }
+    },
+    {
+      "item_id": "multiblimp_163",
+      "correct": true,
+      "score": 0.2045311061070494,
+      "prediction": 1,
+      "reference": 1,
+      "loglik_a": -0.8321161497206915,
+      "loglik_b": -1.0366472558277409,
+      "metadata": {
+        "phenomenon": "SV-P"
+      }
+    },
+    {
+      "item_id": "multiblimp_164",
+      "correct": true,
+      "score": 0.13305171395911541,
+      "prediction": 1,
+      "reference": 1,
+      "loglik_a": -0.6386781129680696,
+      "loglik_b": -0.7717298269271851,
+      "metadata": {
+        "phenomenon": "SV-P"
+      }
+    },
+    {
+      "item_id": "multiblimp_165",
+      "correct": true,
+      "score": 0.20823013847642902,
+      "prediction": 1,
+      "reference": 1,
+      "loglik_a": -0.5176005754314486,
+      "loglik_b": -0.7258307139078776,
+      "metadata": {
+        "phenomenon": "SV-P"
+      }
+    },
+    {
+      "item_id": "multiblimp_166",
+      "correct": true,
+      "score": 0.30228574178656764,
+      "prediction": 1,
+      "reference": 1,
+      "loglik_a": -1.0599151144222336,
+      "loglik_b": -1.3622008562088013,
+      "metadata": {
+        "phenomenon": "SV-P"
+      }
+    },
+    {
+      "item_id": "multiblimp_167",
+      "correct": true,
+      "score": 0.16995004803586744,
+      "prediction": 1,
+      "reference": 1,
+      "loglik_a": -0.8499282941979877,
+      "loglik_b": -1.019878342233855,
+      "metadata": {
+        "phenomenon": "SV-P"
+      }
+    },
+    {
+      "item_id": "multiblimp_168",
+      "correct": true,
+      "score": 0.22749945895843238,
+      "prediction": 1,
+      "reference": 1,
+      "loglik_a": -0.7562958385984776,
+      "loglik_b": -0.98379529755691,
+      "metadata": {
+        "phenomenon": "SV-P"
+      }
+    },
+    {
+      "item_id": "multiblimp_169",
+      "correct": true,
+      "score": 0.08136535550539314,
+      "prediction": 1,
+      "reference": 1,
+      "loglik_a": -0.6798740166884202,
+      "loglik_b": -0.7612393721938133,
+      "metadata": {
+        "phenomenon": "SV-P"
+      }
+    },
+    {
+      "item_id": "multiblimp_170",
+      "correct": true,
+      "score": 0.10010232949497722,
+      "prediction": 1,
+      "reference": 1,
+      "loglik_a": -0.6419941078532826,
+      "loglik_b": -0.7420964373482598,
+      "metadata": {
+        "phenomenon": "SV-P"
+      }
+    },
+    {
+      "item_id": "multiblimp_171",
+      "correct": true,
+      "score": 0.20128974408814404,
+      "prediction": 1,
+      "reference": 1,
+      "loglik_a": -0.7951612761526397,
+      "loglik_b": -0.9964510202407837,
+      "metadata": {
+        "phenomenon": "SV-P"
+      }
+    },
+    {
+      "item_id": "multiblimp_172",
+      "correct": true,
+      "score": 0.35018157330594313,
+      "prediction": 1,
+      "reference": 1,
+      "loglik_a": -0.8347351772840633,
+      "loglik_b": -1.1849167505900065,
+      "metadata": {
+        "phenomenon": "SV-P"
+      }
+    },
+    {
+      "item_id": "multiblimp_173",
+      "correct": true,
+      "score": 0.08944587771596191,
+      "prediction": 1,
+      "reference": 1,
+      "loglik_a": -0.7053293573095444,
+      "loglik_b": -0.7947752350255063,
+      "metadata": {
+        "phenomenon": "SV-P"
+      }
+    },
+    {
+      "item_id": "multiblimp_174",
+      "correct": true,
+      "score": 0.13593278476847936,
+      "prediction": 1,
+      "reference": 1,
+      "loglik_a": -0.8871018091837565,
+      "loglik_b": -1.0230345939522358,
+      "metadata": {
+        "phenomenon": "SV-P"
+      }
+    },
+    {
+      "item_id": "multiblimp_175",
+      "correct": false,
+      "score": -0.007233638436563661,
+      "prediction": 0,
+      "reference": 1,
+      "loglik_a": -1.140326742203005,
+      "loglik_b": -1.1330931037664413,
+      "metadata": {
+        "phenomenon": "SV-P"
+      }
+    },
+    {
+      "item_id": "multiblimp_176",
+      "correct": true,
+      "score": 0.1116456531781922,
+      "prediction": 1,
+      "reference": 1,
+      "loglik_a": -1.1511281629403431,
+      "loglik_b": -1.2627738161185353,
+      "metadata": {
+        "phenomenon": "SV-P"
+      }
+    },
+    {
+      "item_id": "multiblimp_177",
+      "correct": true,
+      "score": 0.28497764372056533,
+      "prediction": 1,
+      "reference": 1,
+      "loglik_a": -0.6199944326954503,
+      "loglik_b": -0.9049720764160156,
+      "metadata": {
+        "phenomenon": "SV-P"
+      }
+    },
+    {
+      "item_id": "multiblimp_178",
+      "correct": true,
+      "score": 0.2787280522641682,
+      "prediction": 1,
+      "reference": 1,
+      "loglik_a": -0.8145975172519684,
+      "loglik_b": -1.0933255695161366,
+      "metadata": {
+        "phenomenon": "SV-P"
+      }
+    },
+    {
+      "item_id": "multiblimp_179",
+      "correct": true,
+      "score": 0.08420815161395812,
+      "prediction": 1,
+      "reference": 1,
+      "loglik_a": -1.0022458113156831,
+      "loglik_b": -1.0864539629296412,
+      "metadata": {
+        "phenomenon": "SV-P"
+      }
+    },
+    {
+      "item_id": "multiblimp_180",
+      "correct": true,
+      "score": 0.146954305183429,
+      "prediction": 1,
+      "reference": 1,
+      "loglik_a": -0.4532818906009197,
+      "loglik_b": -0.6002361957843487,
+      "metadata": {
+        "phenomenon": "SV-P"
+      }
+    },
+    {
+      "item_id": "multiblimp_181",
+      "correct": true,
+      "score": 0.25929941149559466,
+      "prediction": 1,
+      "reference": 1,
+      "loglik_a": -0.9175334291638069,
+      "loglik_b": -1.1768328406594015,
+      "metadata": {
+        "phenomenon": "SV-P"
+      }
+    },
+    {
+      "item_id": "multiblimp_182",
+      "correct": true,
+      "score": 0.17175689820320383,
+      "prediction": 1,
+      "reference": 1,
+      "loglik_a": -0.9122371673583984,
+      "loglik_b": -1.0839940655616023,
+      "metadata": {
+        "phenomenon": "SV-P"
+      }
+    },
+    {
+      "item_id": "multiblimp_183",
+      "correct": true,
+      "score": 0.11841460435818418,
+      "prediction": 1,
+      "reference": 1,
+      "loglik_a": -1.0160112503247383,
+      "loglik_b": -1.1344258546829225,
+      "metadata": {
+        "phenomenon": "SV-P"
+      }
+    },
+    {
+      "item_id": "multiblimp_184",
+      "correct": true,
+      "score": 0.4630067392495961,
+      "prediction": 1,
+      "reference": 1,
+      "loglik_a": -0.9408699321746826,
+      "loglik_b": -1.4038766714242787,
+      "metadata": {
+        "phenomenon": "SV-P"
+      }
+    },
+    {
+      "item_id": "multiblimp_185",
+      "correct": true,
+      "score": 0.07600754813144084,
+      "prediction": 1,
+      "reference": 1,
+      "loglik_a": -0.7011405229568481,
+      "loglik_b": -0.777148071088289,
+      "metadata": {
+        "phenomenon": "SV-P"
+      }
+    },
+    {
+      "item_id": "multiblimp_186",
+      "correct": true,
+      "score": 0.17178951610218396,
+      "prediction": 1,
+      "reference": 1,
+      "loglik_a": -0.617904316295277,
+      "loglik_b": -0.7896938323974609,
+      "metadata": {
+        "phenomenon": "SV-P"
+      }
+    },
+    {
+      "item_id": "multiblimp_187",
+      "correct": true,
+      "score": 0.1889027174313863,
+      "prediction": 1,
+      "reference": 1,
+      "loglik_a": -0.4832295775413513,
+      "loglik_b": -0.6721322949727376,
+      "metadata": {
+        "phenomenon": "SV-P"
+      }
+    },
+    {
+      "item_id": "multiblimp_188",
+      "correct": true,
+      "score": 0.17596458304763252,
+      "prediction": 1,
+      "reference": 1,
+      "loglik_a": -0.8347758109752949,
+      "loglik_b": -1.0107403940229274,
+      "metadata": {
+        "phenomenon": "SV-P"
+      }
+    },
+    {
+      "item_id": "multiblimp_189",
+      "correct": true,
+      "score": 0.3392763364882696,
+      "prediction": 1,
+      "reference": 1,
+      "loglik_a": -1.1021103858947754,
+      "loglik_b": -1.441386722383045,
+      "metadata": {
+        "phenomenon": "SV-P"
+      }
+    },
+    {
+      "item_id": "multiblimp_190",
+      "correct": true,
+      "score": 0.22036875170819892,
+      "prediction": 1,
+      "reference": 1,
+      "loglik_a": -1.3376903235912323,
+      "loglik_b": -1.5580590752994312,
+      "metadata": {
+        "phenomenon": "SV-P"
+      }
+    },
+    {
+      "item_id": "multiblimp_191",
+      "correct": true,
+      "score": 0.1335001678177804,
+      "prediction": 1,
+      "reference": 1,
+      "loglik_a": -0.9990964044224132,
+      "loglik_b": -1.1325965722401936,
+      "metadata": {
+        "phenomenon": "SV-P"
+      }
+    },
+    {
+      "item_id": "multiblimp_192",
+      "correct": true,
+      "score": 0.2528213759263356,
+      "prediction": 1,
+      "reference": 1,
+      "loglik_a": -1.1489547789096832,
+      "loglik_b": -1.4017761548360188,
+      "metadata": {
+        "phenomenon": "SV-P"
+      }
+    },
+    {
+      "item_id": "multiblimp_193",
+      "correct": true,
+      "score": 0.21429954389246497,
+      "prediction": 1,
+      "reference": 1,
+      "loglik_a": -0.7234757423400879,
+      "loglik_b": -0.9377752862325529,
+      "metadata": {
+        "phenomenon": "SV-P"
+      }
+    },
+    {
+      "item_id": "multiblimp_194",
+      "correct": true,
+      "score": 0.033131751147183586,
+      "prediction": 1,
+      "reference": 1,
+      "loglik_a": -1.452533483505249,
+      "loglik_b": -1.4856652346524326,
+      "metadata": {
+        "phenomenon": "SV-P"
+      }
+    },
+    {
+      "item_id": "multiblimp_195",
+      "correct": true,
+      "score": 0.07334377779883394,
+      "prediction": 1,
+      "reference": 1,
+      "loglik_a": -0.9563615462359261,
+      "loglik_b": -1.02970532403476,
+      "metadata": {
+        "phenomenon": "SV-P"
+      }
+    },
+    {
+      "item_id": "multiblimp_196",
+      "correct": true,
+      "score": 0.33086123548704993,
+      "prediction": 1,
+      "reference": 1,
+      "loglik_a": -1.09461510181427,
+      "loglik_b": -1.42547633730132,
+      "metadata": {
+        "phenomenon": "SV-P"
+      }
+    },
+    {
+      "item_id": "multiblimp_197",
+      "correct": true,
+      "score": 0.2363993416696365,
+      "prediction": 1,
+      "reference": 1,
+      "loglik_a": -0.710073951947487,
+      "loglik_b": -0.9464732936171235,
+      "metadata": {
+        "phenomenon": "SV-P"
+      }
+    },
+    {
+      "item_id": "multiblimp_198",
+      "correct": true,
+      "score": 0.2382187574759297,
+      "prediction": 1,
+      "reference": 1,
+      "loglik_a": -0.9461387108112204,
+      "loglik_b": -1.18435746828715,
+      "metadata": {
+        "phenomenon": "SV-P"
+      }
+    },
+    {
+      "item_id": "multiblimp_199",
+      "correct": true,
+      "score": 0.14966011597559992,
+      "prediction": 1,
+      "reference": 1,
+      "loglik_a": -0.9023435299213116,
+      "loglik_b": -1.0520036458969115,
+      "metadata": {
+        "phenomenon": "SV-P"
+      }
+    },
+    {
+      "item_id": "multiblimp_200",
+      "correct": true,
+      "score": 0.18881673544942057,
+      "prediction": 1,
+      "reference": 1,
+      "loglik_a": -0.6401547257964676,
+      "loglik_b": -0.8289714612458882,
+      "metadata": {
+        "phenomenon": "SV-P"
+      }
+    },
+    {
+      "item_id": "multiblimp_201",
+      "correct": true,
+      "score": 0.38637019117460747,
+      "prediction": 1,
+      "reference": 1,
+      "loglik_a": -0.8270978205131762,
+      "loglik_b": -1.2134680116877836,
+      "metadata": {
+        "phenomenon": "SV-P"
+      }
+    },
+    {
+      "item_id": "multiblimp_202",
+      "correct": true,
+      "score": 0.11265063285827637,
+      "prediction": 1,
+      "reference": 1,
+      "loglik_a": -0.9011460542678833,
+      "loglik_b": -1.0137966871261597,
+      "metadata": {
+        "phenomenon": "SV-P"
+      }
+    },
+    {
+      "item_id": "multiblimp_203",
+      "correct": true,
+      "score": 0.11468015169437684,
+      "prediction": 1,
+      "reference": 1,
+      "loglik_a": -0.9209111603823575,
+      "loglik_b": -1.0355913120767344,
+      "metadata": {
+        "phenomenon": "SV-P"
+      }
+    },
+    {
+      "item_id": "multiblimp_204",
+      "correct": true,
+      "score": 0.06226149343585319,
+      "prediction": 1,
+      "reference": 1,
+      "loglik_a": -0.587389744245089,
+      "loglik_b": -0.6496512376809422,
+      "metadata": {
+        "phenomenon": "SV-P"
+      }
+    },
+    {
+      "item_id": "multiblimp_205",
+      "correct": true,
+      "score": 0.23388650452611814,
+      "prediction": 1,
+      "reference": 1,
+      "loglik_a": -0.6396678361025724,
+      "loglik_b": -0.8735543406286905,
+      "metadata": {
+        "phenomenon": "SV-P"
+      }
+    },
+    {
+      "item_id": "multiblimp_206",
+      "correct": true,
+      "score": 0.27106862544761257,
+      "prediction": 1,
+      "reference": 1,
+      "loglik_a": -0.8395148323428246,
+      "loglik_b": -1.1105834577904372,
+      "metadata": {
+        "phenomenon": "SV-P"
+      }
+    },
+    {
+      "item_id": "multiblimp_207",
+      "correct": true,
+      "score": 0.20849075736520495,
+      "prediction": 1,
+      "reference": 1,
+      "loglik_a": -0.9757596172698556,
+      "loglik_b": -1.1842503746350606,
+      "metadata": {
+        "phenomenon": "SV-P"
+      }
+    },
+    {
+      "item_id": "multiblimp_208",
+      "correct": true,
+      "score": 0.1508175809750848,
+      "prediction": 1,
+      "reference": 1,
+      "loglik_a": -0.8965793980492486,
+      "loglik_b": -1.0473969790243334,
+      "metadata": {
+        "phenomenon": "SV-P"
+      }
+    },
+    {
+      "item_id": "multiblimp_209",
+      "correct": true,
+      "score": 0.20257233489643445,
+      "prediction": 1,
+      "reference": 1,
+      "loglik_a": -0.7719093669544567,
+      "loglik_b": -0.9744817018508911,
+      "metadata": {
+        "phenomenon": "SV-P"
+      }
+    },
+    {
+      "item_id": "multiblimp_210",
+      "correct": true,
+      "score": 0.15831219918412476,
+      "prediction": 1,
+      "reference": 1,
+      "loglik_a": -0.7638942130068516,
+      "loglik_b": -0.9222064121909763,
+      "metadata": {
+        "phenomenon": "SV-P"
+      }
+    },
+    {
+      "item_id": "multiblimp_211",
+      "correct": true,
+      "score": 0.25373336627919185,
+      "prediction": 1,
+      "reference": 1,
+      "loglik_a": -0.8017688259001701,
+      "loglik_b": -1.055502192179362,
+      "metadata": {
+        "phenomenon": "SV-P"
+      }
+    },
+    {
+      "item_id": "multiblimp_212",
+      "correct": true,
+      "score": 0.14290279414918683,
+      "prediction": 1,
+      "reference": 1,
+      "loglik_a": -0.8122627139091492,
+      "loglik_b": -0.955165508058336,
+      "metadata": {
+        "phenomenon": "SV-P"
+      }
+    },
+    {
+      "item_id": "multiblimp_213",
+      "correct": true,
+      "score": 0.1618250422179699,
+      "prediction": 1,
+      "reference": 1,
+      "loglik_a": -0.6337930150330067,
+      "loglik_b": -0.7956180572509766,
+      "metadata": {
+        "phenomenon": "SV-P"
+      }
+    },
+    {
+      "item_id": "multiblimp_214",
+      "correct": true,
+      "score": 0.1910501476264816,
+      "prediction": 1,
+      "reference": 1,
+      "loglik_a": -0.4281491552080427,
+      "loglik_b": -0.6191993028345243,
+      "metadata": {
+        "phenomenon": "SV-P"
+      }
+    },
+    {
+      "item_id": "multiblimp_215",
+      "correct": true,
+      "score": 0.1283866514762243,
+      "prediction": 1,
+      "reference": 1,
+      "loglik_a": -0.8449751536051432,
+      "loglik_b": -0.9733618050813675,
+      "metadata": {
+        "phenomenon": "SV-P"
+      }
+    },
+    {
+      "item_id": "multiblimp_216",
+      "correct": true,
+      "score": 0.2603094387323336,
+      "prediction": 1,
+      "reference": 1,
+      "loglik_a": -0.6825267204216549,
+      "loglik_b": -0.9428361591539884,
+      "metadata": {
+        "phenomenon": "SV-P"
+      }
+    },
+    {
+      "item_id": "multiblimp_217",
+      "correct": true,
+      "score": 0.17880104265302565,
+      "prediction": 1,
+      "reference": 1,
+      "loglik_a": -0.7881319892238563,
+      "loglik_b": -0.966933031876882,
+      "metadata": {
+        "phenomenon": "SV-P"
+      }
+    },
+    {
+      "item_id": "multiblimp_218",
+      "correct": true,
+      "score": 0.11140725395036122,
+      "prediction": 1,
+      "reference": 1,
+      "loglik_a": -0.6691231689755879,
+      "loglik_b": -0.7805304229259491,
+      "metadata": {
+        "phenomenon": "SV-P"
+      }
+    },
+    {
+      "item_id": "multiblimp_219",
+      "correct": true,
+      "score": 0.21148196856180823,
+      "prediction": 1,
+      "reference": 1,
+      "loglik_a": -0.944517453511556,
+      "loglik_b": -1.1559994220733643,
+      "metadata": {
+        "phenomenon": "SV-P"
+      }
+    },
+    {
+      "item_id": "multiblimp_220",
+      "correct": true,
+      "score": 0.04157607416340148,
+      "prediction": 1,
+      "reference": 1,
+      "loglik_a": -1.039734750180631,
+      "loglik_b": -1.0813108243440326,
+      "metadata": {
+        "phenomenon": "SV-P"
+      }
+    },
+    {
+      "item_id": "multiblimp_221",
+      "correct": true,
+      "score": 0.1761544245045359,
+      "prediction": 1,
+      "reference": 1,
+      "loglik_a": -1.4432388544082642,
+      "loglik_b": -1.6193932789128,
+      "metadata": {
+        "phenomenon": "SV-P"
+      }
+    },
+    {
+      "item_id": "multiblimp_222",
+      "correct": true,
+      "score": 0.06494381656672521,
+      "prediction": 1,
+      "reference": 1,
+      "loglik_a": -0.6220710058321898,
+      "loglik_b": -0.687014822398915,
+      "metadata": {
+        "phenomenon": "SV-#"
+      }
+    },
+    {
+      "item_id": "multiblimp_223",
+      "correct": true,
+      "score": 0.15186083910305825,
+      "prediction": 1,
+      "reference": 1,
+      "loglik_a": -1.2248347809440212,
+      "loglik_b": -1.3766956200470795,
+      "metadata": {
+        "phenomenon": "SV-#"
+      }
+    },
+    {
+      "item_id": "multiblimp_224",
+      "correct": true,
+      "score": 0.029700401393608855,
+      "prediction": 1,
+      "reference": 1,
+      "loglik_a": -0.8531918264415166,
+      "loglik_b": -0.8828922278351254,
+      "metadata": {
+        "phenomenon": "SV-#"
+      }
+    },
+    {
+      "item_id": "multiblimp_225",
+      "correct": true,
+      "score": 0.19248123537001438,
+      "prediction": 1,
+      "reference": 1,
+      "loglik_a": -0.7000639698722145,
+      "loglik_b": -0.8925452052422289,
+      "metadata": {
+        "phenomenon": "SV-#"
+      }
+    },
+    {
+      "item_id": "multiblimp_226",
+      "correct": true,
+      "score": 0.016195836910300576,
+      "prediction": 1,
+      "reference": 1,
+      "loglik_a": -0.7391181335999415,
+      "loglik_b": -0.7553139705102421,
+      "metadata": {
+        "phenomenon": "SV-#"
+      }
+    },
+    {
+      "item_id": "multiblimp_227",
+      "correct": true,
+      "score": 0.02511642437714795,
+      "prediction": 1,
+      "reference": 1,
+      "loglik_a": -0.4531735420227051,
+      "loglik_b": -0.47828996639985305,
+      "metadata": {
+        "phenomenon": "SV-#"
+      }
+    },
+    {
+      "item_id": "multiblimp_228",
+      "correct": true,
+      "score": 0.023736420384159795,
+      "prediction": 1,
+      "reference": 1,
+      "loglik_a": -0.857049235591182,
+      "loglik_b": -0.8807856559753418,
+      "metadata": {
+        "phenomenon": "SV-#"
+      }
+    },
+    {
+      "item_id": "multiblimp_229",
+      "correct": true,
+      "score": 0.11553941259655776,
+      "prediction": 1,
+      "reference": 1,
+      "loglik_a": -0.7690504472466964,
+      "loglik_b": -0.8845898598432541,
+      "metadata": {
+        "phenomenon": "SV-#"
+      }
+    },
+    {
+      "item_id": "multiblimp_230",
+      "correct": true,
+      "score": 0.01601705327630043,
+      "prediction": 1,
+      "reference": 1,
+      "loglik_a": -0.9176862239837646,
+      "loglik_b": -0.9337032772600651,
+      "metadata": {
+        "phenomenon": "SV-#"
+      }
+    },
+    {
+      "item_id": "multiblimp_231",
+      "correct": true,
+      "score": 0.10336413321556981,
+      "prediction": 1,
+      "reference": 1,
+      "loglik_a": -0.8872291701180595,
+      "loglik_b": -0.9905933033336293,
+      "metadata": {
+        "phenomenon": "SV-#"
+      }
+    }
+  ]
+}

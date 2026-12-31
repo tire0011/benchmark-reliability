@@ -1,0 +1,2664 @@
+{
+  "model": "openeurollm/lli-0.4b-10p-hplt3-fao-30bt",
+  "task": "sib200_cf",
+  "dtype": "bfloat16",
+  "device": "cuda",
+  "normalize_bytes": true,
+  "n_items": 204,
+  "accuracy": 42.64705882352941,
+  "elapsed_seconds": 152.4226484298706,
+  "predictions": [
+    {
+      "item_id": "sib200_1523",
+      "correct": false,
+      "score": 1.074979305267334,
+      "prediction": 2,
+      "reference": 4,
+      "loglik_a": -10.379053115844727,
+      "loglik_b": -11.45403242111206,
+      "metadata": {
+        "true_category": "science/technology",
+        "predicted_category": "health"
+      }
+    },
+    {
+      "item_id": "sib200_1644",
+      "correct": false,
+      "score": 0.5797383785247803,
+      "prediction": 5,
+      "reference": 4,
+      "loglik_a": -11.484249591827393,
+      "loglik_b": -12.063987970352173,
+      "metadata": {
+        "true_category": "science/technology",
+        "predicted_category": "sports"
+      }
+    },
+    {
+      "item_id": "sib200_558",
+      "correct": false,
+      "score": 2.3472557067871094,
+      "prediction": 3,
+      "reference": 4,
+      "loglik_a": -10.622823715209961,
+      "loglik_b": -12.97007942199707,
+      "metadata": {
+        "true_category": "science/technology",
+        "predicted_category": "politics"
+      }
+    },
+    {
+      "item_id": "sib200_456",
+      "correct": false,
+      "score": 0.43343138694763184,
+      "prediction": 5,
+      "reference": 4,
+      "loglik_a": -10.376754760742188,
+      "loglik_b": -10.81018614768982,
+      "metadata": {
+        "true_category": "science/technology",
+        "predicted_category": "sports"
+      }
+    },
+    {
+      "item_id": "sib200_906",
+      "correct": false,
+      "score": 1.7938604354858398,
+      "prediction": 3,
+      "reference": 4,
+      "loglik_a": -8.672917366027832,
+      "loglik_b": -10.466777801513672,
+      "metadata": {
+        "true_category": "science/technology",
+        "predicted_category": "politics"
+      }
+    },
+    {
+      "item_id": "sib200_452",
+      "correct": false,
+      "score": 0.43788790702819824,
+      "prediction": 3,
+      "reference": 4,
+      "loglik_a": -10.61656379699707,
+      "loglik_b": -11.054451704025269,
+      "metadata": {
+        "true_category": "science/technology",
+        "predicted_category": "politics"
+      }
+    },
+    {
+      "item_id": "sib200_1557",
+      "correct": false,
+      "score": 1.677762508392334,
+      "prediction": 3,
+      "reference": 4,
+      "loglik_a": -8.542877674102783,
+      "loglik_b": -10.220640182495117,
+      "metadata": {
+        "true_category": "science/technology",
+        "predicted_category": "politics"
+      }
+    },
+    {
+      "item_id": "sib200_1360",
+      "correct": false,
+      "score": 0.7150864601135254,
+      "prediction": 3,
+      "reference": 4,
+      "loglik_a": -8.757606029510498,
+      "loglik_b": -9.472692489624023,
+      "metadata": {
+        "true_category": "science/technology",
+        "predicted_category": "politics"
+      }
+    },
+    {
+      "item_id": "sib200_1675",
+      "correct": false,
+      "score": 0.026675701141357422,
+      "prediction": 2,
+      "reference": 4,
+      "loglik_a": -9.837971210479736,
+      "loglik_b": -9.864646911621094,
+      "metadata": {
+        "true_category": "science/technology",
+        "predicted_category": "health"
+      }
+    },
+    {
+      "item_id": "sib200_1430",
+      "correct": false,
+      "score": 0.1443178653717041,
+      "prediction": 2,
+      "reference": 4,
+      "loglik_a": -8.704015493392944,
+      "loglik_b": -8.848333358764648,
+      "metadata": {
+        "true_category": "science/technology",
+        "predicted_category": "health"
+      }
+    },
+    {
+      "item_id": "sib200_1907",
+      "correct": false,
+      "score": 0.5754008293151855,
+      "prediction": 5,
+      "reference": 4,
+      "loglik_a": -8.93821668624878,
+      "loglik_b": -9.513617515563965,
+      "metadata": {
+        "true_category": "science/technology",
+        "predicted_category": "sports"
+      }
+    },
+    {
+      "item_id": "sib200_1555",
+      "correct": false,
+      "score": 0.21467876434326172,
+      "prediction": 5,
+      "reference": 4,
+      "loglik_a": -9.294546127319336,
+      "loglik_b": -9.509224891662598,
+      "metadata": {
+        "true_category": "science/technology",
+        "predicted_category": "sports"
+      }
+    },
+    {
+      "item_id": "sib200_1632",
+      "correct": false,
+      "score": 0.7515904903411865,
+      "prediction": 5,
+      "reference": 4,
+      "loglik_a": -11.251580953598022,
+      "loglik_b": -12.003171443939209,
+      "metadata": {
+        "true_category": "science/technology",
+        "predicted_category": "sports"
+      }
+    },
+    {
+      "item_id": "sib200_1354",
+      "correct": false,
+      "score": 1.7941689491271973,
+      "prediction": 3,
+      "reference": 4,
+      "loglik_a": -7.8941614627838135,
+      "loglik_b": -9.68833041191101,
+      "metadata": {
+        "true_category": "science/technology",
+        "predicted_category": "politics"
+      }
+    },
+    {
+      "item_id": "sib200_462",
+      "correct": false,
+      "score": 1.3110551834106445,
+      "prediction": 3,
+      "reference": 4,
+      "loglik_a": -8.202227592468262,
+      "loglik_b": -9.513282775878906,
+      "metadata": {
+        "true_category": "science/technology",
+        "predicted_category": "politics"
+      }
+    },
+    {
+      "item_id": "sib200_404",
+      "correct": false,
+      "score": 1.6656460762023926,
+      "prediction": 3,
+      "reference": 4,
+      "loglik_a": -9.557287693023682,
+      "loglik_b": -11.222933769226074,
+      "metadata": {
+        "true_category": "science/technology",
+        "predicted_category": "politics"
+      }
+    },
+    {
+      "item_id": "sib200_604",
+      "correct": false,
+      "score": 0.574573278427124,
+      "prediction": 3,
+      "reference": 4,
+      "loglik_a": -10.415632247924805,
+      "loglik_b": -10.990205526351929,
+      "metadata": {
+        "true_category": "science/technology",
+        "predicted_category": "politics"
+      }
+    },
+    {
+      "item_id": "sib200_352",
+      "correct": false,
+      "score": 0.4965372085571289,
+      "prediction": 3,
+      "reference": 4,
+      "loglik_a": -12.280251502990723,
+      "loglik_b": -12.776788711547852,
+      "metadata": {
+        "true_category": "science/technology",
+        "predicted_category": "politics"
+      }
+    },
+    {
+      "item_id": "sib200_459",
+      "correct": false,
+      "score": 0.5730056762695312,
+      "prediction": 3,
+      "reference": 4,
+      "loglik_a": -14.621630668640137,
+      "loglik_b": -15.194636344909668,
+      "metadata": {
+        "true_category": "science/technology",
+        "predicted_category": "politics"
+      }
+    },
+    {
+      "item_id": "sib200_1519",
+      "correct": false,
+      "score": 1.2688493728637695,
+      "prediction": 3,
+      "reference": 4,
+      "loglik_a": -8.846193313598633,
+      "loglik_b": -10.115042686462402,
+      "metadata": {
+        "true_category": "science/technology",
+        "predicted_category": "politics"
+      }
+    },
+    {
+      "item_id": "sib200_1338",
+      "correct": false,
+      "score": 1.1297683715820312,
+      "prediction": 3,
+      "reference": 4,
+      "loglik_a": -9.743219137191772,
+      "loglik_b": -10.872987508773804,
+      "metadata": {
+        "true_category": "science/technology",
+        "predicted_category": "politics"
+      }
+    },
+    {
+      "item_id": "sib200_1679",
+      "correct": false,
+      "score": 1.5129995346069336,
+      "prediction": 3,
+      "reference": 4,
+      "loglik_a": -8.521978378295898,
+      "loglik_b": -10.034977912902832,
+      "metadata": {
+        "true_category": "science/technology",
+        "predicted_category": "politics"
+      }
+    },
+    {
+      "item_id": "sib200_1428",
+      "correct": false,
+      "score": 0.9264125823974609,
+      "prediction": 2,
+      "reference": 4,
+      "loglik_a": -11.868812561035156,
+      "loglik_b": -12.795225143432617,
+      "metadata": {
+        "true_category": "science/technology",
+        "predicted_category": "health"
+      }
+    },
+    {
+      "item_id": "sib200_1432",
+      "correct": false,
+      "score": 2.0442991256713867,
+      "prediction": 3,
+      "reference": 4,
+      "loglik_a": -8.54609489440918,
+      "loglik_b": -10.590394020080566,
+      "metadata": {
+        "true_category": "science/technology",
+        "predicted_category": "politics"
+      }
+    },
+    {
+      "item_id": "sib200_1024",
+      "correct": false,
+      "score": 0.03364706039428711,
+      "prediction": 3,
+      "reference": 4,
+      "loglik_a": -10.09131407737732,
+      "loglik_b": -10.124961137771606,
+      "metadata": {
+        "true_category": "science/technology",
+        "predicted_category": "politics"
+      }
+    },
+    {
+      "item_id": "sib200_373",
+      "correct": false,
+      "score": 0.48232364654541016,
+      "prediction": 5,
+      "reference": 4,
+      "loglik_a": -11.963878870010376,
+      "loglik_b": -12.446202516555786,
+      "metadata": {
+        "true_category": "science/technology",
+        "predicted_category": "sports"
+      }
+    },
+    {
+      "item_id": "sib200_1332",
+      "correct": false,
+      "score": 1.2145578861236572,
+      "prediction": 6,
+      "reference": 4,
+      "loglik_a": -8.079956293106079,
+      "loglik_b": -9.294514179229736,
+      "metadata": {
+        "true_category": "science/technology",
+        "predicted_category": "travel"
+      }
+    },
+    {
+      "item_id": "sib200_1670",
+      "correct": false,
+      "score": 1.2858753204345703,
+      "prediction": 2,
+      "reference": 4,
+      "loglik_a": -9.406965732574463,
+      "loglik_b": -10.692841053009033,
+      "metadata": {
+        "true_category": "science/technology",
+        "predicted_category": "health"
+      }
+    },
+    {
+      "item_id": "sib200_61",
+      "correct": false,
+      "score": 1.057920217514038,
+      "prediction": 3,
+      "reference": 4,
+      "loglik_a": -10.714056491851807,
+      "loglik_b": -11.771976709365845,
+      "metadata": {
+        "true_category": "science/technology",
+        "predicted_category": "politics"
+      }
+    },
+    {
+      "item_id": "sib200_454",
+      "correct": false,
+      "score": 0.47827577590942383,
+      "prediction": 3,
+      "reference": 4,
+      "loglik_a": -10.603723764419556,
+      "loglik_b": -11.08199954032898,
+      "metadata": {
+        "true_category": "science/technology",
+        "predicted_category": "politics"
+      }
+    },
+    {
+      "item_id": "sib200_1234",
+      "correct": false,
+      "score": 0.6732268333435059,
+      "prediction": 5,
+      "reference": 4,
+      "loglik_a": -9.461290836334229,
+      "loglik_b": -10.134517669677734,
+      "metadata": {
+        "true_category": "science/technology",
+        "predicted_category": "sports"
+      }
+    },
+    {
+      "item_id": "sib200_1025",
+      "correct": false,
+      "score": 0.13616228103637695,
+      "prediction": 3,
+      "reference": 4,
+      "loglik_a": -10.38279390335083,
+      "loglik_b": -10.518956184387207,
+      "metadata": {
+        "true_category": "science/technology",
+        "predicted_category": "politics"
+      }
+    },
+    {
+      "item_id": "sib200_1254",
+      "correct": false,
+      "score": 0.7437374591827393,
+      "prediction": 3,
+      "reference": 4,
+      "loglik_a": -10.335983753204346,
+      "loglik_b": -11.079721212387085,
+      "metadata": {
+        "true_category": "science/technology",
+        "predicted_category": "politics"
+      }
+    },
+    {
+      "item_id": "sib200_780",
+      "correct": false,
+      "score": 1.0882291793823242,
+      "prediction": 3,
+      "reference": 4,
+      "loglik_a": -9.972918510437012,
+      "loglik_b": -11.061147689819336,
+      "metadata": {
+        "true_category": "science/technology",
+        "predicted_category": "politics"
+      }
+    },
+    {
+      "item_id": "sib200_649",
+      "correct": false,
+      "score": 2.110145092010498,
+      "prediction": 3,
+      "reference": 4,
+      "loglik_a": -9.04415225982666,
+      "loglik_b": -11.154297351837158,
+      "metadata": {
+        "true_category": "science/technology",
+        "predicted_category": "politics"
+      }
+    },
+    {
+      "item_id": "sib200_917",
+      "correct": false,
+      "score": 0.2900199890136719,
+      "prediction": 3,
+      "reference": 4,
+      "loglik_a": -9.610189437866211,
+      "loglik_b": -9.900209426879883,
+      "metadata": {
+        "true_category": "science/technology",
+        "predicted_category": "politics"
+      }
+    },
+    {
+      "item_id": "sib200_603",
+      "correct": false,
+      "score": 3.277128219604492,
+      "prediction": 3,
+      "reference": 4,
+      "loglik_a": -8.48551607131958,
+      "loglik_b": -11.762644290924072,
+      "metadata": {
+        "true_category": "science/technology",
+        "predicted_category": "politics"
+      }
+    },
+    {
+      "item_id": "sib200_1518",
+      "correct": false,
+      "score": 2.8281607627868652,
+      "prediction": 2,
+      "reference": 4,
+      "loglik_a": -8.23835039138794,
+      "loglik_b": -11.066511154174805,
+      "metadata": {
+        "true_category": "science/technology",
+        "predicted_category": "health"
+      }
+    },
+    {
+      "item_id": "sib200_584",
+      "correct": false,
+      "score": 1.9446144104003906,
+      "prediction": 2,
+      "reference": 4,
+      "loglik_a": -9.190961837768555,
+      "loglik_b": -11.135576248168945,
+      "metadata": {
+        "true_category": "science/technology",
+        "predicted_category": "health"
+      }
+    },
+    {
+      "item_id": "sib200_1589",
+      "correct": false,
+      "score": 1.4343290328979492,
+      "prediction": 3,
+      "reference": 4,
+      "loglik_a": -9.184719562530518,
+      "loglik_b": -10.619048595428467,
+      "metadata": {
+        "true_category": "science/technology",
+        "predicted_category": "politics"
+      }
+    },
+    {
+      "item_id": "sib200_1558",
+      "correct": false,
+      "score": 1.1889221668243408,
+      "prediction": 5,
+      "reference": 4,
+      "loglik_a": -8.680238246917725,
+      "loglik_b": -9.869160413742065,
+      "metadata": {
+        "true_category": "science/technology",
+        "predicted_category": "sports"
+      }
+    },
+    {
+      "item_id": "sib200_922",
+      "correct": false,
+      "score": 0.5330934524536133,
+      "prediction": 3,
+      "reference": 4,
+      "loglik_a": -9.151151180267334,
+      "loglik_b": -9.684244632720947,
+      "metadata": {
+        "true_category": "science/technology",
+        "predicted_category": "politics"
+      }
+    },
+    {
+      "item_id": "sib200_1981",
+      "correct": false,
+      "score": 0.5381495952606201,
+      "prediction": 2,
+      "reference": 4,
+      "loglik_a": -11.146807432174683,
+      "loglik_b": -11.684957027435303,
+      "metadata": {
+        "true_category": "science/technology",
+        "predicted_category": "health"
+      }
+    },
+    {
+      "item_id": "sib200_351",
+      "correct": false,
+      "score": 0.8193426132202148,
+      "prediction": 3,
+      "reference": 4,
+      "loglik_a": -10.99401569366455,
+      "loglik_b": -11.813358306884766,
+      "metadata": {
+        "true_category": "science/technology",
+        "predicted_category": "politics"
+      }
+    },
+    {
+      "item_id": "sib200_1429",
+      "correct": false,
+      "score": 0.2776510715484619,
+      "prediction": 3,
+      "reference": 4,
+      "loglik_a": -9.92264175415039,
+      "loglik_b": -10.200292825698853,
+      "metadata": {
+        "true_category": "science/technology",
+        "predicted_category": "politics"
+      }
+    },
+    {
+      "item_id": "sib200_578",
+      "correct": false,
+      "score": 1.9874489307403564,
+      "prediction": 2,
+      "reference": 4,
+      "loglik_a": -10.483856201171875,
+      "loglik_b": -12.471305131912231,
+      "metadata": {
+        "true_category": "science/technology",
+        "predicted_category": "health"
+      }
+    },
+    {
+      "item_id": "sib200_905",
+      "correct": false,
+      "score": 2.623091697692871,
+      "prediction": 3,
+      "reference": 4,
+      "loglik_a": -8.515200853347778,
+      "loglik_b": -11.13829255104065,
+      "metadata": {
+        "true_category": "science/technology",
+        "predicted_category": "politics"
+      }
+    },
+    {
+      "item_id": "sib200_264",
+      "correct": false,
+      "score": 1.137453556060791,
+      "prediction": 3,
+      "reference": 4,
+      "loglik_a": -9.86144232749939,
+      "loglik_b": -10.99889588356018,
+      "metadata": {
+        "true_category": "science/technology",
+        "predicted_category": "politics"
+      }
+    },
+    {
+      "item_id": "sib200_628",
+      "correct": false,
+      "score": 1.2139892578125,
+      "prediction": 3,
+      "reference": 4,
+      "loglik_a": -9.260560035705566,
+      "loglik_b": -10.474549293518066,
+      "metadata": {
+        "true_category": "science/technology",
+        "predicted_category": "politics"
+      }
+    },
+    {
+      "item_id": "sib200_1366",
+      "correct": false,
+      "score": 1.3255977630615234,
+      "prediction": 2,
+      "reference": 4,
+      "loglik_a": -8.652081966400146,
+      "loglik_b": -9.97767972946167,
+      "metadata": {
+        "true_category": "science/technology",
+        "predicted_category": "health"
+      }
+    },
+    {
+      "item_id": "sib200_779",
+      "correct": false,
+      "score": 0.14697265625,
+      "prediction": 3,
+      "reference": 4,
+      "loglik_a": -9.350146293640137,
+      "loglik_b": -9.497118949890137,
+      "metadata": {
+        "true_category": "science/technology",
+        "predicted_category": "politics"
+      }
+    },
+    {
+      "item_id": "sib200_1874",
+      "correct": true,
+      "score": 1.902069330215454,
+      "prediction": 6,
+      "reference": 6,
+      "loglik_a": -8.251585006713867,
+      "loglik_b": -10.153654336929321,
+      "metadata": {
+        "true_category": "travel",
+        "predicted_category": "travel"
+      }
+    },
+    {
+      "item_id": "sib200_1734",
+      "correct": true,
+      "score": 1.592085838317871,
+      "prediction": 6,
+      "reference": 6,
+      "loglik_a": -6.870867490768433,
+      "loglik_b": -8.462953329086304,
+      "metadata": {
+        "true_category": "travel",
+        "predicted_category": "travel"
+      }
+    },
+    {
+      "item_id": "sib200_1840",
+      "correct": false,
+      "score": 0.599311351776123,
+      "prediction": 5,
+      "reference": 6,
+      "loglik_a": -8.84768033027649,
+      "loglik_b": -9.446991682052612,
+      "metadata": {
+        "true_category": "travel",
+        "predicted_category": "sports"
+      }
+    },
+    {
+      "item_id": "sib200_1919",
+      "correct": true,
+      "score": 2.9622650146484375,
+      "prediction": 6,
+      "reference": 6,
+      "loglik_a": -7.795458078384399,
+      "loglik_b": -10.757723093032837,
+      "metadata": {
+        "true_category": "travel",
+        "predicted_category": "travel"
+      }
+    },
+    {
+      "item_id": "sib200_828",
+      "correct": true,
+      "score": 0.22878074645996094,
+      "prediction": 6,
+      "reference": 6,
+      "loglik_a": -7.915441513061523,
+      "loglik_b": -8.144222259521484,
+      "metadata": {
+        "true_category": "travel",
+        "predicted_category": "travel"
+      }
+    },
+    {
+      "item_id": "sib200_818",
+      "correct": false,
+      "score": 1.0182790756225586,
+      "prediction": 3,
+      "reference": 6,
+      "loglik_a": -9.485188484191895,
+      "loglik_b": -10.503467559814453,
+      "metadata": {
+        "true_category": "travel",
+        "predicted_category": "politics"
+      }
+    },
+    {
+      "item_id": "sib200_978",
+      "correct": false,
+      "score": 0.38471126556396484,
+      "prediction": 5,
+      "reference": 6,
+      "loglik_a": -10.509827136993408,
+      "loglik_b": -10.894538402557373,
+      "metadata": {
+        "true_category": "travel",
+        "predicted_category": "sports"
+      }
+    },
+    {
+      "item_id": "sib200_765",
+      "correct": false,
+      "score": 0.30953192710876465,
+      "prediction": 3,
+      "reference": 6,
+      "loglik_a": -9.279039144515991,
+      "loglik_b": -9.588571071624756,
+      "metadata": {
+        "true_category": "travel",
+        "predicted_category": "politics"
+      }
+    },
+    {
+      "item_id": "sib200_1992",
+      "correct": true,
+      "score": 1.1928777694702148,
+      "prediction": 6,
+      "reference": 6,
+      "loglik_a": -7.2599122524261475,
+      "loglik_b": -8.452790021896362,
+      "metadata": {
+        "true_category": "travel",
+        "predicted_category": "travel"
+      }
+    },
+    {
+      "item_id": "sib200_823",
+      "correct": true,
+      "score": 0.32903599739074707,
+      "prediction": 6,
+      "reference": 6,
+      "loglik_a": -8.943393468856812,
+      "loglik_b": -9.272429466247559,
+      "metadata": {
+        "true_category": "travel",
+        "predicted_category": "travel"
+      }
+    },
+    {
+      "item_id": "sib200_762",
+      "correct": true,
+      "score": 4.52654767036438,
+      "prediction": 6,
+      "reference": 6,
+      "loglik_a": -5.811832666397095,
+      "loglik_b": -10.338380336761475,
+      "metadata": {
+        "true_category": "travel",
+        "predicted_category": "travel"
+      }
+    },
+    {
+      "item_id": "sib200_932",
+      "correct": true,
+      "score": 3.9201672077178955,
+      "prediction": 6,
+      "reference": 6,
+      "loglik_a": -6.9230334758758545,
+      "loglik_b": -10.84320068359375,
+      "metadata": {
+        "true_category": "travel",
+        "predicted_category": "travel"
+      }
+    },
+    {
+      "item_id": "sib200_678",
+      "correct": false,
+      "score": 1.728071689605713,
+      "prediction": 3,
+      "reference": 6,
+      "loglik_a": -9.609188318252563,
+      "loglik_b": -11.337260007858276,
+      "metadata": {
+        "true_category": "travel",
+        "predicted_category": "politics"
+      }
+    },
+    {
+      "item_id": "sib200_822",
+      "correct": true,
+      "score": 3.6705172061920166,
+      "prediction": 6,
+      "reference": 6,
+      "loglik_a": -7.468445777893066,
+      "loglik_b": -11.138962984085083,
+      "metadata": {
+        "true_category": "travel",
+        "predicted_category": "travel"
+      }
+    },
+    {
+      "item_id": "sib200_1820",
+      "correct": true,
+      "score": 0.9832150936126709,
+      "prediction": 6,
+      "reference": 6,
+      "loglik_a": -8.703785181045532,
+      "loglik_b": -9.687000274658203,
+      "metadata": {
+        "true_category": "travel",
+        "predicted_category": "travel"
+      }
+    },
+    {
+      "item_id": "sib200_1947",
+      "correct": false,
+      "score": 1.6083407402038574,
+      "prediction": 2,
+      "reference": 6,
+      "loglik_a": -8.22435474395752,
+      "loglik_b": -9.832695484161377,
+      "metadata": {
+        "true_category": "travel",
+        "predicted_category": "health"
+      }
+    },
+    {
+      "item_id": "sib200_1713",
+      "correct": true,
+      "score": 4.498109817504883,
+      "prediction": 6,
+      "reference": 6,
+      "loglik_a": -6.2478766441345215,
+      "loglik_b": -10.745986461639404,
+      "metadata": {
+        "true_category": "travel",
+        "predicted_category": "travel"
+      }
+    },
+    {
+      "item_id": "sib200_731",
+      "correct": false,
+      "score": 1.166231632232666,
+      "prediction": 5,
+      "reference": 6,
+      "loglik_a": -8.631255149841309,
+      "loglik_b": -9.797486782073975,
+      "metadata": {
+        "true_category": "travel",
+        "predicted_category": "sports"
+      }
+    },
+    {
+      "item_id": "sib200_1808",
+      "correct": true,
+      "score": 3.141324043273926,
+      "prediction": 6,
+      "reference": 6,
+      "loglik_a": -5.281245708465576,
+      "loglik_b": -8.422569751739502,
+      "metadata": {
+        "true_category": "travel",
+        "predicted_category": "travel"
+      }
+    },
+    {
+      "item_id": "sib200_1929",
+      "correct": true,
+      "score": 1.0864298343658447,
+      "prediction": 6,
+      "reference": 6,
+      "loglik_a": -9.699307680130005,
+      "loglik_b": -10.78573751449585,
+      "metadata": {
+        "true_category": "travel",
+        "predicted_category": "travel"
+      }
+    },
+    {
+      "item_id": "sib200_131",
+      "correct": true,
+      "score": 1.494436264038086,
+      "prediction": 6,
+      "reference": 6,
+      "loglik_a": -8.520522594451904,
+      "loglik_b": -10.01495885848999,
+      "metadata": {
+        "true_category": "travel",
+        "predicted_category": "travel"
+      }
+    },
+    {
+      "item_id": "sib200_814",
+      "correct": false,
+      "score": 0.30408596992492676,
+      "prediction": 3,
+      "reference": 6,
+      "loglik_a": -8.744312286376953,
+      "loglik_b": -9.04839825630188,
+      "metadata": {
+        "true_category": "travel",
+        "predicted_category": "politics"
+      }
+    },
+    {
+      "item_id": "sib200_1799",
+      "correct": false,
+      "score": 1.9016742706298828,
+      "prediction": 3,
+      "reference": 6,
+      "loglik_a": -8.868405818939209,
+      "loglik_b": -10.770080089569092,
+      "metadata": {
+        "true_category": "travel",
+        "predicted_category": "politics"
+      }
+    },
+    {
+      "item_id": "sib200_1715",
+      "correct": true,
+      "score": 3.6932520866394043,
+      "prediction": 6,
+      "reference": 6,
+      "loglik_a": -6.9300713539123535,
+      "loglik_b": -10.623323440551758,
+      "metadata": {
+        "true_category": "travel",
+        "predicted_category": "travel"
+      }
+    },
+    {
+      "item_id": "sib200_1801",
+      "correct": false,
+      "score": 0.4581294059753418,
+      "prediction": 3,
+      "reference": 6,
+      "loglik_a": -10.507860898971558,
+      "loglik_b": -10.9659903049469,
+      "metadata": {
+        "true_category": "travel",
+        "predicted_category": "politics"
+      }
+    },
+    {
+      "item_id": "sib200_957",
+      "correct": true,
+      "score": 2.5380260944366455,
+      "prediction": 6,
+      "reference": 6,
+      "loglik_a": -6.897418260574341,
+      "loglik_b": -9.435444355010986,
+      "metadata": {
+        "true_category": "travel",
+        "predicted_category": "travel"
+      }
+    },
+    {
+      "item_id": "sib200_953",
+      "correct": true,
+      "score": 2.8726894855499268,
+      "prediction": 6,
+      "reference": 6,
+      "loglik_a": -6.440334320068359,
+      "loglik_b": -9.313023805618286,
+      "metadata": {
+        "true_category": "travel",
+        "predicted_category": "travel"
+      }
+    },
+    {
+      "item_id": "sib200_1334",
+      "correct": true,
+      "score": 0.050133705139160156,
+      "prediction": 6,
+      "reference": 6,
+      "loglik_a": -8.9665367603302,
+      "loglik_b": -9.01667046546936,
+      "metadata": {
+        "true_category": "travel",
+        "predicted_category": "travel"
+      }
+    },
+    {
+      "item_id": "sib200_931",
+      "correct": true,
+      "score": 0.5693874359130859,
+      "prediction": 6,
+      "reference": 6,
+      "loglik_a": -9.46992301940918,
+      "loglik_b": -10.039310455322266,
+      "metadata": {
+        "true_category": "travel",
+        "predicted_category": "travel"
+      }
+    },
+    {
+      "item_id": "sib200_855",
+      "correct": true,
+      "score": 3.3714170455932617,
+      "prediction": 6,
+      "reference": 6,
+      "loglik_a": -6.152499675750732,
+      "loglik_b": -9.523916721343994,
+      "metadata": {
+        "true_category": "travel",
+        "predicted_category": "travel"
+      }
+    },
+    {
+      "item_id": "sib200_1607",
+      "correct": false,
+      "score": 1.4292316436767578,
+      "prediction": 3,
+      "reference": 6,
+      "loglik_a": -8.165722370147705,
+      "loglik_b": -9.594954013824463,
+      "metadata": {
+        "true_category": "travel",
+        "predicted_category": "politics"
+      }
+    },
+    {
+      "item_id": "sib200_2004",
+      "correct": false,
+      "score": 0.3458061218261719,
+      "prediction": 3,
+      "reference": 6,
+      "loglik_a": -10.5010404586792,
+      "loglik_b": -10.846846580505371,
+      "metadata": {
+        "true_category": "travel",
+        "predicted_category": "politics"
+      }
+    },
+    {
+      "item_id": "sib200_677",
+      "correct": true,
+      "score": 0.20817923545837402,
+      "prediction": 6,
+      "reference": 6,
+      "loglik_a": -11.053899049758911,
+      "loglik_b": -11.262078285217285,
+      "metadata": {
+        "true_category": "travel",
+        "predicted_category": "travel"
+      }
+    },
+    {
+      "item_id": "sib200_1932",
+      "correct": true,
+      "score": 0.07182741165161133,
+      "prediction": 6,
+      "reference": 6,
+      "loglik_a": -8.995720624923706,
+      "loglik_b": -9.067548036575317,
+      "metadata": {
+        "true_category": "travel",
+        "predicted_category": "travel"
+      }
+    },
+    {
+      "item_id": "sib200_846",
+      "correct": true,
+      "score": 0.6774866580963135,
+      "prediction": 6,
+      "reference": 6,
+      "loglik_a": -8.962238073348999,
+      "loglik_b": -9.639724731445312,
+      "metadata": {
+        "true_category": "travel",
+        "predicted_category": "travel"
+      }
+    },
+    {
+      "item_id": "sib200_960",
+      "correct": true,
+      "score": 1.9024310111999512,
+      "prediction": 6,
+      "reference": 6,
+      "loglik_a": -7.191617488861084,
+      "loglik_b": -9.094048500061035,
+      "metadata": {
+        "true_category": "travel",
+        "predicted_category": "travel"
+      }
+    },
+    {
+      "item_id": "sib200_662",
+      "correct": true,
+      "score": 5.237412452697754,
+      "prediction": 6,
+      "reference": 6,
+      "loglik_a": -4.6635894775390625,
+      "loglik_b": -9.901001930236816,
+      "metadata": {
+        "true_category": "travel",
+        "predicted_category": "travel"
+      }
+    },
+    {
+      "item_id": "sib200_942",
+      "correct": true,
+      "score": 2.9076011180877686,
+      "prediction": 6,
+      "reference": 6,
+      "loglik_a": -8.404534101486206,
+      "loglik_b": -11.312135219573975,
+      "metadata": {
+        "true_category": "travel",
+        "predicted_category": "travel"
+      }
+    },
+    {
+      "item_id": "sib200_1894",
+      "correct": true,
+      "score": 2.776820182800293,
+      "prediction": 6,
+      "reference": 6,
+      "loglik_a": -6.734689235687256,
+      "loglik_b": -9.511509418487549,
+      "metadata": {
+        "true_category": "travel",
+        "predicted_category": "travel"
+      }
+    },
+    {
+      "item_id": "sib200_956",
+      "correct": true,
+      "score": 2.7104289531707764,
+      "prediction": 6,
+      "reference": 6,
+      "loglik_a": -6.9681994915008545,
+      "loglik_b": -9.67862844467163,
+      "metadata": {
+        "true_category": "travel",
+        "predicted_category": "travel"
+      }
+    },
+    {
+      "item_id": "sib200_1172",
+      "correct": true,
+      "score": 1.4543867111206055,
+      "prediction": 3,
+      "reference": 3,
+      "loglik_a": -10.432858943939209,
+      "loglik_b": -11.887245655059814,
+      "metadata": {
+        "true_category": "politics",
+        "predicted_category": "politics"
+      }
+    },
+    {
+      "item_id": "sib200_433",
+      "correct": true,
+      "score": 2.5484366416931152,
+      "prediction": 3,
+      "reference": 3,
+      "loglik_a": -9.260175228118896,
+      "loglik_b": -11.808611869812012,
+      "metadata": {
+        "true_category": "politics",
+        "predicted_category": "politics"
+      }
+    },
+    {
+      "item_id": "sib200_1162",
+      "correct": true,
+      "score": 2.456770420074463,
+      "prediction": 3,
+      "reference": 3,
+      "loglik_a": -8.842203140258789,
+      "loglik_b": -11.298973560333252,
+      "metadata": {
+        "true_category": "politics",
+        "predicted_category": "politics"
+      }
+    },
+    {
+      "item_id": "sib200_1320",
+      "correct": true,
+      "score": 2.8511438369750977,
+      "prediction": 3,
+      "reference": 3,
+      "loglik_a": -7.657818794250488,
+      "loglik_b": -10.508962631225586,
+      "metadata": {
+        "true_category": "politics",
+        "predicted_category": "politics"
+      }
+    },
+    {
+      "item_id": "sib200_181",
+      "correct": true,
+      "score": 3.2845640182495117,
+      "prediction": 3,
+      "reference": 3,
+      "loglik_a": -10.166473865509033,
+      "loglik_b": -13.451037883758545,
+      "metadata": {
+        "true_category": "politics",
+        "predicted_category": "politics"
+      }
+    },
+    {
+      "item_id": "sib200_963",
+      "correct": true,
+      "score": 2.0716614723205566,
+      "prediction": 3,
+      "reference": 3,
+      "loglik_a": -9.378328323364258,
+      "loglik_b": -11.449989795684814,
+      "metadata": {
+        "true_category": "politics",
+        "predicted_category": "politics"
+      }
+    },
+    {
+      "item_id": "sib200_1068",
+      "correct": true,
+      "score": 2.52701997756958,
+      "prediction": 3,
+      "reference": 3,
+      "loglik_a": -7.993971347808838,
+      "loglik_b": -10.520991325378418,
+      "metadata": {
+        "true_category": "politics",
+        "predicted_category": "politics"
+      }
+    },
+    {
+      "item_id": "sib200_284",
+      "correct": true,
+      "score": 1.4256224632263184,
+      "prediction": 3,
+      "reference": 3,
+      "loglik_a": -9.288147449493408,
+      "loglik_b": -10.713769912719727,
+      "metadata": {
+        "true_category": "politics",
+        "predicted_category": "politics"
+      }
+    },
+    {
+      "item_id": "sib200_1868",
+      "correct": true,
+      "score": 3.361345052719116,
+      "prediction": 3,
+      "reference": 3,
+      "loglik_a": -6.8805992603302,
+      "loglik_b": -10.241944313049316,
+      "metadata": {
+        "true_category": "politics",
+        "predicted_category": "politics"
+      }
+    },
+    {
+      "item_id": "sib200_1015",
+      "correct": true,
+      "score": 4.402132034301758,
+      "prediction": 3,
+      "reference": 3,
+      "loglik_a": -7.662670135498047,
+      "loglik_b": -12.064802169799805,
+      "metadata": {
+        "true_category": "politics",
+        "predicted_category": "politics"
+      }
+    },
+    {
+      "item_id": "sib200_1023",
+      "correct": false,
+      "score": 1.6983952522277832,
+      "prediction": 6,
+      "reference": 3,
+      "loglik_a": -10.012726306915283,
+      "loglik_b": -11.711121559143066,
+      "metadata": {
+        "true_category": "politics",
+        "predicted_category": "travel"
+      }
+    },
+    {
+      "item_id": "sib200_1545",
+      "correct": true,
+      "score": 3.3456692695617676,
+      "prediction": 3,
+      "reference": 3,
+      "loglik_a": -7.840124607086182,
+      "loglik_b": -11.18579387664795,
+      "metadata": {
+        "true_category": "politics",
+        "predicted_category": "politics"
+      }
+    },
+    {
+      "item_id": "sib200_300",
+      "correct": true,
+      "score": 2.4541356563568115,
+      "prediction": 3,
+      "reference": 3,
+      "loglik_a": -8.889008045196533,
+      "loglik_b": -11.343143701553345,
+      "metadata": {
+        "true_category": "politics",
+        "predicted_category": "politics"
+      }
+    },
+    {
+      "item_id": "sib200_1565",
+      "correct": true,
+      "score": 2.148256301879883,
+      "prediction": 3,
+      "reference": 3,
+      "loglik_a": -8.237865447998047,
+      "loglik_b": -10.38612174987793,
+      "metadata": {
+        "true_category": "politics",
+        "predicted_category": "politics"
+      }
+    },
+    {
+      "item_id": "sib200_8",
+      "correct": true,
+      "score": 1.9620475769042969,
+      "prediction": 3,
+      "reference": 3,
+      "loglik_a": -8.770927429199219,
+      "loglik_b": -10.732975006103516,
+      "metadata": {
+        "true_category": "politics",
+        "predicted_category": "politics"
+      }
+    },
+    {
+      "item_id": "sib200_489",
+      "correct": true,
+      "score": 2.746825695037842,
+      "prediction": 3,
+      "reference": 3,
+      "loglik_a": -8.945935249328613,
+      "loglik_b": -11.692760944366455,
+      "metadata": {
+        "true_category": "politics",
+        "predicted_category": "politics"
+      }
+    },
+    {
+      "item_id": "sib200_1543",
+      "correct": true,
+      "score": 0.5904550552368164,
+      "prediction": 3,
+      "reference": 3,
+      "loglik_a": -10.083532810211182,
+      "loglik_b": -10.673987865447998,
+      "metadata": {
+        "true_category": "politics",
+        "predicted_category": "politics"
+      }
+    },
+    {
+      "item_id": "sib200_1296",
+      "correct": true,
+      "score": 4.039427757263184,
+      "prediction": 3,
+      "reference": 3,
+      "loglik_a": -6.36049222946167,
+      "loglik_b": -10.399919986724854,
+      "metadata": {
+        "true_category": "politics",
+        "predicted_category": "politics"
+      }
+    },
+    {
+      "item_id": "sib200_1289",
+      "correct": true,
+      "score": 1.4222500324249268,
+      "prediction": 3,
+      "reference": 3,
+      "loglik_a": -9.82897162437439,
+      "loglik_b": -11.251221656799316,
+      "metadata": {
+        "true_category": "politics",
+        "predicted_category": "politics"
+      }
+    },
+    {
+      "item_id": "sib200_1413",
+      "correct": true,
+      "score": 4.141748428344727,
+      "prediction": 3,
+      "reference": 3,
+      "loglik_a": -8.023138761520386,
+      "loglik_b": -12.164887189865112,
+      "metadata": {
+        "true_category": "politics",
+        "predicted_category": "politics"
+      }
+    },
+    {
+      "item_id": "sib200_1161",
+      "correct": true,
+      "score": 3.850701332092285,
+      "prediction": 3,
+      "reference": 3,
+      "loglik_a": -7.397321701049805,
+      "loglik_b": -11.24802303314209,
+      "metadata": {
+        "true_category": "politics",
+        "predicted_category": "politics"
+      }
+    },
+    {
+      "item_id": "sib200_1067",
+      "correct": true,
+      "score": 2.275400400161743,
+      "prediction": 3,
+      "reference": 3,
+      "loglik_a": -8.371254920959473,
+      "loglik_b": -10.646655321121216,
+      "metadata": {
+        "true_category": "politics",
+        "predicted_category": "politics"
+      }
+    },
+    {
+      "item_id": "sib200_1440",
+      "correct": true,
+      "score": 2.3666458129882812,
+      "prediction": 3,
+      "reference": 3,
+      "loglik_a": -9.39476728439331,
+      "loglik_b": -11.761413097381592,
+      "metadata": {
+        "true_category": "politics",
+        "predicted_category": "politics"
+      }
+    },
+    {
+      "item_id": "sib200_1937",
+      "correct": true,
+      "score": 0.9066627025604248,
+      "prediction": 3,
+      "reference": 3,
+      "loglik_a": -8.984013557434082,
+      "loglik_b": -9.890676259994507,
+      "metadata": {
+        "true_category": "politics",
+        "predicted_category": "politics"
+      }
+    },
+    {
+      "item_id": "sib200_168",
+      "correct": true,
+      "score": 0.8525638580322266,
+      "prediction": 3,
+      "reference": 3,
+      "loglik_a": -10.588142395019531,
+      "loglik_b": -11.440706253051758,
+      "metadata": {
+        "true_category": "politics",
+        "predicted_category": "politics"
+      }
+    },
+    {
+      "item_id": "sib200_1055",
+      "correct": true,
+      "score": 1.4456262588500977,
+      "prediction": 3,
+      "reference": 3,
+      "loglik_a": -10.188185691833496,
+      "loglik_b": -11.633811950683594,
+      "metadata": {
+        "true_category": "politics",
+        "predicted_category": "politics"
+      }
+    },
+    {
+      "item_id": "sib200_1319",
+      "correct": true,
+      "score": 3.6652889251708984,
+      "prediction": 3,
+      "reference": 3,
+      "loglik_a": -8.596825122833252,
+      "loglik_b": -12.26211404800415,
+      "metadata": {
+        "true_category": "politics",
+        "predicted_category": "politics"
+      }
+    },
+    {
+      "item_id": "sib200_92",
+      "correct": true,
+      "score": 0.5408358573913574,
+      "prediction": 3,
+      "reference": 3,
+      "loglik_a": -11.173886060714722,
+      "loglik_b": -11.714721918106079,
+      "metadata": {
+        "true_category": "politics",
+        "predicted_category": "politics"
+      }
+    },
+    {
+      "item_id": "sib200_1189",
+      "correct": true,
+      "score": 4.147683143615723,
+      "prediction": 3,
+      "reference": 3,
+      "loglik_a": -6.520402908325195,
+      "loglik_b": -10.668086051940918,
+      "metadata": {
+        "true_category": "politics",
+        "predicted_category": "politics"
+      }
+    },
+    {
+      "item_id": "sib200_1295",
+      "correct": true,
+      "score": 0.7807106971740723,
+      "prediction": 3,
+      "reference": 3,
+      "loglik_a": -10.041679382324219,
+      "loglik_b": -10.822390079498291,
+      "metadata": {
+        "true_category": "politics",
+        "predicted_category": "politics"
+      }
+    },
+    {
+      "item_id": "sib200_1323",
+      "correct": true,
+      "score": 1.054657220840454,
+      "prediction": 5,
+      "reference": 5,
+      "loglik_a": -8.514143705368042,
+      "loglik_b": -9.568800926208496,
+      "metadata": {
+        "true_category": "sports",
+        "predicted_category": "sports"
+      }
+    },
+    {
+      "item_id": "sib200_308",
+      "correct": true,
+      "score": 2.115248918533325,
+      "prediction": 5,
+      "reference": 5,
+      "loglik_a": -7.841232538223267,
+      "loglik_b": -9.956481456756592,
+      "metadata": {
+        "true_category": "sports",
+        "predicted_category": "sports"
+      }
+    },
+    {
+      "item_id": "sib200_215",
+      "correct": true,
+      "score": 1.8423008918762207,
+      "prediction": 5,
+      "reference": 5,
+      "loglik_a": -7.491800308227539,
+      "loglik_b": -9.33410120010376,
+      "metadata": {
+        "true_category": "sports",
+        "predicted_category": "sports"
+      }
+    },
+    {
+      "item_id": "sib200_1748",
+      "correct": false,
+      "score": 0.8686065673828125,
+      "prediction": 6,
+      "reference": 5,
+      "loglik_a": -10.857495546340942,
+      "loglik_b": -11.726102113723755,
+      "metadata": {
+        "true_category": "sports",
+        "predicted_category": "travel"
+      }
+    },
+    {
+      "item_id": "sib200_6",
+      "correct": false,
+      "score": 0.9948229789733887,
+      "prediction": 3,
+      "reference": 5,
+      "loglik_a": -8.89087724685669,
+      "loglik_b": -9.885700225830078,
+      "metadata": {
+        "true_category": "sports",
+        "predicted_category": "politics"
+      }
+    },
+    {
+      "item_id": "sib200_552",
+      "correct": true,
+      "score": 0.044820308685302734,
+      "prediction": 5,
+      "reference": 5,
+      "loglik_a": -6.951520681381226,
+      "loglik_b": -6.996340990066528,
+      "metadata": {
+        "true_category": "sports",
+        "predicted_category": "sports"
+      }
+    },
+    {
+      "item_id": "sib200_159",
+      "correct": false,
+      "score": 0.31371307373046875,
+      "prediction": 3,
+      "reference": 5,
+      "loglik_a": -9.171875715255737,
+      "loglik_b": -9.485588788986206,
+      "metadata": {
+        "true_category": "sports",
+        "predicted_category": "politics"
+      }
+    },
+    {
+      "item_id": "sib200_11",
+      "correct": true,
+      "score": 1.7134861946105957,
+      "prediction": 5,
+      "reference": 5,
+      "loglik_a": -9.739794969558716,
+      "loglik_b": -11.453281164169312,
+      "metadata": {
+        "true_category": "sports",
+        "predicted_category": "sports"
+      }
+    },
+    {
+      "item_id": "sib200_184",
+      "correct": true,
+      "score": 0.3335285186767578,
+      "prediction": 5,
+      "reference": 5,
+      "loglik_a": -8.342305660247803,
+      "loglik_b": -8.67583417892456,
+      "metadata": {
+        "true_category": "sports",
+        "predicted_category": "sports"
+      }
+    },
+    {
+      "item_id": "sib200_1335",
+      "correct": true,
+      "score": 0.08572101593017578,
+      "prediction": 5,
+      "reference": 5,
+      "loglik_a": -9.81636643409729,
+      "loglik_b": -9.902087450027466,
+      "metadata": {
+        "true_category": "sports",
+        "predicted_category": "sports"
+      }
+    },
+    {
+      "item_id": "sib200_1317",
+      "correct": false,
+      "score": 0.8255605697631836,
+      "prediction": 3,
+      "reference": 5,
+      "loglik_a": -9.622378826141357,
+      "loglik_b": -10.447939395904541,
+      "metadata": {
+        "true_category": "sports",
+        "predicted_category": "politics"
+      }
+    },
+    {
+      "item_id": "sib200_1200",
+      "correct": true,
+      "score": 1.6557388305664062,
+      "prediction": 5,
+      "reference": 5,
+      "loglik_a": -8.04549264907837,
+      "loglik_b": -9.701231479644775,
+      "metadata": {
+        "true_category": "sports",
+        "predicted_category": "sports"
+      }
+    },
+    {
+      "item_id": "sib200_1750",
+      "correct": true,
+      "score": 0.3963737487792969,
+      "prediction": 5,
+      "reference": 5,
+      "loglik_a": -8.494710922241211,
+      "loglik_b": -8.891084671020508,
+      "metadata": {
+        "true_category": "sports",
+        "predicted_category": "sports"
+      }
+    },
+    {
+      "item_id": "sib200_1149",
+      "correct": true,
+      "score": 1.3025929927825928,
+      "prediction": 5,
+      "reference": 5,
+      "loglik_a": -8.059053897857666,
+      "loglik_b": -9.361646890640259,
+      "metadata": {
+        "true_category": "sports",
+        "predicted_category": "sports"
+      }
+    },
+    {
+      "item_id": "sib200_1199",
+      "correct": true,
+      "score": 1.5083844661712646,
+      "prediction": 5,
+      "reference": 5,
+      "loglik_a": -9.909128189086914,
+      "loglik_b": -11.417512655258179,
+      "metadata": {
+        "true_category": "sports",
+        "predicted_category": "sports"
+      }
+    },
+    {
+      "item_id": "sib200_1177",
+      "correct": true,
+      "score": 0.616490364074707,
+      "prediction": 5,
+      "reference": 5,
+      "loglik_a": -10.17775821685791,
+      "loglik_b": -10.794248580932617,
+      "metadata": {
+        "true_category": "sports",
+        "predicted_category": "sports"
+      }
+    },
+    {
+      "item_id": "sib200_1853",
+      "correct": true,
+      "score": 2.08916974067688,
+      "prediction": 5,
+      "reference": 5,
+      "loglik_a": -7.183633804321289,
+      "loglik_b": -9.272803544998169,
+      "metadata": {
+        "true_category": "sports",
+        "predicted_category": "sports"
+      }
+    },
+    {
+      "item_id": "sib200_158",
+      "correct": false,
+      "score": 0.5485799312591553,
+      "prediction": 3,
+      "reference": 5,
+      "loglik_a": -9.62329626083374,
+      "loglik_b": -10.171876192092896,
+      "metadata": {
+        "true_category": "sports",
+        "predicted_category": "politics"
+      }
+    },
+    {
+      "item_id": "sib200_809",
+      "correct": false,
+      "score": 1.1659300327301025,
+      "prediction": 6,
+      "reference": 5,
+      "loglik_a": -8.276757001876831,
+      "loglik_b": -9.442687034606934,
+      "metadata": {
+        "true_category": "sports",
+        "predicted_category": "travel"
+      }
+    },
+    {
+      "item_id": "sib200_1062",
+      "correct": true,
+      "score": 2.4437408447265625,
+      "prediction": 5,
+      "reference": 5,
+      "loglik_a": -7.904847145080566,
+      "loglik_b": -10.348587989807129,
+      "metadata": {
+        "true_category": "sports",
+        "predicted_category": "sports"
+      }
+    },
+    {
+      "item_id": "sib200_1417",
+      "correct": true,
+      "score": 2.9076902866363525,
+      "prediction": 5,
+      "reference": 5,
+      "loglik_a": -6.375317335128784,
+      "loglik_b": -9.283007621765137,
+      "metadata": {
+        "true_category": "sports",
+        "predicted_category": "sports"
+      }
+    },
+    {
+      "item_id": "sib200_78",
+      "correct": true,
+      "score": 0.7340247631072998,
+      "prediction": 5,
+      "reference": 5,
+      "loglik_a": -9.308722734451294,
+      "loglik_b": -10.042747497558594,
+      "metadata": {
+        "true_category": "sports",
+        "predicted_category": "sports"
+      }
+    },
+    {
+      "item_id": "sib200_1238",
+      "correct": true,
+      "score": 1.202955722808838,
+      "prediction": 5,
+      "reference": 5,
+      "loglik_a": -9.4271821975708,
+      "loglik_b": -10.630137920379639,
+      "metadata": {
+        "true_category": "sports",
+        "predicted_category": "sports"
+      }
+    },
+    {
+      "item_id": "sib200_551",
+      "correct": false,
+      "score": 1.119386911392212,
+      "prediction": 2,
+      "reference": 5,
+      "loglik_a": -5.645171165466309,
+      "loglik_b": -6.7645580768585205,
+      "metadata": {
+        "true_category": "sports",
+        "predicted_category": "health"
+      }
+    },
+    {
+      "item_id": "sib200_1324",
+      "correct": false,
+      "score": 0.3103904724121094,
+      "prediction": 3,
+      "reference": 5,
+      "loglik_a": -9.768056392669678,
+      "loglik_b": -10.078446865081787,
+      "metadata": {
+        "true_category": "sports",
+        "predicted_category": "politics"
+      }
+    },
+    {
+      "item_id": "sib200_1584",
+      "correct": true,
+      "score": 0.37807559967041016,
+      "prediction": 2,
+      "reference": 2,
+      "loglik_a": -9.526955127716064,
+      "loglik_b": -9.905030727386475,
+      "metadata": {
+        "true_category": "health",
+        "predicted_category": "health"
+      }
+    },
+    {
+      "item_id": "sib200_803",
+      "correct": false,
+      "score": 4.6713690757751465,
+      "prediction": 3,
+      "reference": 2,
+      "loglik_a": -9.018835067749023,
+      "loglik_b": -13.69020414352417,
+      "metadata": {
+        "true_category": "health",
+        "predicted_category": "politics"
+      }
+    },
+    {
+      "item_id": "sib200_564",
+      "correct": true,
+      "score": 0.4949054718017578,
+      "prediction": 2,
+      "reference": 2,
+      "loglik_a": -10.939591884613037,
+      "loglik_b": -11.434497356414795,
+      "metadata": {
+        "true_category": "health",
+        "predicted_category": "health"
+      }
+    },
+    {
+      "item_id": "sib200_1482",
+      "correct": true,
+      "score": 1.6655116081237793,
+      "prediction": 2,
+      "reference": 2,
+      "loglik_a": -5.703542709350586,
+      "loglik_b": -7.369054317474365,
+      "metadata": {
+        "true_category": "health",
+        "predicted_category": "health"
+      }
+    },
+    {
+      "item_id": "sib200_1",
+      "correct": true,
+      "score": 1.218590259552002,
+      "prediction": 2,
+      "reference": 2,
+      "loglik_a": -9.215818405151367,
+      "loglik_b": -10.43440866470337,
+      "metadata": {
+        "true_category": "health",
+        "predicted_category": "health"
+      }
+    },
+    {
+      "item_id": "sib200_998",
+      "correct": true,
+      "score": 2.0677011013031006,
+      "prediction": 2,
+      "reference": 2,
+      "loglik_a": -8.259624004364014,
+      "loglik_b": -10.327325105667114,
+      "metadata": {
+        "true_category": "health",
+        "predicted_category": "health"
+      }
+    },
+    {
+      "item_id": "sib200_511",
+      "correct": true,
+      "score": 2.035946846008301,
+      "prediction": 2,
+      "reference": 2,
+      "loglik_a": -6.845759391784668,
+      "loglik_b": -8.881706237792969,
+      "metadata": {
+        "true_category": "health",
+        "predicted_category": "health"
+      }
+    },
+    {
+      "item_id": "sib200_138",
+      "correct": true,
+      "score": 0.3070831298828125,
+      "prediction": 2,
+      "reference": 2,
+      "loglik_a": -9.374604225158691,
+      "loglik_b": -9.681687355041504,
+      "metadata": {
+        "true_category": "health",
+        "predicted_category": "health"
+      }
+    },
+    {
+      "item_id": "sib200_520",
+      "correct": true,
+      "score": 0.34924936294555664,
+      "prediction": 2,
+      "reference": 2,
+      "loglik_a": -10.478041172027588,
+      "loglik_b": -10.827290534973145,
+      "metadata": {
+        "true_category": "health",
+        "predicted_category": "health"
+      }
+    },
+    {
+      "item_id": "sib200_1226",
+      "correct": false,
+      "score": 0.9930787086486816,
+      "prediction": 5,
+      "reference": 2,
+      "loglik_a": -9.049034118652344,
+      "loglik_b": -10.042112827301025,
+      "metadata": {
+        "true_category": "health",
+        "predicted_category": "sports"
+      }
+    },
+    {
+      "item_id": "sib200_1526",
+      "correct": true,
+      "score": 0.2805910110473633,
+      "prediction": 2,
+      "reference": 2,
+      "loglik_a": -8.499739646911621,
+      "loglik_b": -8.780330657958984,
+      "metadata": {
+        "true_category": "health",
+        "predicted_category": "health"
+      }
+    },
+    {
+      "item_id": "sib200_1153",
+      "correct": true,
+      "score": 0.21576166152954102,
+      "prediction": 2,
+      "reference": 2,
+      "loglik_a": -9.700397729873657,
+      "loglik_b": -9.916159391403198,
+      "metadata": {
+        "true_category": "health",
+        "predicted_category": "health"
+      }
+    },
+    {
+      "item_id": "sib200_1208",
+      "correct": false,
+      "score": 0.8507394790649414,
+      "prediction": 3,
+      "reference": 2,
+      "loglik_a": -10.647422790527344,
+      "loglik_b": -11.498162269592285,
+      "metadata": {
+        "true_category": "health",
+        "predicted_category": "politics"
+      }
+    },
+    {
+      "item_id": "sib200_1204",
+      "correct": false,
+      "score": 2.3147435188293457,
+      "prediction": 3,
+      "reference": 2,
+      "loglik_a": -9.573944091796875,
+      "loglik_b": -11.88868761062622,
+      "metadata": {
+        "true_category": "health",
+        "predicted_category": "politics"
+      }
+    },
+    {
+      "item_id": "sib200_1822",
+      "correct": true,
+      "score": 1.3434970378875732,
+      "prediction": 2,
+      "reference": 2,
+      "loglik_a": -8.95894742012024,
+      "loglik_b": -10.302444458007812,
+      "metadata": {
+        "true_category": "health",
+        "predicted_category": "health"
+      }
+    },
+    {
+      "item_id": "sib200_510",
+      "correct": false,
+      "score": 0.6131103038787842,
+      "prediction": 5,
+      "reference": 2,
+      "loglik_a": -8.860471963882446,
+      "loglik_b": -9.47358226776123,
+      "metadata": {
+        "true_category": "health",
+        "predicted_category": "sports"
+      }
+    },
+    {
+      "item_id": "sib200_1097",
+      "correct": false,
+      "score": 0.7812948226928711,
+      "prediction": 3,
+      "reference": 2,
+      "loglik_a": -9.44212007522583,
+      "loglik_b": -10.223414897918701,
+      "metadata": {
+        "true_category": "health",
+        "predicted_category": "politics"
+      }
+    },
+    {
+      "item_id": "sib200_1129",
+      "correct": false,
+      "score": 1.5806632041931152,
+      "prediction": 3,
+      "reference": 2,
+      "loglik_a": -9.985291719436646,
+      "loglik_b": -11.56595492362976,
+      "metadata": {
+        "true_category": "health",
+        "predicted_category": "politics"
+      }
+    },
+    {
+      "item_id": "sib200_495",
+      "correct": false,
+      "score": 0.21178340911865234,
+      "prediction": 3,
+      "reference": 2,
+      "loglik_a": -8.834431648254395,
+      "loglik_b": -9.046215057373047,
+      "metadata": {
+        "true_category": "health",
+        "predicted_category": "politics"
+      }
+    },
+    {
+      "item_id": "sib200_1279",
+      "correct": true,
+      "score": 0.9928631782531738,
+      "prediction": 2,
+      "reference": 2,
+      "loglik_a": -10.251670360565186,
+      "loglik_b": -11.24453353881836,
+      "metadata": {
+        "true_category": "health",
+        "predicted_category": "health"
+      }
+    },
+    {
+      "item_id": "sib200_997",
+      "correct": false,
+      "score": 0.1844496726989746,
+      "prediction": 5,
+      "reference": 2,
+      "loglik_a": -10.76177978515625,
+      "loglik_b": -10.946229457855225,
+      "metadata": {
+        "true_category": "health",
+        "predicted_category": "sports"
+      }
+    },
+    {
+      "item_id": "sib200_1576",
+      "correct": false,
+      "score": 1.8757963180541992,
+      "prediction": 3,
+      "reference": 2,
+      "loglik_a": -9.714931964874268,
+      "loglik_b": -11.590728282928467,
+      "metadata": {
+        "true_category": "health",
+        "predicted_category": "politics"
+      }
+    },
+    {
+      "item_id": "sib200_1187",
+      "correct": false,
+      "score": 0.8363258838653564,
+      "prediction": 5,
+      "reference": 0,
+      "loglik_a": -8.973408937454224,
+      "loglik_b": -9.80973482131958,
+      "metadata": {
+        "true_category": "entertainment",
+        "predicted_category": "sports"
+      }
+    },
+    {
+      "item_id": "sib200_1221",
+      "correct": false,
+      "score": 0.6335816383361816,
+      "prediction": 3,
+      "reference": 0,
+      "loglik_a": -10.367761135101318,
+      "loglik_b": -11.0013427734375,
+      "metadata": {
+        "true_category": "entertainment",
+        "predicted_category": "politics"
+      }
+    },
+    {
+      "item_id": "sib200_1791",
+      "correct": false,
+      "score": 0.06023073196411133,
+      "prediction": 6,
+      "reference": 0,
+      "loglik_a": -9.223061323165894,
+      "loglik_b": -9.283292055130005,
+      "metadata": {
+        "true_category": "entertainment",
+        "predicted_category": "travel"
+      }
+    },
+    {
+      "item_id": "sib200_777",
+      "correct": false,
+      "score": 0.43068790435791016,
+      "prediction": 5,
+      "reference": 0,
+      "loglik_a": -9.62961196899414,
+      "loglik_b": -10.06029987335205,
+      "metadata": {
+        "true_category": "entertainment",
+        "predicted_category": "sports"
+      }
+    },
+    {
+      "item_id": "sib200_668",
+      "correct": false,
+      "score": 1.5918221473693848,
+      "prediction": 3,
+      "reference": 0,
+      "loglik_a": -7.029834270477295,
+      "loglik_b": -8.62165641784668,
+      "metadata": {
+        "true_category": "entertainment",
+        "predicted_category": "politics"
+      }
+    },
+    {
+      "item_id": "sib200_38",
+      "correct": false,
+      "score": 0.30750560760498047,
+      "prediction": 5,
+      "reference": 0,
+      "loglik_a": -10.731185913085938,
+      "loglik_b": -11.038691520690918,
+      "metadata": {
+        "true_category": "entertainment",
+        "predicted_category": "sports"
+      }
+    },
+    {
+      "item_id": "sib200_1058",
+      "correct": false,
+      "score": 0.013932228088378906,
+      "prediction": 6,
+      "reference": 0,
+      "loglik_a": -10.13869571685791,
+      "loglik_b": -10.152627944946289,
+      "metadata": {
+        "true_category": "entertainment",
+        "predicted_category": "travel"
+      }
+    },
+    {
+      "item_id": "sib200_414",
+      "correct": false,
+      "score": 1.9269795417785645,
+      "prediction": 3,
+      "reference": 0,
+      "loglik_a": -8.368588924407959,
+      "loglik_b": -10.295568466186523,
+      "metadata": {
+        "true_category": "entertainment",
+        "predicted_category": "politics"
+      }
+    },
+    {
+      "item_id": "sib200_39",
+      "correct": false,
+      "score": 0.42472362518310547,
+      "prediction": 5,
+      "reference": 0,
+      "loglik_a": -9.50456714630127,
+      "loglik_b": -9.929290771484375,
+      "metadata": {
+        "true_category": "entertainment",
+        "predicted_category": "sports"
+      }
+    },
+    {
+      "item_id": "sib200_480",
+      "correct": false,
+      "score": 1.1989049911499023,
+      "prediction": 2,
+      "reference": 0,
+      "loglik_a": -9.595752716064453,
+      "loglik_b": -10.794657707214355,
+      "metadata": {
+        "true_category": "entertainment",
+        "predicted_category": "health"
+      }
+    },
+    {
+      "item_id": "sib200_1896",
+      "correct": false,
+      "score": 2.694852828979492,
+      "prediction": 3,
+      "reference": 0,
+      "loglik_a": -9.778227806091309,
+      "loglik_b": -12.4730806350708,
+      "metadata": {
+        "true_category": "entertainment",
+        "predicted_category": "politics"
+      }
+    },
+    {
+      "item_id": "sib200_1602",
+      "correct": false,
+      "score": 1.6472716331481934,
+      "prediction": 6,
+      "reference": 0,
+      "loglik_a": -6.748440265655518,
+      "loglik_b": -8.395711898803711,
+      "metadata": {
+        "true_category": "entertainment",
+        "predicted_category": "travel"
+      }
+    },
+    {
+      "item_id": "sib200_1898",
+      "correct": false,
+      "score": 0.9899482727050781,
+      "prediction": 3,
+      "reference": 0,
+      "loglik_a": -9.459503173828125,
+      "loglik_b": -10.449451446533203,
+      "metadata": {
+        "true_category": "entertainment",
+        "predicted_category": "politics"
+      }
+    },
+    {
+      "item_id": "sib200_1797",
+      "correct": false,
+      "score": 0.26941704750061035,
+      "prediction": 6,
+      "reference": 0,
+      "loglik_a": -9.041014432907104,
+      "loglik_b": -9.310431480407715,
+      "metadata": {
+        "true_category": "entertainment",
+        "predicted_category": "travel"
+      }
+    },
+    {
+      "item_id": "sib200_344",
+      "correct": false,
+      "score": 0.029932737350463867,
+      "prediction": 3,
+      "reference": 0,
+      "loglik_a": -8.34889817237854,
+      "loglik_b": -8.378830909729004,
+      "metadata": {
+        "true_category": "entertainment",
+        "predicted_category": "politics"
+      }
+    },
+    {
+      "item_id": "sib200_1209",
+      "correct": false,
+      "score": 0.31795406341552734,
+      "prediction": 3,
+      "reference": 0,
+      "loglik_a": -9.201020240783691,
+      "loglik_b": -9.518974304199219,
+      "metadata": {
+        "true_category": "entertainment",
+        "predicted_category": "politics"
+      }
+    },
+    {
+      "item_id": "sib200_1235",
+      "correct": false,
+      "score": 0.7480783462524414,
+      "prediction": 3,
+      "reference": 0,
+      "loglik_a": -8.949017524719238,
+      "loglik_b": -9.69709587097168,
+      "metadata": {
+        "true_category": "entertainment",
+        "predicted_category": "politics"
+      }
+    },
+    {
+      "item_id": "sib200_309",
+      "correct": false,
+      "score": 0.46563148498535156,
+      "prediction": 3,
+      "reference": 0,
+      "loglik_a": -10.407050132751465,
+      "loglik_b": -10.872681617736816,
+      "metadata": {
+        "true_category": "entertainment",
+        "predicted_category": "politics"
+      }
+    },
+    {
+      "item_id": "sib200_1020",
+      "correct": false,
+      "score": 0.98016357421875,
+      "prediction": 3,
+      "reference": 0,
+      "loglik_a": -9.2345552444458,
+      "loglik_b": -10.21471881866455,
+      "metadata": {
+        "true_category": "entertainment",
+        "predicted_category": "politics"
+      }
+    },
+    {
+      "item_id": "sib200_1648",
+      "correct": false,
+      "score": 1.476048231124878,
+      "prediction": 3,
+      "reference": 1,
+      "loglik_a": -8.245402097702026,
+      "loglik_b": -9.721450328826904,
+      "metadata": {
+        "true_category": "geography",
+        "predicted_category": "politics"
+      }
+    },
+    {
+      "item_id": "sib200_1690",
+      "correct": false,
+      "score": 0.08702921867370605,
+      "prediction": 6,
+      "reference": 1,
+      "loglik_a": -9.85169005393982,
+      "loglik_b": -9.938719272613525,
+      "metadata": {
+        "true_category": "geography",
+        "predicted_category": "travel"
+      }
+    },
+    {
+      "item_id": "sib200_1903",
+      "correct": false,
+      "score": 0.3037097454071045,
+      "prediction": 3,
+      "reference": 1,
+      "loglik_a": -9.16681170463562,
+      "loglik_b": -9.470521450042725,
+      "metadata": {
+        "true_category": "geography",
+        "predicted_category": "politics"
+      }
+    },
+    {
+      "item_id": "sib200_891",
+      "correct": false,
+      "score": 2.9592180252075195,
+      "prediction": 6,
+      "reference": 1,
+      "loglik_a": -6.2868757247924805,
+      "loglik_b": -9.24609375,
+      "metadata": {
+        "true_category": "geography",
+        "predicted_category": "travel"
+      }
+    },
+    {
+      "item_id": "sib200_706",
+      "correct": false,
+      "score": 2.810718536376953,
+      "prediction": 6,
+      "reference": 1,
+      "loglik_a": -8.410070419311523,
+      "loglik_b": -11.220788955688477,
+      "metadata": {
+        "true_category": "geography",
+        "predicted_category": "travel"
+      }
+    },
+    {
+      "item_id": "sib200_117",
+      "correct": false,
+      "score": 1.3094322681427002,
+      "prediction": 3,
+      "reference": 1,
+      "loglik_a": -12.223203420639038,
+      "loglik_b": -13.532635688781738,
+      "metadata": {
+        "true_category": "geography",
+        "predicted_category": "politics"
+      }
+    },
+    {
+      "item_id": "sib200_1459",
+      "correct": false,
+      "score": 1.6032142639160156,
+      "prediction": 3,
+      "reference": 1,
+      "loglik_a": -9.467894077301025,
+      "loglik_b": -11.071108341217041,
+      "metadata": {
+        "true_category": "geography",
+        "predicted_category": "politics"
+      }
+    },
+    {
+      "item_id": "sib200_400",
+      "correct": false,
+      "score": 0.5889143943786621,
+      "prediction": 3,
+      "reference": 1,
+      "loglik_a": -9.102689743041992,
+      "loglik_b": -9.691604137420654,
+      "metadata": {
+        "true_category": "geography",
+        "predicted_category": "politics"
+      }
+    },
+    {
+      "item_id": "sib200_139",
+      "correct": false,
+      "score": 1.433980941772461,
+      "prediction": 3,
+      "reference": 1,
+      "loglik_a": -10.523118734359741,
+      "loglik_b": -11.957099676132202,
+      "metadata": {
+        "true_category": "geography",
+        "predicted_category": "politics"
+      }
+    },
+    {
+      "item_id": "sib200_429",
+      "correct": true,
+      "score": 0.3948948383331299,
+      "prediction": 1,
+      "reference": 1,
+      "loglik_a": -8.576117753982544,
+      "loglik_b": -8.971012592315674,
+      "metadata": {
+        "true_category": "geography",
+        "predicted_category": "geography"
+      }
+    },
+    {
+      "item_id": "sib200_1900",
+      "correct": false,
+      "score": 0.16234040260314941,
+      "prediction": 6,
+      "reference": 1,
+      "loglik_a": -9.497923851013184,
+      "loglik_b": -9.660264253616333,
+      "metadata": {
+        "true_category": "geography",
+        "predicted_category": "travel"
+      }
+    },
+    {
+      "item_id": "sib200_1765",
+      "correct": false,
+      "score": 0.4603767395019531,
+      "prediction": 6,
+      "reference": 1,
+      "loglik_a": -8.672430992126465,
+      "loglik_b": -9.132807731628418,
+      "metadata": {
+        "true_category": "geography",
+        "predicted_category": "travel"
+      }
+    },
+    {
+      "item_id": "sib200_326",
+      "correct": false,
+      "score": 0.7148571014404297,
+      "prediction": 3,
+      "reference": 1,
+      "loglik_a": -10.020338535308838,
+      "loglik_b": -10.735195636749268,
+      "metadata": {
+        "true_category": "geography",
+        "predicted_category": "politics"
+      }
+    },
+    {
+      "item_id": "sib200_1649",
+      "correct": false,
+      "score": 0.2850663661956787,
+      "prediction": 3,
+      "reference": 1,
+      "loglik_a": -10.571901798248291,
+      "loglik_b": -10.85696816444397,
+      "metadata": {
+        "true_category": "geography",
+        "predicted_category": "politics"
+      }
+    },
+    {
+      "item_id": "sib200_1731",
+      "correct": false,
+      "score": 0.4838881492614746,
+      "prediction": 3,
+      "reference": 1,
+      "loglik_a": -8.890048503875732,
+      "loglik_b": -9.373936653137207,
+      "metadata": {
+        "true_category": "geography",
+        "predicted_category": "politics"
+      }
+    },
+    {
+      "item_id": "sib200_289",
+      "correct": false,
+      "score": 0.8306357860565186,
+      "prediction": 3,
+      "reference": 1,
+      "loglik_a": -11.274861335754395,
+      "loglik_b": -12.105497121810913,
+      "metadata": {
+        "true_category": "geography",
+        "predicted_category": "politics"
+      }
+    },
+    {
+      "item_id": "sib200_1457",
+      "correct": false,
+      "score": 1.3659896850585938,
+      "prediction": 6,
+      "reference": 1,
+      "loglik_a": -8.783426761627197,
+      "loglik_b": -10.149416446685791,
+      "metadata": {
+        "true_category": "geography",
+        "predicted_category": "travel"
+      }
+    }
+  ]
+}
